@@ -40,7 +40,8 @@
 在 Linux 裡，不是直接登入 root 帳號，就是在自己主要會用的帳號開啟 terminal
 
 輸入 `sudo su` 再打自己密碼後，即可獲得該權限。
-<br>![](http://i.imgur.com/S1RUO9K.png)
+
+![](http://i.imgur.com/S1RUO9K.png)
 
 `:  在主機上加入兩個 UID 為 9999 的帳號，分別取名為 bbs 與 bbsadm。`
 <br>`:  家目錄設為 /home/bbs，Group 則取名叫 bbs，GID=99。`
@@ -50,8 +51,8 @@
 這段就是說明要建立的帳號, 使BBS程式之後能主要以該帳號的權限運作
 <br>(以下是用 Test BBS 暫時當帳戶名,實際上帳戶名可有可無)
 
-shell 部分一般常用的就是bash ( /bin/bash ), 當然也可依自己的喜好來改
-<br>自己到時要登入bbsadm的帳戶設定時, 操作順利即可.
+shell 部分一般常用的就是 `bash` ( `/bin/bash` ), 當然也可依自己的喜好來改
+<br>自己到時要登入 bbsadm 的帳戶設定時, 操作順利即可.
 
 <br>`:  以 FreeBSD 為例:`
 <br>`:  1. 打 vipw, 加入底下兩行`
@@ -60,10 +61,11 @@ shell 部分一般常用的就是bash ( /bin/bash ), 當然也可依自己的喜
 
 而自己在 Linux 裡，是這樣設定的：
 <br>一樣通常輸入 `vipw` 送出後，好心的系統會問你要用哪一個編輯器?
-<br>![](http://i.imgur.com/8lpmadf.png)
 
-對於新手而言就是選 nano 最方便直覺了，
-<br>如果真的沒辦法必須用更傳統的編輯器的話 ( ed , vi ...)
+![](http://i.imgur.com/8lpmadf.png)
+
+對於新手而言就是選 `nano` 最方便直覺了，
+<br>如果真的沒辦法必須用更傳統的編輯器的話 ( `ed` , `vi` ...)
 <br>也有網路上教學資源可以參考。
 
 之後就在最後兩行依照前面類似的形式 (細節意義請參考各個Linux教學資源)鍵入：
@@ -72,10 +74,10 @@ shell 部分一般常用的就是bash ( /bin/bash ), 當然也可依自己的喜
 
 ![]( http://i.imgur.com/l9LpxYQ.png)
 
-之後存檔離開 (用 nano 的話也是Ctrl+X後依照系統提示存檔)
-<br>之後系統會提示你要 vipw -s 編輯另一個設定檔
+之後存檔離開 (用 `nano` 的話也是 Ctrl+X 後依照系統提示存檔)
+<br>之後系統會提示你要 `vipw -s` 編輯另一個設定檔
 
-但自己的作法則是再 passwd bbsadm 設定好 bbsadm 帳號的密碼後就不必管它了。
+但自己的作法則是在 `passwd bbsadm` 設定好 bbsadm 帳號的密碼後就不必管它了。
 <br>`:  2. 執行 passwd bbsadm 設 bbsadm的密碼`
 
 `:  3. 在 /etc/group 中加入一行`
@@ -97,9 +99,8 @@ shell 部分一般常用的就是bash ( /bin/bash ), 當然也可依自己的喜
 其他指令意義就參考相關教學.
 
 `:  當然，你也可以用 adduser 或 useradd 等等程式幫忙建立與設定。`
-
-以上步驟也可以使用 addgroup、adduser 等指令完成
-<br>(man addgroup或man adduser照說明以及前面提到各帳號的重要資訊弄即可)
+<br>以上步驟也可以使用 `addgroup`、`adduser` 等指令完成
+<br>(`man addgroup` 或 `man adduser` 照說明以及前面提到各帳號的重要資訊弄即可)
 
 ***
 
@@ -109,8 +110,7 @@ shell 部分一般常用的就是bash ( /bin/bash ), 當然也可依自己的喜
 <br>會減少一些摸索的時間
 
 因為 Linux 各發行版本或不同的安裝設定就會使原本有的套件不盡相同
-
-造成之後在嘗試在執行一些指令時會因為剛好沒安裝到，
+<br>造成之後在嘗試在執行一些指令時會因為剛好沒安裝到，
 <br>使得結果不如預期甚至卡住，
 
 以下是建議先安裝的套件清單，可以用 apt-get 等指令檢查自己有沒有安裝到：
@@ -121,10 +121,11 @@ shell 部分一般常用的就是bash ( /bin/bash ), 當然也可依自己的喜
 <br>`ccache`
 <br>`libevent-dev`
 
-`: ====================`
-<br>`: 以下用 bbsadm 的身份`
-<br>`: ====================`
-<br>`:  7. 您可以透過下列方式下載到本站的原始程式碼:`
+# ３. 取得 CurrentPtt 原始碼
+
+## 以下用 bbsadm 的身分
+
+`:  7. 您可以透過下列方式下載到本站的原始程式碼:`
 <br>`:     `[https://github.com/ptt/pttbbs](https://github.com/ptt/pttbbs)
 <br>`:     這是目前主要開發的版本, 也是批踢踢實業坊和批踢踢兔兩個站台`
 <br>`:     所使用的版本. 在這個版本中含有最新的程式, 但是可能會不穩定,`
@@ -133,10 +134,12 @@ shell 部分一般常用的就是bash ( /bin/bash ), 當然也可依自己的喜
 <br>`:     網頁版本 `([http://www.ptt.cc/bbs/PttCurrent/index.html](http://www.ptt.cc/bbs/PttCurrent/index.html))` , 尤`
 <br>`:     其當您在更新程式的時候.`
 
-進去 bbsadm, 確認自己在 /home/bbs 底下後，就可以執行：
+進去 bbsadm 帳號, 確認自己在 `/home/bbs` 底下後，就可以執行：
 <br>`git clone http://github.com/ptt/pttbbs`
-<br>執行過程如圖：
-<br>![](http://i.imgur.com/IeMRaRZ.png)
+
+執行過程如圖：
+
+![](http://i.imgur.com/IeMRaRZ.png)
 
 之後就如說明：
 <br>`:     您可以在該目錄下直接透過 git pull 更新至 pttbbs 最新的源碼. 如:`
@@ -145,88 +148,102 @@ shell 部分一般常用的就是bash ( /bin/bash ), 當然也可依自己的喜
 <br>`:  9. 如果您的 pttbbs.conf並不存在, 可以拷一份預設的來用:`
 <br>`:      cp sample/pttbbs.conf pttbbs.conf`
 
-到這裡就要注意了
+# ４. 修改 pttbbs.conf 
+
 <br>`:  10.依據您的須求, 修改 pttbbs.conf`
+這時候就可以依自己喜好及相關需要選擇各種編輯器 (像是 `gedit` , `vim` 或其它介面等)
 
-這時候就可以依自己喜好及相關需要選擇各種編輯器了 (像是 gedit 或其它介面等)
+另外因為 CurrentPtt 裡面的中文編碼是Big5，因此如果的編輯器顯示起來是亂碼
 
-另外因為pttbbs裡面的中文編碼是Big5，因此如果的編輯器顯示起來是亂碼
-<br>![](http://i.imgur.com/PphNvLb.png)
+![](http://i.imgur.com/PphNvLb.png)
 
 就要注意去調整相關字元編碼的設定，才能正確顯示
-<br>![](http://i.imgur.com/T4hzjSd.png)
+
+![](http://i.imgur.com/T4hzjSd.png)
 
 另外也要注意自己是否有權限編輯 (如果沒有，則要提升權限or切換執行的使用者
 
 `:     請注意, 預設的 pttbbs.conf是給相當大規模的 bbs用的.`
 <br>`:     通常您須要進行修改以符合您的須求`
 
-以下提及一些在 pttbbs.conf 中，很可能關乎編譯安裝是否會成功的一些設定：
+以下提及一些在 `pttbbs.conf` 中，很可能關乎編譯安裝是否會成功的一些設定：
 
 如果是在 64bit 的作業系統編譯安裝 PttBBS
-請記得開啟以下兩個定義：
+<br>請記得開啟以下兩個定義：
 
 `#define SHMALIGNEDSIZE (1048576*4)`
 <br>`#define TIMET64`
 
 ![](http://i.imgur.com/Lqe6BSI.png)
-<br>![](http://i.imgur.com/xECH7bh.png)
+
+![](http://i.imgur.com/xECH7bh.png)
 
 之後編譯才能順利完成
 
 其他各種功能就可視自己需求決定要不要開啟
 <br>也可以去 github 裡查閱裡面的程式碼來推測可以測試開啟哪些定義
 
-使得一些原本 pttbbs.conf 沒列但實際上很實用的功能可以被挖出來玩
+使得一些原本 `pttbbs.conf` 沒列但實際上很實用的功能可以被挖出來玩
 <br>(光棒選單、ALLPOST同步、BBSLua、文章屍體、資源回收桶、刪除部分文字、退文...等)
 
 一切設定就緒，就準備進行面對成敗的關鍵─編譯
 
-手冊建議
+# ５. 編譯 CurrentPtt
+
+手冊建議:
 <br>`:     * 如果您是用 Linux系統, 請先安裝 pmake, 然後將 make alias 成 pmake *`
 
 也就是編譯前先記得 
 <br>`alias make='pmake *'`
 
 也可以放在 bbsadm 家目錄(`/home/bbs`)底下的 `.bashrc` 檔案末端
-這樣每次登入 bbsadm 時就自動幫你做完此步驟了
+<br>這樣每次登入 bbsadm 時就自動幫你做完此步驟了
 
 `:  11. (在 ~bbs/pttbbs 下)  執行 make BBSHOME=/home/bbs all install`
 
 開始編譯：
-<br>![](http://i.imgur.com/s8gRIux.png)
+
+![](http://i.imgur.com/s8gRIux.png)
 
 編譯完成：
-<br>![](http://i.imgur.com/VYVwRPv.png)
+
+![](http://i.imgur.com/VYVwRPv.png)
 
 這裡能夠順利完成的話，基本上幾乎就可以架起來了
 <br>如果編譯發生各種問題，可以記下來，藉由搜尋引擎或論壇爬文討論找到可能的解法
-<br>在ptt的話，(PttCurrent)[https://www.ptt.cc/bbs/PttCurrent/]看板就有不少文可以爬看看了
+<br>在ptt的話，[PttCurrent看板](https://www.ptt.cc/bbs/PttCurrent)就有不少文可以爬看看了
 
 其他相關的專案也可以查詢看看類似使用者回報問題是否有解答，
 <br>像是 ptt2 的 PttSrc 板
 <br>(該板主要討論的 OpenPtt Project 已經沒在進行了,
 <br>但一些在基本編譯設定上相關的問題, 有不少可以參考的建議、解答)
 
-常會遇到的情況是因為少裝不少套件所以常常編譯到一半就弄不下去了
-<br>其實可以稍微記一下那些情況中缺少的套件，即可這些常要用的整理起來了
+常會遇到的情況是因為少裝不少套件所以常常編譯到一半就弄不下去
+<br>其實可以稍微記一下那些情況中缺少的套件，即可這些常要用的整理起來
 
+# ６. 第一次架站才要做的相關設定
 `:  12.如果是新架起來的站, 請執行 cd sample; make install`
-<br>![](http://i.imgur.com/ZhvxxzS.png)
+
+![](http://i.imgur.com/ZhvxxzS.png)
 
 `:  13.執行 cd /home/bbs; bin/initbbs -DoIt`
 <br>*如果參數沒打對的話會出現一些訊息：
-<br>![](http://i.imgur.com/mlZum4f.png)
-<br>如果參數打對程式就會默默設定了
+
+![](http://i.imgur.com/mlZum4f.png)
+
+如果參數打對程式就會默默設定了
 
 `: 其中第 12、13 步是給第一次安裝的時候使用的,`
 <br>`: 如果您的 BBS中已經有資料了, 請務必不要執行這兩個步驟.`
 <br>_**要協助將BBS站資料搬家時務必注意這點。**_
 
+# ７. 啟動BBS
 `: 假如一切都很順利的話, 這樣子大概就安裝完了, 接下來是啟動 bbs 的部份.`
 <br>`:  15.執行 bin/shmctl init (*註1, *註2)`
-<br>順利的話畫面大概會如下：
-<br>![](http://i.imgur.com/156rX4D.png)
+
+順利的話畫面大概會如下：
+
+![](http://i.imgur.com/156rX4D.png)
 
 `:  16.用 root 執行 bin/mbbsd -p 23 -d (*註3)`
 <br>`:     其中 -d 是指定 daemon mode. 若連線有問題需要方便測試時可以先不加 -d，`
@@ -239,7 +256,8 @@ shell 部分一般常用的就是bash ( /bin/bash ), 當然也可依自己的喜
 在 Linux 桌面裡的 terminal 來試因為預設顯示編碼就是 UTF-8
 <br>所以剛連進去看到就都是亂碼，可以自行調整 terminal 顯示設定或
 <br>直接在key帳號的欄位按 , 後Enter轉換顯示編碼，即可看到中文字：
-<br>![](http://i.imgur.com/FgIgPtW.png)
+
+![](http://i.imgur.com/FgIgPtW.png)
 
 其他按照以下設定即可：
 <br>`:     new 一個帳號叫SYSOP, 然後 logout再 login, 這樣子就會擁有站長權限囉~`
@@ -254,7 +272,7 @@ shell 部分一般常用的就是bash ( /bin/bash ), 當然也可依自己的喜
 <br>`:     若您使用 FreeBSD, 您可以將 sample/pttbbs.sh 拷貝到 /usr/local/etc/rc.d/`
 <br>`:     之後您可以重新開機試試看是不是在重開後可以正常運作 :)`
 
-如果使用 Linux，要讓開機後程式自動開啟，則也可以使用 rc.local
+如果使用 Linux，要讓開機後程式自動開啟，則也可以使用 `rc.local`
 
 不太確定要不要先記得開啟該服務:
 <br>`sudo service rc.local start`
@@ -264,7 +282,7 @@ shell 部分一般常用的就是bash ( /bin/bash ), 當然也可依自己的喜
 <br>寫進你要啟動 CurrentPtt 相關的腳本
 <br>最後一行記得加上 `exit 0`
 
-記得利用 chmod 等指令讓它可以被執行
+記得利用 `chmod` 等指令讓它可以被執行
 <br>`chmod u+x /etc/rc.local`
 
 `:  20. pttbbs 須要定時執行一些小 tool 來維持系統正常運作,`
@@ -275,7 +293,7 @@ shell 部分一般常用的就是bash ( /bin/bash ), 當然也可依自己的喜
 也就是：
 <br>`crontab ~/pttbbs/sample/crontab`
 
-也可以複製一份出來自己修改後，再crontab該檔案
+也可以複製一份出來自己修改後，再 `crontab` 該檔案
 <br>或是就直接 `crontab -e` 編輯現行設定的檔案
 
 `:  21.在某些情況下, pttbbs會須要一些其他的程式來輔助.`
@@ -285,4 +303,4 @@ shell 部分一般常用的就是bash ( /bin/bash ), 當然也可依自己的喜
 <br>`:         rm      /bin/rm                 FreeBSD default install`
 <br>Linux 應已預設安裝
 
-其他部分或此條目未詳盡之處，將再另開條目補充，這裡只敘述快速架設的方法。
+_**其他部分或此條目未詳盡之處，將再另開條目補充，這裡只敘述快速架設的方法。**_
