@@ -54,13 +54,14 @@
 shell 部分一般常用的就是 `bash` ( `/bin/bash` ), 當然也可依自己的喜好來改
 <br>自己到時要登入 bbsadm 的帳戶設定時, 操作順利即可.
 
-<br>`:  以 FreeBSD 為例:`
+`:  以 FreeBSD 為例:`
 <br>`:  1. 打 vipw, 加入底下兩行`
 <br>`:     bbs::9999:99::0:0:Ptt BBS:/home/bbs:/home/bbs/bin/bbsrf`
 <br>`:     bbsadm::9999:99::0:0:Ptt BBS:/home/bbs:/bin/csh`
 
-而自己在 Linux 裡，是這樣設定的：
-<br>一樣通常輸入 `vipw` 送出後，好心的系統會問你要用哪一個編輯器?
+### 而在 Linux 裡，是這樣設定的：
+
+一樣通常輸入 `vipw` 送出後，部分系統會問你要用哪一個編輯器?
 
 ![](http://i.imgur.com/8lpmadf.png)
 
@@ -121,6 +122,8 @@ shell 部分一般常用的就是 `bash` ( `/bin/bash` ), 當然也可依自己�
 <br>`ccache`
 <br>`libevent-dev`
 
+***
+
 # ３. 取得 CurrentPtt 原始碼
 
 ## 以下用 bbsadm 的身分
@@ -147,6 +150,8 @@ shell 部分一般常用的就是 `bash` ( `/bin/bash` ), 當然也可依自己�
 <br>`:  8. 切換到 pttbbs 的目錄下 ( cd ~bbs/pttbbs )`
 <br>`:  9. 如果您的 pttbbs.conf並不存在, 可以拷一份預設的來用:`
 <br>`:      cp sample/pttbbs.conf pttbbs.conf`
+
+***
 
 # ４. 修改 pttbbs.conf 
 
@@ -188,6 +193,8 @@ shell 部分一般常用的就是 `bash` ( `/bin/bash` ), 當然也可依自己�
 
 一切設定就緒，就準備進行面對成敗的關鍵─編譯
 
+***
+
 # ５. 編譯 CurrentPtt
 
 手冊建議:
@@ -221,6 +228,8 @@ shell 部分一般常用的就是 `bash` ( `/bin/bash` ), 當然也可依自己�
 常會遇到的情況是因為少裝不少套件所以常常編譯到一半就弄不下去
 <br>其實可以稍微記一下那些情況中缺少的套件，即可這些常要用的整理起來
 
+***
+
 # ６. 第一次架站才要做的相關設定
 `:  12.如果是新架起來的站, 請執行 cd sample; make install`
 
@@ -236,6 +245,8 @@ shell 部分一般常用的就是 `bash` ( `/bin/bash` ), 當然也可依自己�
 `: 其中第 12、13 步是給第一次安裝的時候使用的,`
 <br>`: 如果您的 BBS中已經有資料了, 請務必不要執行這兩個步驟.`
 <br>_**要協助將BBS站資料搬家時務必注意這點。**_
+
+***
 
 # ７. 啟動BBS
 `: 假如一切都很順利的話, 這樣子大概就安裝完了, 接下來是啟動 bbs 的部份.`
@@ -259,6 +270,10 @@ shell 部分一般常用的就是 `bash` ( `/bin/bash` ), 當然也可依自己�
 
 ![](http://i.imgur.com/FgIgPtW.png)
 
+***
+
+# ８. 取得站長權限與初步維護BBS系統
+
 其他按照以下設定即可：
 <br>`:     new 一個帳號叫SYSOP, 然後 logout再 login, 這樣子就會擁有站長權限囉~`
 <br>`:     再 new一個帳號叫 guest , 這樣子別人就可以用 guest 參觀你的站了`
@@ -272,7 +287,7 @@ shell 部分一般常用的就是 `bash` ( `/bin/bash` ), 當然也可依自己�
 <br>`:     若您使用 FreeBSD, 您可以將 sample/pttbbs.sh 拷貝到 /usr/local/etc/rc.d/`
 <br>`:     之後您可以重新開機試試看是不是在重開後可以正常運作 :)`
 
-如果使用 Linux，要讓開機後程式自動開啟，則也可以使用 `rc.local`
+如果使用 Linux，要讓開機後程式自動開啟，則也可以使用 `rc.local` 或類似系統服務
 
 不太確定要不要先記得開啟該服務:
 <br>`sudo service rc.local start`
