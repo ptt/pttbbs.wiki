@@ -19,7 +19,7 @@
 
 而關於各作業系統(發行版)的安裝方式在此不贅述,僅建議參考相關論壇或看板搜尋各教學資訊.
 
-以 Linux 為例, 則是建議參考( [Linux 看板] (https://www.ptt.cc/bbs/Linux/index.html) ), 
+以 Linux 為例, 則是建議參考( [Linux 看板](https://www.ptt.cc/bbs/Linux/index.html) ), 
 <br> 該板也放了很多實用教學網站論壇的連結，像是[鳥哥的Linux私房菜](http://linux.vbird.org/)裡面的資料就值得一看
 
 另外會建議如果只是為了測試練習而安裝所需作業系統，
