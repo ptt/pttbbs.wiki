@@ -1,6 +1,6 @@
 `作者: holishing () 看板: PttCurrent`
-`標題: [心得] CurrentPtt個人記錄 - pttbbs.conf 設定`
-`時間: Tue May 30 01:47:29 2017`
+<br>`標題: [心得] CurrentPtt個人記錄 - pttbbs.conf 設定`
+<br>`時間: Tue May 30 01:47:29 2017`
 
 `續上篇主要是記錄讓自己(只是)可以成功把CurrentPtt架起來之後`
 
