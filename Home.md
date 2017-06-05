@@ -1,1 +1,23 @@
 Welcome to the pttbbs wiki!
+
+***
+
+Here's the Installation Guide:
+
+[0. How to Install](https://github.com/ptt/pttbbs/wiki/0.-How-to-Install)
+<br>PttBBS 初步架站手冊
+
+[1. Configuring pttbbs.conf](https://github.com/ptt/pttbbs/wiki/1.-Configuring-pttbbs.conf)
+<br>調整編譯設定檔
+
+[2. Configuring Cron Tasks for PttBBS](https://github.com/ptt/pttbbs/wiki/2.-Configuring-Cron-Tasks-for-PttBBS)
+<br>建立與調整 BBS 所在作業系統的定期工作
+
+[3a. Install additional daemon: fromd](https://github.com/ptt/pttbbs/wiki/3a.-Install-additional-daemon:-fromd)
+<br>背景伺服外部程式安裝 (故鄉)
+
+[3b. Install additional daemon: postd & commentd](https://github.com/ptt/pttbbs/wiki/3b.-Install-additional-daemon:-postd-&-commentd)
+<br>背景伺服外部程式安裝 (文章、推文記錄)
+
+[4. Install BBSLua in PttBBS](https://github.com/ptt/pttbbs/wiki/4.-Install-BBSLua-in-PttBBS)
+<br>嘗鮮體驗 BBSLua ！
