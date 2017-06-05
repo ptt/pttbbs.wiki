@@ -1,0 +1,59 @@
+# 背景伺服外部程式安裝 (故鄉)
+
+剛架完自己的 CurrentPtt 後,
+
+應該就可以在 (0)Admin【 系統維護區 】裡 的 (X)file 編輯系統檔案 中裡面的 `etc/domain_name_query.cidr`
+
+(或直接在 `bbsadm` 的 shell 裡:
+
+`cd ~/etc/domain_name_query.cidr`
+)
+
+發現站方給的故鄉對應表
+
+但要讓它能夠派上用場需要編譯安裝以下資料夾裡的程式:
+
+`~/pttbbs/daemon/fromd`           (故鄉)
+
+*因應近期相關的[程式碼更新](https://github.com/ptt/pttbbs/commit/49fd16bf73656abc1604efb157eb23fc04da14ca):
+
+`-------------------------------------------------------------------------------`
+<br>`2017/06/04 定期更新`
+
+`1. [系統] 故鄉現在可以顯示國家。`
+<br>`-------------------------------------------------------------------------------`
+
+ 請先另行將您的作業系統安裝以下套件再繼續進行安裝步驟:
+
+ `libgeoip1` `libgeoip-dev` `geoip-bin`
+
+(ref: [geoip-api-c](https://github.com/maxmind/geoip-api-c) )
+
+以下記錄相關安裝步驟:
+
+先至 pttbbs.conf 加上以下定義:
+
+`/* 使用 daemon/fromd, 使用外部daemon紀錄上站故鄉名稱 */`
+<br>`#define FROMD`
+<br>`#define FROMD_ADDR ":5130"`
+
+編譯fromd外部程式:
+
+`$ cd ~/pttbbs/daemon/fromd/`
+
+檢查裡面的 `Makefile` 檔案, 確認要 `make` (`pmake *`)的指令後, 執行:
+
+`make clean` (第一次安裝不需做此步驟)`; make fromd`
+
+重新編譯整個CurrentPtt程式:
+
+`$ cd ~/pttbbs`
+<br>`$ make BBSHOME=/home/bbs clean all install`
+
+將相關程式 kill 掉後重新啟動: (或直接reboot, 讓作業系統重新開機)
+
+`~/pttbbs/daemon/fromd/fromd` (第一次安裝不需做此步驟)
+<br>`~/bin/mbbsd -d -p [你要開的port]`
+
+之後也可以加在 `/etc/rc.local` 或是其他 shell script 裡當作
+開機後自動執行的腳本, 這樣一上BBS就可以在使用者名單查看自己上站故鄉了
