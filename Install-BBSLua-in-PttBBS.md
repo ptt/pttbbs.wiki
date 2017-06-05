@@ -1,6 +1,6 @@
 首先記錄如何在 PttBBS 安裝 BBSLua 功能
 
-關於 BBSLua 的介紹與討論建議可至 [Ptt2](telnet://ptt2.cc) 的 BBSLua 板參考
+關於 BBSLua 的介紹與討論建議可至 telnet://ptt2.cc 的 BBSLua 板參考
 
 如果你在 Linux 核心作業系統裡的套件安裝軟體可以找到 `lua5.1` `lua5.1-dev`,
 <br>請先將此二套件安裝起來, 或是自行到 [Lua 官方網站](https://www.lua.org/) 下載相關程式碼編譯
