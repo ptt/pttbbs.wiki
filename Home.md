@@ -25,3 +25,6 @@ PttBBS 初步架站手冊
 
 ### 4. [Install BBSLua in PttBBS](https://github.com/ptt/pttbbs/wiki/4.-Install-BBSLua-in-PttBBS)
 嘗鮮體驗 BBSLua ！
+
+### 5. [Enable SSH Connection and UTF 8 encoding](https://github.com/ptt/pttbbs/wiki/5.-Enable-SSH-Connection-and-UTF-8-encoding)
+開放 SSH 連線 / 連入預設顯示 UTF-8 編碼
