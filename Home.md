@@ -29,5 +29,5 @@ PttBBS 初步架站手冊
 ### 05. [Enable SSH Connection and UTF 8 encoding](https://github.com/ptt/pttbbs/wiki/05.-Enable-SSH-Connection-and-UTF-8-encoding)
 開放 SSH 連線 / 連入預設顯示 UTF-8 編碼
 
-### 99. [To Do List](https://github.com/ptt/pttbbs/wiki/99.-To-Do-List)
+## [To Do List](https://github.com/ptt/pttbbs/wiki/99.-To-Do-List)
 待撰條目
