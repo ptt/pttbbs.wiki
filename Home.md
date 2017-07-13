@@ -17,10 +17,10 @@ PttBBS 初步架站手冊
 ### 03. Install additional daemon:
 背景伺服外部程式安裝
 
-#### 03 a. [Install additional daemon: fromd](https://github.com/ptt/pttbbs/wiki/03%20a.-Install-additional-daemon:-fromd)
+#### 03 a. [Install additional daemon: fromd](https://github.com/ptt/pttbbs/wiki/03-a.-Install-additional-daemon:-fromd)
 背景伺服外部程式安裝 (故鄉)
 
-#### 03 b. [Install additional daemon: postd & commentd](https://github.com/ptt/pttbbs/wiki/03%20b.-Install-additional-daemon:-postd-&-commentd)
+#### 03 b. [Install additional daemon: postd & commentd](https://github.com/ptt/pttbbs/wiki/03-b.-Install-additional-daemon:-postd-&-commentd)
 背景伺服外部程式安裝 (文章、推文記錄)
 
 ### 04. [Install BBSLua in PttBBS](https://github.com/ptt/pttbbs/wiki/04.-Install-BBSLua-in-PttBBS)
