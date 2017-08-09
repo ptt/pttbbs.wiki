@@ -5,8 +5,11 @@
 
 ## Here's the Installation Guide:
 
-### 00. [How to Install](https://github.com/ptt/pttbbs/wiki/00.-How-to-Install)
+### 00. a [How to Install](https://github.com/ptt/pttbbs/wiki/00-a.-How-to-Install)
 PttBBS 初步架站手冊
+
+### 00. b [How To Move Your Site](https://github.com/ptt/pttbbs/wiki/00-b.-How-To-Move-Your-Site)
+BBS資料搬家步驟
 
 ### 01. [Configuring pttbbs.conf](https://github.com/ptt/pttbbs/wiki/01.-Configuring-pttbbs.conf)
 調整編譯設定檔
@@ -28,9 +31,6 @@ PttBBS 初步架站手冊
 
 ### 05. [Enable SSH Connection and UTF 8 encoding](https://github.com/ptt/pttbbs/wiki/05.-Enable-SSH-Connection-and-UTF-8-encoding)
 開放 SSH 連線 / 連入預設顯示 UTF-8 編碼
-
-### 06. [How To Move Your Site](https://github.com/ptt/pttbbs/wiki/06.-How-To-Move-Your-Site)
-BBS資料搬家步驟
 
 ## [To Do List](https://github.com/ptt/pttbbs/wiki/99.-To-Do-List)
 待撰條目
