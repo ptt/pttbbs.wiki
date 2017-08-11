@@ -4,7 +4,7 @@
 
 ### Configuring
   + [pttbbs.conf](https://github.com/ptt/pttbbs/wiki/01.-Configuring-pttbbs.conf)
-  + [Configuring Cron Tasks for PttBBS](https://github.com/ptt/pttbbs/wiki/02.-Configuring-Cron-Tasks-for-PttBBS)
+  + [Cron Tasks](https://github.com/ptt/pttbbs/wiki/02.-Configuring-Cron-Tasks-for-PttBBS)
 
 ### Install additional daemon:
   + [fromd](https://github.com/ptt/pttbbs/wiki/03-a.-Install-additional-daemon:-fromd)
