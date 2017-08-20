@@ -8,6 +8,7 @@
 ### Install and Backup
   + [How to Install](https://github.com/ptt/pttbbs/wiki/00-a.-How-to-Install)
   + [How To Move Your Site](https://github.com/ptt/pttbbs/wiki/00-b.-How-To-Move-Your-Site)
+  + [Directory Structure](https://github.com/ptt/pttbbs/wiki/06.-Directory-Structure)
 
 ### Configuring
   + [pttbbs.conf](https://github.com/ptt/pttbbs/wiki/01.-Configuring-pttbbs.conf)
