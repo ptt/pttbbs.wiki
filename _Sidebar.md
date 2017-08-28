@@ -1,3 +1,5 @@
+### [Home](https://github.com/ptt/pttbbs/wiki)
+
 ### Install and Backup
   + [How to Install](https://github.com/ptt/pttbbs/wiki/00-a.-How-to-Install)
   + [How To Move Your Site](https://github.com/ptt/pttbbs/wiki/00-b.-How-To-Move-Your-Site)
