@@ -7,8 +7,8 @@
 
 ### Install and Backup
   + [**How to Install**](https://github.com/ptt/pttbbs/wiki/00-a.-How-to-Install): PttBBS 初步架站手冊
-  + [**How To Move Your Site**](https://github.com/ptt/pttbbs/wiki/00-b.-How-To-Move-Your-Site): 調整編譯設定檔
-  + [**Directory Structure**](https://github.com/ptt/pttbbs/wiki/06.-Directory-Structure): 快速移機手冊
+  + [**How To Move Your Site**](https://github.com/ptt/pttbbs/wiki/00-b.-How-To-Move-Your-Site): BBS資料搬家步驟
+  + [**Directory Structure**](https://github.com/ptt/pttbbs/wiki/06.-Directory-Structure): BBS 目錄與程式規劃
 
 ### Configuring
   + [**pttbbs.conf**](https://github.com/ptt/pttbbs/wiki/01.-Configuring-pttbbs.conf): 調整編譯設定檔
