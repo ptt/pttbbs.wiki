@@ -16,7 +16,7 @@
 ## ０. 站務看板名相關
 ```c
 /* 新手板(會自動進我的最愛) */
-#define BN_NEWBIE                   BBSMNAME "NewHand"
+#define BN_NEWBIE              BBSMNAME "NewHand"
 
 /* 找看板(會自動進我的最愛) */
 #define BN_ASKBOARD           "AskBoard"
