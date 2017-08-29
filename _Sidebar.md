@@ -1,4 +1,4 @@
-## Outline:
+## Installation Guide:
 
 ### Install and Backup
   + [**How to Install**](https://github.com/ptt/pttbbs/wiki/INSTALL)
