@@ -5,7 +5,7 @@
 應該就可以在 `(0)Admin【 系統維護區 】`裡 `(X)file 編輯系統檔案` 中裡面的 `etc/domain_name_query.cidr`
 
 (或直接在 `bbsadm` 的 shell 裡:
-```
+```sh
 nano ~/etc/domain_name_query.cidr
 ```
 )
@@ -37,25 +37,25 @@ nano ~/etc/domain_name_query.cidr
 以下記錄相關安裝步驟:
 
 先至 pttbbs.conf 加上以下定義:
-```
+```c
 /* 使用 daemon/fromd, 使用外部daemon紀錄上站故鄉名稱 */
 #define FROMD
 #define FROMD_ADDR ":5130"
 ```
 
 編譯fromd外部程式:
-```
-$ cd ~/pttbbs/daemon/fromd/
+```sh
+cd ~/pttbbs/daemon/fromd/
 ```
 檢查裡面的 `Makefile` 檔案, 確認要 `make` (`pmake *`)的指令後, 執行:
-```
+```sh
 make clean ## 第一次安裝不需做此步驟
 make fromd
 ```
 重新編譯整個CurrentPtt程式:
-```
-$ cd ~/pttbbs
-$ make BBSHOME=/home/bbs clean all install
+```sh
+cd ~/pttbbs
+make BBSHOME=/home/bbs clean all install
 ```
 將相關程式 kill 掉後重新啟動: (或直接reboot, 讓作業系統重新開機)
 
