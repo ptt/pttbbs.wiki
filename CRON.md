@@ -10,13 +10,13 @@
 <br>(先將「`~`」當BBS家目錄，「`~/pttbbs`」當放CurrentPtt程式碼的地方)
 
    再到shell指令介面輸入:
-```
+```bash
 $ crontab -e
 ```
    後, 在編輯器介面裡直接貼上
 
 2. 或是直接
-```
+```bash
 $ crontab ~/pttbbs/sample/crontab
 ```
    即可將 BBS 需要的 crontab 安裝到作業系統上
@@ -68,6 +68,6 @@ crontab -e進入編輯介面時, 建議可以調整一些東西:
 如果想把 crontab 的設定匯出, 讓自己之後若有需要換BBS主機搬資料時方便轉移設定
 
 可以用以下方法
-```
-crontab -l > ~/crontab.now  ## 也可以自己隨便取其他檔名,知道自己放到哪個檔案即可
+```bash
+$ crontab -l > ~/crontab.now  ## 也可以自己隨便取其他檔名,知道自己放到哪個檔案即可
 ```
