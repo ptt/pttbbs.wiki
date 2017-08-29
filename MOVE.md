@@ -19,9 +19,9 @@
 #### 1. BBS 資料
 
 小站：
-```
-# cd /home
-# tar -zpcv -f bbs.tgz bbs        ## 若家目錄名稱有更改，請自行修正
+```bash
+cd /home
+tar -zpcv -f bbs.tgz bbs        ## 若家目錄名稱有更改，請自行修正
 ```
 
 大站： 請自行依照目錄規劃特性分批打包
@@ -38,8 +38,8 @@
 
 2. `crontab` 匯出方式: (以`bbsadm`權限)
 
-```
-$ crontab -l >> ~/crontab.backup
+```bash
+crontab -l >> ~/crontab.backup
 ```
 (匯出檔名可自行調整)
 
@@ -154,9 +154,9 @@ bbs:x:99:
 
 自行將 `bbs.tgz` 用 `cp` 之類的指令移到 `/home` 底下後：
 
-```
-# cd /home
-# tar -zxv -f bbs.tgz
+```bash
+cd /home
+tar -zxv -f bbs.tgz
 ```
 
 此時利用 `ls` 等指令查閱 `/home/` ，應該可以找到 `bbs` 這個資料夾。
@@ -172,7 +172,7 @@ bbs:x:99:
 
 之後如果遇到問題要重新設定全部資料夾的權限我會在 chown 後面再加 -R 參數
 
-```
+```bash
 chown -R bbs:bbs /home/bbs
 ```
 
@@ -254,7 +254,7 @@ libevent-dev
 
 如果是在 64bit 的作業系統編譯安裝 PttBBS，請記得開啟以下兩個定義：
 
-```
+```c
 #define SHMALIGNEDSIZE (1048576*4)
 #define TIMET64
 ```
@@ -278,7 +278,7 @@ libevent-dev
 
 也就是編譯前先記得 
 
-```
+```bash
 alias make='pmake *'
 ```
 
@@ -365,18 +365,18 @@ alias make='pmake *'
 1. 把 `rc.local` 移到該放的位置，並`ls -l`確定權限為「可執行」(`x`)
 
 2. 以 `bbsadm`權限：
-```
-$ crontab ~/crontab.backup
+```bash
+crontab ~/crontab.backup
 ```
 (或你自行訂的其他檔名)
 
 不太確定要不要先記得開啟該服務:
-```
+```bash
 sudo service rc.local start
 ```
 
 (近期較新的發行版採用systemd相關的啟動方式, 沒有預設會開啟)
-```
+```bash
 sudo systemctl enable rc-local
 sudo systemctl start rc-local.service
 ```
