@@ -21,8 +21,8 @@
     + **poststat**: 熱門話題統計
     + **reaper**: 刪除過期使用者
     + **topusr**: 使用者排行榜程式
-    + **tunepasswd**: 在修改註冊人數上限後, 用他來調整 `.PASSWD` (ptt2.cc PttSrc板精華區有說明)
-    + **uhash_loader**: load .PASSWDS
+    + **tunepasswd**: 在修改註冊人數上限後, 用他來調整 `.PASSWDS` (ptt2.cc PttSrc板精華區有說明)
+    + **uhash_loader**: load `.PASSWDS`
     + **userlist**: 線上人數清單
     + **xchatd**: 開聊天室功能要enable需要執行他...
 
