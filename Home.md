@@ -3,8 +3,10 @@
 
 ***
 
-## Here's the Installation Guide:
-
+## Here's the Installation Guide: 
+```
+正在設定連結, 請稍後...
+```
 ### Install and Backup
   + [**How to Install**](https://github.com/ptt/pttbbs/wiki/00-a.-How-to-Install): PttBBS 初步架站手冊
   + [**How To Move Your Site**](https://github.com/ptt/pttbbs/wiki/00-b.-How-To-Move-Your-Site): BBS資料搬家步驟
