@@ -4,9 +4,7 @@
 ***
 
 ## Here's the Installation Guide: 
-```
-正在設定連結, 請稍後...
-```
+
 ### Install and Backup
   + [**How to Install**](https://github.com/ptt/pttbbs/wiki/INSTALL): PttBBS 初步架站手冊
   + [**How To Move Your Site**](https://github.com/ptt/pttbbs/wiki/MOVE): BBS資料搬家步驟
