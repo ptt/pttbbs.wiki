@@ -9,12 +9,16 @@
 
 之後再去 `~/pttbbs/pttbbs.conf` 加上以下定義後重新編譯:
 
-`#define USE_BBSLUA`
+```c
+#define USE_BBSLUA
+```
 
 另外拿有些ptt2的BBSLua板上程式碼文章, 移植過來測試執行時, 可能會發生畫面爆炸的情況
 
 這時就需要再配合開啟以下的定義並重新編譯來解決:
 
-`#define USE_PFTERM`
+```c
+#define USE_PFTERM
+```
 
 完成這些步驟後, 你架的BBS站應該就可以很順利的執行BBSLua相關功能了
