@@ -21,8 +21,10 @@
   + [**fromd**](https://github.com/ptt/pttbbs/wiki/fromd): 背景伺服外部程式安裝 (故鄉)
   + [**postd & commentd**](https://github.com/ptt/pttbbs/wiki/postd): 背景伺服外部程式安裝 (文章、推文記錄)
 
-###  Other Feature:
+### Other Feature:
   + [**BBSLua**](https://github.com/ptt/pttbbs/wiki/BBSLua): 嘗鮮體驗 BBSLua ！
   + [**SSH/UTF-8**](https://github.com/ptt/pttbbs/wiki/SSH): 開放 SSH 連線 / 連入預設顯示 UTF-8 編碼
+
+### [**FAQ**](https://github.com/ptt/pttbbs/wiki/FAQ): 安裝常見問題
 
 ### [**To Do List**](https://github.com/ptt/pttbbs/wiki/TODO): 待撰條目
