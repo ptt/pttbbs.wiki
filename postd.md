@@ -13,13 +13,13 @@
     ~/pttbbs/daemon/postd           (文章記錄)
 
 首先先去 `~/pttbbs/pttbbs.conf` 編輯, 加上以下定義後重新編譯:
-```
+```c
 #define USE_POSTD
 #define USE_COMMENTD
 ```
 之後再去
-```
-$ cd ~/pttbbs/daemon/postd
+```sh
+cd ~/pttbbs/daemon/postd
 ```
 之後, 會發現裡面除了c語言檔案及 `Makefile` 外, 還有 python 程式
 
@@ -51,18 +51,18 @@ Google以上檔名或「Unicode補完計畫」可以找到相關資源,
 
 此時請先按照 `pyutil` 裡面有一個檔案 `big5_gen.py` 所附上的指示執行:
 
-```
-$ cd pyutil
-$ ./big5_gen.py > big5_tbl.py
+```sh
+cd pyutil
+./big5_gen.py > big5_tbl.py
 ```
 
 此時相關編碼問題即可解決, 可以直接執行相關程式並自行將相關輸出的記錄放在 `~/log/` 目錄裡備用
 
 _(如果有更好的方法歡迎補充, 如果家目錄下沒有 log 目錄, 請自行建立)_
 
-```
-$ python ~/pttbbs/daemon/postd/postd.py &>> ~/log/postd.log &
-$ python ~/pttbbs/daemon/commentd/commentd.py &>> ~/log/commentd.log &
+```sh
+python ~/pttbbs/daemon/postd/postd.py &>> ~/log/postd.log &
+python ~/pttbbs/daemon/commentd/commentd.py &>> ~/log/commentd.log &
 ```
 
 即可讓程式開始執行
