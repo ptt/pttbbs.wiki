@@ -3,7 +3,10 @@
 
 ***
 
-## Here's the Installation Guide: 
+## User Guide (完全使用者手冊)
+移植中...
+
+## Installation Guide (程式安裝手冊)
 
 ### Install and Backup
   + [**How to Install**](https://github.com/ptt/pttbbs/wiki/INSTALL): PttBBS 初步架站手冊
