@@ -1,8 +1,8 @@
 # bbsctl
 
 `bbsctl` 是一個很特別的程式, 安裝有點複雜:
-1. 先用 `bbsadm` 的權限在 `util/` 下 `make bbsctl`
-2. 改成 `root` 的權限在 `util/` 下 `make installbbsctl`
+1. 先用 `bbsadm` 的權限在 `util/` 下 `make bbsctl` ( `pmake * bbsctl` )
+2. 改成 `root` 的權限在 `util/` 下 `make installbbsctl` ( `pmake * installbbsctl` )
 
 如此會把 `bbsctl` 安裝到 `$(BBSHOME)/bin/bbsctl` 下.
 
