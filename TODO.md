@@ -8,9 +8,6 @@
 * ### Perl程式
 LocalVars.pm設定及相關模組設定安裝
 (for定期看板、水球記錄備份、相關信件寄送等)
-* ### 設定 bbsctl
-如何設定 bbsctl 及其安全風險?
-(參考相關舊文件更新)
 * ### 安裝海量登入、小天使、看板/精華區文章(for web)服務 daemon
 * ### BBS資料轉換
 從各家Telnet BBS系統(SOB, Maple3等)轉換資料格式至PttBBS格式，或是從早期的OpenPtt/1.0.2升級的相關程式介紹
