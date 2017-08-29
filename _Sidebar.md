@@ -14,9 +14,11 @@
 ### Install additional daemon:
   + [fromd](https://github.com/ptt/pttbbs/wiki/03-a.-Install-additional-daemon:-fromd)
   + [postd & commentd](https://github.com/ptt/pttbbs/wiki/03-b.-Install-additional-daemon:-postd-&-commentd)
+  + [logind](https://github.com/ptt/pttbbs/wiki/logind)
 
 ###  Other Feature:
   + [BBSLua](https://github.com/ptt/pttbbs/wiki/04.-Install-BBSLua-in-PttBBS)
   + [SSH/UTF-8](https://github.com/ptt/pttbbs/wiki/05.-Enable-SSH-Connection-and-UTF-8-encoding)
+  + [bbsctl](https://github.com/ptt/pttbbs/bbsctl)
 
 ### [To Do List](https://github.com/ptt/pttbbs/wiki/99.-To-Do-List)
