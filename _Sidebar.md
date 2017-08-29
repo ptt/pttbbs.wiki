@@ -19,6 +19,6 @@
 ###  Other Feature:
   + [BBSLua](https://github.com/ptt/pttbbs/wiki/04.-Install-BBSLua-in-PttBBS)
   + [SSH/UTF-8](https://github.com/ptt/pttbbs/wiki/05.-Enable-SSH-Connection-and-UTF-8-encoding)
-  + [bbsctl](https://github.com/ptt/pttbbs/bbsctl)
+  + [bbsctl](https://github.com/ptt/pttbbs/wiki/bbsctl)
 
 ### [To Do List](https://github.com/ptt/pttbbs/wiki/99.-To-Do-List)
