@@ -119,7 +119,7 @@ bbs:x:99:
 
 之後如果遇到問題要重新設定全部資料夾的權限我會在 chown 後面再加 -R 參數
 
-```
+```bash
 chown -R bbs:bbs /home/bbs
 ```
 
@@ -172,7 +172,7 @@ libevent-dev
 
 進去 bbsadm 帳號, 確認自己在 `/home/bbs` 底下後，就可以執行：
 
-```
+```bash
 git clone http://github.com/ptt/pttbbs
 ```
 
@@ -216,7 +216,7 @@ git clone http://github.com/ptt/pttbbs
 
 如果是在 64bit 的作業系統編譯安裝 PttBBS，請記得開啟以下兩個定義：
 
-```
+```c
 #define SHMALIGNEDSIZE (1048576*4)
 #define TIMET64
 ```
@@ -246,8 +246,8 @@ git clone http://github.com/ptt/pttbbs
 
 也就是編譯前先記得 
 
-```
-$ alias make='pmake *'
+```bash
+alias make='pmake *'
 ```
 
 或是將以下`make`指令都改成`pmake *`
@@ -366,13 +366,13 @@ $ alias make='pmake *'
 如果使用 Linux，要讓開機後程式自動開啟，則也可以使用 `rc.local` 或類似系統服務
 
 不太確定要不要先記得開啟該服務:
-```
+```bash
 sudo service rc.local start
 ```
 
 (近期較新的發行版採用systemd相關的啟動方式, 沒有預設會開啟)
 
-```
+```bash
 sudo systemctl enable rc-local
 sudo systemctl start rc-local.service
 ```
@@ -381,8 +381,8 @@ sudo systemctl start rc-local.service
 
 記得利用 `chmod` 等指令讓它可以被執行
 
-```
-chmod u+x /etc/rc.local
+```bash
+sudo chmod u+x /etc/rc.local
 ```
 ```
 :  20. pttbbs 須要定時執行一些小 tool 來維持系統正常運作,
@@ -392,7 +392,7 @@ chmod u+x /etc/rc.local
 ```
 
 也就是：
-```
+```bash
 crontab ~/pttbbs/sample/crontab
 ```
 
