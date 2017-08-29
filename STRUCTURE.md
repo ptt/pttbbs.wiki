@@ -15,7 +15,7 @@
     + **mandex**: 精華區索引程式
     + **mbbsd**: BBS 主程式 (usage: `/home/bbs/bin/mbbsd [-d -D] [-p port]`)
     + **openticket**: 彩券程式
-    + **openticket.sh**: 彩券中獎 猜數字中獎 黑白棋對戰 統計資料
+    + **openticket.sh**: 彩券中獎 黑白棋對戰 統計資料
     + **outmail**: 寄信程式
     + **post**: 貼文章到看板 (usage: `/home/bbs/bin/post <board name> <title> <owner> <file>`)
     + **poststat**: 熱門話題統計
