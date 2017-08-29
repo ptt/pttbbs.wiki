@@ -18,5 +18,5 @@
 ###  Other Feature:
   + [**BBSLua**](https://github.com/ptt/pttbbs/wiki/BBSLua)
   + [**SSH/UTF-8**](https://github.com/ptt/pttbbs/wiki/SSH)
-
+### [**FAQ**](https://github.com/ptt/pttbbs/wiki/FAQ)
 ### [**To Do List**](https://github.com/ptt/pttbbs/wiki/TODO)
