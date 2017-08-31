@@ -51,14 +51,14 @@ bbsu::9999:99:Test BBS,,,:/home/bbs/:/home/bbs/bin/utf8
 
 ```
 # vim /etc/ssh/sshd_config
-# service ssh restart  ## check "bbsu" allowed connecting in by ssh
+# service ssh restart  ## 之後自行檢查可以透過 ssh 登入 bbsu 的帳號
 ```
 
-ok!
+完成！
 
-ref:<br>
-[util/bbsrf.c](https://github.com/ptt/pttbbs/blob/master/util/bbsrf.c)<br>
-[argc,argv](http://jyhshin.pixnet.net/blog/post/26588000)<br>
+* 相關參考資料:
+  + [util/bbsrf.c](https://github.com/ptt/pttbbs/blob/master/util/bbsrf.c)<br>
+  + [argc,argv](http://jyhshin.pixnet.net/blog/post/26588000)<br>
 
 ## 如何讓 SSH 無密碼直接登入 BBS 介面
 
