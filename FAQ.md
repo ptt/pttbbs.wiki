@@ -1,7 +1,3 @@
-待建構中...
-
-***
-
 這篇文章描述 PttBBS 中常被問到的問題及解決方式.
 
 1. [PttBBS的討論區，以及如何寄送修改給官方](https://github.com/ptt/pttbbs/wiki/FAQ#1-pttbbs-%E7%9A%84%E8%A8%8E%E8%AB%96%E5%8D%80%E4%BB%A5%E5%8F%8A%E5%A6%82%E4%BD%95%E5%AF%84%E9%80%81%E4%BF%AE%E6%94%B9%E7%B5%A6%E5%AE%98%E6%96%B9)
@@ -37,6 +33,7 @@ Makefile:20: *** missing separator.  Stop.
 	# alias make='pmake *'
 
 ## 3. 加大 shared-memory
+(尚未更新及確認內容)
 
 請在 `/etc/sysctl.conf` 裡面加入
 
