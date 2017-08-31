@@ -72,7 +72,8 @@ in Linux:
 
 請將 sample/etc/@five 拷貝到 ~bbs/etc/ 即可.
 
-## 6. `sendmail.cf` 要改的地方(參考用, 還沒確認更新) (by DavidYu)
+## 6. `sendmail.cf` 要改的地方
+(參考用, 還沒確認更新) (by DavidYu)
 
 要注意,tab和space不能混用
 ```
@@ -120,6 +121,4 @@ Mbbsmail,       P=/home/bbs/bin/bbsmail, F=lsSDFMhPu, U=bbs, S=10,R=20/40,
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 ```
 
-## 7. 如何讓用 ssh方式進 bbs不用密碼
-
-[最新版](https://github.com/ptt/pttbbs/wiki/SSH#%E5%A6%82%E4%BD%95%E8%AE%93-ssh-%E7%84%A1%E5%AF%86%E7%A2%BC%E7%9B%B4%E6%8E%A5%E7%99%BB%E5%85%A5-bbs-%E4%BB%8B%E9%9D%A2)
+## 7. [如何讓用 ssh方式進 bbs不用密碼](https://github.com/ptt/pttbbs/wiki/SSH#%E5%A6%82%E4%BD%95%E8%AE%93-ssh-%E7%84%A1%E5%AF%86%E7%A2%BC%E7%9B%B4%E6%8E%A5%E7%99%BB%E5%85%A5-bbs-%E4%BB%8B%E9%9D%A2)
