@@ -14,7 +14,7 @@
   + [**Directory Structure**](https://github.com/ptt/pttbbs/wiki/STRUCTURE): BBS 目錄與程式規劃
 
 ### Configuring
-  + [**pttbbs.conf**](https://github.com/ptt/pttbbs/wiki/CONFIG): 調整編譯設定檔
+  + [**pttbbs.conf**](https://github.com/ptt/pttbbs/wiki/CONFIG): 調整編譯設定檔 / 重新編譯程式
   + [**Cron Tasks**](https://github.com/ptt/pttbbs/wiki/CRON): 建立與調整 BBS 所在作業系統的定期工作
   + [**Tickets**](https://github.com/ptt/pttbbs/wiki/TICKETS): 全站彩券功能開啟設定
   + [**note**](https://github.com/ptt/pttbbs/wiki/note): note 板精華區目錄 - 建議排序
