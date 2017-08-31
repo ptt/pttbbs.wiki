@@ -1,11 +1,11 @@
 可至`common.h`參考相關設定內容：
 
 ```c
-#define FN_TICKET       "ticket"
-#define FN_TICKET_END   "ticket.end"
-#define FN_TICKET_LOCK  "ticket.end.lock"
-#define FN_TICKET_ITEMS "ticket.items"
-#define FN_TICKET_RECORD "ticket.data"
+#define FN_TICKET         "ticket"
+#define FN_TICKET_END     "ticket.end"
+#define FN_TICKET_LOCK    "ticket.end.lock"
+#define FN_TICKET_ITEMS   "ticket.items"
+#define FN_TICKET_RECORD  "ticket.data"
 #define FN_TICKET_USER    "ticket.user"
 #define FN_TICKET_OUTCOME "ticket.outcome"
 ```
