@@ -13,9 +13,10 @@
   + [**Cron Tasks**](https://github.com/ptt/pttbbs/wiki/CRON): 建立與調整 BBS 所在作業系統的定期工作
   + [**Tickets**](https://github.com/ptt/pttbbs/wiki/TICKETS): 全站彩券功能開啟設定
   + [**note**](https://github.com/ptt/pttbbs/wiki/note): note 板精華區目錄 - 建議排序
+  + **bindports.conf** : 對外連接埠設定檔
 
 ### Install additional daemon:
-  + **logind**: 高效能登入前導程式 / `bindports.conf`設定
+  + **logind**: 高效能登入前導程式
   + [**fromd**](https://github.com/ptt/pttbbs/wiki/fromd): 背景伺服外部程式安裝 (故鄉)
   + [**postd & commentd**](https://github.com/ptt/pttbbs/wiki/postd): 背景伺服外部程式安裝 (文章、推文記錄)
 
