@@ -16,6 +16,7 @@
   + [**note**](https://github.com/ptt/pttbbs/wiki/note)
 
 ### Install additional daemon:
+  + **logind**
   + [**fromd**](https://github.com/ptt/pttbbs/wiki/fromd)
   + [**postd & commentd**](https://github.com/ptt/pttbbs/wiki/postd)
 
