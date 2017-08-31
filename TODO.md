@@ -1,8 +1,4 @@
 # 待撰條目
-* ### 匯入 ptt2.cc PttSrc 板重要文件
-並修正已過時內容
-* ### 設定全站樂透
-(參考`ptt.cc`的PttCurrent板及`ptt2.cc`的PttSrc板)
 * ### 安裝海量登入、小天使、看板/精華區文章(for web)服務 daemon
 * ### 設定Websocket安全連線
 * ### 如何設定 Internet 寄信/站際信箱
