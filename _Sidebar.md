@@ -1,3 +1,5 @@
+### [**Home**](https://github.com/ptt/pttbbs/wiki)
+
 ## User Guide
 
 ## Installation Guide:
@@ -10,6 +12,7 @@
 ### Configuring
   + [**pttbbs.conf**](https://github.com/ptt/pttbbs/wiki/CONFIG)
   + [**Cron Tasks**](https://github.com/ptt/pttbbs/wiki/CRON)
+  + [**Tickets**](https://github.com/ptt/pttbbs/wiki/TICKETS)
 
 ### Install additional daemon:
   + [**fromd**](https://github.com/ptt/pttbbs/wiki/fromd)
