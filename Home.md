@@ -1,11 +1,6 @@
 
 # Welcome to the pttbbs wiki!
 
-***
-
-## User Guide (完全使用者手冊)
-移植中...
-
 ## Installation Guide (程式安裝手冊)
 
 ### Install and Backup
