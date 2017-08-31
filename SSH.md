@@ -4,7 +4,7 @@
 
 ## 開放 SSH 連線
 
-其實在第0部分架站成功後, 負責接收ssh連入的程式(`/home/bbs/bin/bbsrf`)早已經編譯完成了.
+其實在架站成功後, 負責接收 ssh 連入的 shell 程式( `/home/bbs/bin/bbsrf` )早已經編譯完成了.
 
 接下來要做的只是將作業系統裡的ssh server打開,
 
