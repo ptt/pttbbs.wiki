@@ -13,6 +13,7 @@
   + [**pttbbs.conf**](https://github.com/ptt/pttbbs/wiki/CONFIG)
   + [**Cron Tasks**](https://github.com/ptt/pttbbs/wiki/CRON)
   + [**Tickets**](https://github.com/ptt/pttbbs/wiki/TICKETS)
+  + [**note**](https://github.com/ptt/pttbbs/wiki/note)
 
 ### Install additional daemon:
   + [**fromd**](https://github.com/ptt/pttbbs/wiki/fromd)
