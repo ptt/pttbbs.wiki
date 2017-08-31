@@ -6,7 +6,7 @@
 
 其實在架站成功後, 負責接收 ssh 連入的 shell 程式( `/home/bbs/bin/bbsrf` )早已經編譯完成了.
 
-接下來要做的只是將作業系統裡的ssh server打開,
+接下來要做的只是將作業系統裡的 ssh server 打開,
 
 以 Debian GNU/Linux 為例, 請先確認自己的系統已經有安裝 `openssh-server`及相關套件, 並自行以`apt-get`等指令完成安裝.
 
