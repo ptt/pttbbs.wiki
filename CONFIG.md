@@ -280,7 +280,7 @@ menu title 顯示目前的 PID, 以方便用 `gdb` 來 `attach`.
 
 也可以去查閱裡面的[程式碼](http://github.com/ptt/pttbbs)來推測可以測試開啟哪些定義
 
-**另外還有很重要的!!**
+# 重新編譯程式
 
 每次在 `pttbbs.conf` 調完設定要重新編譯前, 請先自己記得清掉之前編譯出的東西:
 ```bash
