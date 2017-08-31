@@ -20,7 +20,9 @@
   + [**postd & commentd**](https://github.com/ptt/pttbbs/wiki/postd)
 
 ###  Other Feature:
-  + [**BBSLua**](https://github.com/ptt/pttbbs/wiki/BBSLua)
+  + [**bbsctl**](https://github.com/ptt/pttbbs/wiki/bbsctl)
   + [**SSH/UTF-8**](https://github.com/ptt/pttbbs/wiki/SSH)
+  + [**BBSLua**](https://github.com/ptt/pttbbs/wiki/BBSLua)
+
 ### [**FAQ**](https://github.com/ptt/pttbbs/wiki/FAQ)
 ### [**To Do List**](https://github.com/ptt/pttbbs/wiki/TODO)
