@@ -29,6 +29,7 @@ Makefile:20: *** missing separator.  Stop.
 ```
 請安裝 `pmake`, 並將 `make` alias 成 `pmake`.
 如:
+
 	# apt-get install pmake
 	# alias make='pmake *'
 
