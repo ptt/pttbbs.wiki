@@ -24,8 +24,9 @@
   + [**postd & commentd**](https://github.com/ptt/pttbbs/wiki/postd): 背景伺服外部程式安裝 (文章、推文記錄)
 
 ### Other Feature:
-  + [**BBSLua**](https://github.com/ptt/pttbbs/wiki/BBSLua): 嘗鮮體驗 BBSLua ！
+  + [**bbsctl**](https://github.com/ptt/pttbbs/wiki/bbsctl): BBS 程序執行管理程式
   + [**SSH/UTF-8**](https://github.com/ptt/pttbbs/wiki/SSH): 開放 SSH 連線 / 連入預設顯示 UTF-8 編碼
+  + [**BBSLua**](https://github.com/ptt/pttbbs/wiki/BBSLua): 嘗鮮體驗 BBSLua ！
 
 ### [**FAQ**](https://github.com/ptt/pttbbs/wiki/FAQ): 安裝常見問題
 
