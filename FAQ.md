@@ -15,17 +15,19 @@
 
 ## 1. PttBBS 的討論區，以及如何寄送修改給官方
 
-主要討論區位於批踢踢實業坊 (telnet://ptt.cc) 的 PttCurrent 看板.
+主要討論區位於 批踢踢實業坊 ( telnet://ptt.cc ) 的 [PttCurrent 看板](https://www.ptt.cc/bbs/PttCurrent/index.html) .
 
-當你作了某些偉大的修改想與人分享時 (不管是寫了個新遊戲，或是改善了什麼界面)，可以用 svn/git/... 作出 diff 並貼在 PttCurrent 上。
+當你作了某些偉大的修改想與人分享時 (不管是寫了個新遊戲，或是改善了什麼界面)，
 
-pttbbs 的 maintainers 會視情況 (通常是考慮效能因素與安全問題) 決定要不要把這些修改整合進官方版本中。
+可以用 git 作出 diff 並貼在 PttCurrent 上，或上傳到 github 甚至 pull request
 
-如果你的修改沒進入官方 source tree 也沒關係，有興趣的其它開發者們可以自行到PttCurrent 上去抓取並套用你的修改 - 這也是 Open Source 的精神。
+pttbbs 的 maintainers 會視情況 (通常是考慮**效能因素**與**安全問題**) 決定要不要把這些修改整合進官方版本中。
+
+如果你的修改沒進入官方 source tree 也沒關係，有興趣的其它開發者們可以自行到 PttCurrent / github 上去抓取並套用你的修改 - 這也是 Open Source 的精神。
 
 ## 2. 在 Linux底下出現 Makefile 錯誤.
 
-使用 Linux, 在 compile的時候出如 
+使用 Linux, 在 compile 的時候出如 
 ```
 Makefile:20: *** missing separator.  Stop.
 ```
