@@ -81,7 +81,7 @@ auth   [success=1 default=ignore]      pam_unix.so try_first_pass nullok
 3. `bbs` 帳號不須要password 或 password 為空~~~
 
 如果原本有設定密碼:
-```sh
-passwd -d bbs
-passed -d bbsu  ## 如果有設定utf-8的ssh登入
+```
+# passwd -d bbs
+# passwd -d bbsu  ## 如果有設定utf-8的ssh登入
 ```
