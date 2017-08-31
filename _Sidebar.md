@@ -14,6 +14,7 @@
   + [**Cron Tasks**](https://github.com/ptt/pttbbs/wiki/CRON)
   + [**Tickets**](https://github.com/ptt/pttbbs/wiki/TICKETS)
   + [**note**](https://github.com/ptt/pttbbs/wiki/note)
+  + **bindports.conf**
 
 ### Install additional daemon:
   + **logind**
