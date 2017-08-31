@@ -66,7 +66,7 @@ bbsu::9999:99:Test BBS,,,:/home/bbs/:/home/bbs/bin/utf8
 
 1. /etc/ssh/sshd_config
 ```sh
-PermitEmptyPasswords yes  (預設是 no)
+PermitEmptyPasswords yes  ## 預設是 no
 ```
 2. /etc/pam.d/common-auth
 ```sh
