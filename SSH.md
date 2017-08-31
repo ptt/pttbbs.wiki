@@ -24,35 +24,34 @@ service sshd start
 ```
 ## 開放預設UTF-8編碼顯示的SSH連線
 
-concept:
+相關程式概念:
 
 `argv[0]` > symlinks or alias
 
-
-try to do:
+實作方法:
 
 ### [bbsadm]
 ```sh
 ln -s /home/bbs/bin/bbsrf /home/bbs/bin/utf8
 ```
 ### [root]
-```sh
-vipw
+```
+# vipw
 ```
 ***
 ```sh
-#ADD A USER FOR UTF8
+# ADD A USER FOR UTF8
 bbsu::9999:99:Test BBS,,,:/home/bbs/:/home/bbs/bin/utf8
 ```
 ***
-```sh
-passwd bbsu
 ```
-(or find a way to let its password empty :P)
+# passwd bbsu
+```
+(或按照下章節方法使 bbsu 不須輸入密碼即可登入)
 
-```sh
-vim /etc/ssh/sshd_config
-service ssh restart  ## check "bbsu" allowed connecting in by ssh
+```
+# vim /etc/ssh/sshd_config
+# service ssh restart  ## check "bbsu" allowed connecting in by ssh
 ```
 
 ok!
