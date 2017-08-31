@@ -38,10 +38,12 @@ Makefile:20: *** missing separator.  Stop.
 請在 `/etc/sysctl.conf` 裡面加入
 
 in FreeBSD:
+
 	kern.ipc.shmmax=104857600
 	kern.ipc.shmall=25600
 
 in Linux:
+
 	kernel.shmmax=104857600
 	kernel.shmall=25600
 
