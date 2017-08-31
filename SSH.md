@@ -12,13 +12,13 @@
 
 建議以`vim`,`nano`等文字編輯器調整相關設定檔, 以確保自身伺服器安全: (相關設定教學可以`man sshd_config`, 或查詢相關關鍵字)
 
-(以root權限)
+### 以root權限
 ```sh
 vim /etc/ssh/sshd_config
 ```
 之後將 ssh server 開啟:
 
-(以root權限)
+### 以root權限
 ```sh
 service sshd start
 ```
@@ -30,11 +30,11 @@ service sshd start
 
 實作方法:
 
-### [bbsadm]
+### 以 bbsadm 權限
 ```sh
 ln -s /home/bbs/bin/bbsrf /home/bbs/bin/utf8
 ```
-### [root]
+### 以 root 權限
 ```
 # vipw
 ```
