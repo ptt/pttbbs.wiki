@@ -147,7 +147,7 @@ p.s 原始官方文件並未採用上述指令, 可能是因為要將兩個帳�
 
 ```
 git
-pmake (部分Linux可能需要 bmake ) 
+pmake (部分 Linux 可能需要 bmake) 
 clang
 ccache
 libevent-dev
@@ -241,16 +241,16 @@ git clone http://github.com/ptt/pttbbs
 
 手冊建議:
 ```
-:     * 如果您是用 Linux系統, 請先安裝 pmake, 然後將 make alias 成 pmake *
+:     * 如果您是用 Linux系統, 請先安裝 pmake, 然後將 make alias 成 pmake
 ```
 
 也就是編譯前先記得 
 
 ```bash
-alias make='pmake *'
+$ alias make=pmake
 ```
 
-或是將以下`make`指令都改成`pmake *`
+或是將以下`make`指令都改成`pmake`
 
 也可以放在 bbsadm 家目錄(`/home/bbs`)底下的 `.bashrc` 檔案末端，這樣每次登入 bbsadm 時就自動幫你做完此步驟了
 
