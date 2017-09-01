@@ -284,5 +284,5 @@ menu title 顯示目前的 PID, 以方便用 `gdb` 來 `attach`.
 
 每次在 `pttbbs.conf` 調完設定要重新編譯前, 請先自己記得清掉之前編譯出的東西:
 ```bash
-cd ~/pttbbs; pmake * BBSHOME=/home/bbs clean all install
+$ cd ~/pttbbs; pmake BBSHOME=/home/bbs clean all install
 ```
