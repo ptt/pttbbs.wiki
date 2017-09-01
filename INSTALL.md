@@ -2,7 +2,9 @@
 
 以下內容僅參考( [6ad941c on 4 Nov 2014](https://github.com/ptt/pttbbs/commit/6ad941c731961c475192adc30795b512e5e14ad3) ) 版本的 doc/INSTALL 檔案
 
-以及近期在 ptt.cc 中 PttCurrent 看板的文章( [https://www.ptt.cc/bbs/PttCurrent/M.1493311214.A.F80.html](https://www.ptt.cc/bbs/PttCurrent/M.1493311214.A.F80.html) )
+以及近期在 ptt.cc 中 PttCurrent 看板的文章:
+
+ [https://www.ptt.cc/bbs/PttCurrent/M.1493311214.A.F80.html](https://www.ptt.cc/bbs/PttCurrent/M.1493311214.A.F80.html)
 
 若有任何需要補充與修正的地方歡迎直接修改 :)
 
@@ -250,7 +252,7 @@ git clone http://github.com/ptt/pttbbs
 $ alias make=pmake
 ```
 
-或是將以下`make`指令都改成`pmake`
+或是將以下 `make` 指令都改成 `pmake`
 
 也可以放在 bbsadm 家目錄(`/home/bbs`)底下的 `.bashrc` 檔案末端，這樣每次登入 bbsadm 時就自動幫你做完此步驟了
 
