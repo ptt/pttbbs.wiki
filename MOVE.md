@@ -273,23 +273,23 @@ libevent-dev
 
 手冊建議:
 ```
-:     * 如果您是用 Linux系統, 請先安裝 pmake, 然後將 make alias 成 pmake *
+:     * 如果您是用 Linux系統, 請先安裝 pmake, 然後將 make alias 成 pmake
 ```
 
 也就是編譯前先記得 
 
 ```bash
-alias make='pmake *'
+alias make='pmake'
 ```
 
-或是將以下`make`指令都改成`pmake *`
+或是將以下`make`指令都改成`pmake`
 
 也可以放在 bbsadm 家目錄(`/home/bbs`)底下的 `.bashrc` 檔案末端，這樣每次登入 bbsadm 時就自動幫你做完此步驟了
 
 此外也請確認自己執行`python -V`查詢版本時出現的訊息是`Python 2.X`
 
 
-在 `~/pttbbs` 下  執行 `make BBSHOME=/home/bbs ` **clean** `all install`
+在 `~/pttbbs` 下  執行 `make BBSHOME=/home/bbs clean all install`
 
 開始編譯：
 
