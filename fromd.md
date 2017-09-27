@@ -62,5 +62,5 @@ make BBSHOME=/home/bbs clean all install
     ~/pttbbs/daemon/fromd/fromd
     ~/bin/mbbsd -d -p [你要開的port]
 
-之後也可以加在 `/etc/rc.local`、`/etc/rc.local` 或是其他 shell script 裡當作
+之後也可以加在 `/etc/rc.local`、`/etc/rc.d/rc.local` 或是其他 shell script 裡當作
 開機後自動執行的腳本, 這樣以後一上自己的BBS就可以在使用者名單查看上站故鄉了
