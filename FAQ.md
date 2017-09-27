@@ -31,7 +31,7 @@ Makefile:20: *** missing separator.  Stop.
 如:
 
 	# apt-get install pmake
-	# alias make='pmake *'
+	# alias make=pmake
 
 ## 3. 加大 shared-memory
 (尚未更新及確認內容)
