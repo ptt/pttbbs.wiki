@@ -20,6 +20,7 @@
   + **logind**
   + [**fromd**](https://github.com/ptt/pttbbs/wiki/fromd)
   + [**postd & commentd**](https://github.com/ptt/pttbbs/wiki/postd)
+  + **wsproxy**
 
 ###  Other Feature:
   + [**bbsctl**](https://github.com/ptt/pttbbs/wiki/bbsctl)
