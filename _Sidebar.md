@@ -1,7 +1,5 @@
 ### [**Home**](https://github.com/ptt/pttbbs/wiki)
 
-## User Guide
-
 ## Installation Guide:
 
 ### Install and Backup
