@@ -14,7 +14,6 @@
   + [**Internet Mail**](POSTFIX): 如何設定 Internet 寄信/站際信箱
   + [**Tickets**](TICKETS): 全站彩券功能開啟設定
   + [**note**](note): note 板精華區目錄 - 建議排序
-  + **bindports.conf** : 連接埠設定檔
 
 ### Install additional daemon:
   + [**logind**](logind): 高效能登入前導程式
