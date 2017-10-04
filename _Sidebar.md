@@ -3,28 +3,28 @@
 ## Installation Guide:
 
 ### Install and Backup
-  + [**How to Install**](https://github.com/ptt/pttbbs/wiki/INSTALL)
-  + [**How To Move Your Site**](https://github.com/ptt/pttbbs/wiki/MOVE)
-  + [**Directory Structure**](https://github.com/ptt/pttbbs/wiki/STRUCTURE)
+  + [**How to Install**](INSTALL)
+  + [**How To Move Your Site**](MOVE)
+  + [**Directory Structure**](STRUCTURE)
 
 ### Configuring
-  + [**pttbbs.conf**](https://github.com/ptt/pttbbs/wiki/CONFIG)
-  + [**Cron Tasks**](https://github.com/ptt/pttbbs/wiki/CRON)
-  + [**Internet Mail**](https://github.com/ptt/pttbbs/wiki/POSTFIX)
-  + [**Tickets**](https://github.com/ptt/pttbbs/wiki/TICKETS)
-  + [**note**](https://github.com/ptt/pttbbs/wiki/note)
+  + [**pttbbs.conf**](CONFIG)
+  + [**Cron Tasks**](CRON)
+  + [**Internet Mail**](POSTFIX)
+  + [**Tickets**](TICKETS)
+  + [**note**](note)
   + **bindports.conf**
 
 ### Install additional daemon:
-  + [**logind**](../logind)
-  + [**fromd**](https://github.com/ptt/pttbbs/wiki/fromd)
-  + [**postd & commentd**](https://github.com/ptt/pttbbs/wiki/postd)
+  + [**logind**](logind)
+  + [**fromd**](fromd)
+  + [**postd & commentd**](postd)
   + **wsproxy**
 
 ###  Other Feature:
-  + [**bbsctl**](https://github.com/ptt/pttbbs/wiki/bbsctl)
-  + [**SSH/UTF-8**](https://github.com/ptt/pttbbs/wiki/SSH)
-  + [**BBSLua**](https://github.com/ptt/pttbbs/wiki/BBSLua)
+  + [**bbsctl**](bbsctl)
+  + [**SSH/UTF-8**](SSH)
+  + [**BBSLua**](BBSLua)
 
-### [**FAQ**](https://github.com/ptt/pttbbs/wiki/FAQ)
-### [**To Do List**](https://github.com/ptt/pttbbs/wiki/TODO)
+### [**FAQ**](FAQ)
+### [**To Do List**](TODO)
