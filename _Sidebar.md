@@ -16,7 +16,7 @@
   + **bindports.conf**
 
 ### Install additional daemon:
-  + **logind**
+  + [**logind**](../logind)
   + [**fromd**](https://github.com/ptt/pttbbs/wiki/fromd)
   + [**postd & commentd**](https://github.com/ptt/pttbbs/wiki/postd)
   + **wsproxy**
