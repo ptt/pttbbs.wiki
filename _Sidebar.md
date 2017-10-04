@@ -12,6 +12,7 @@
 ### Configuring
   + [**pttbbs.conf**](https://github.com/ptt/pttbbs/wiki/CONFIG)
   + [**Cron Tasks**](https://github.com/ptt/pttbbs/wiki/CRON)
+  + [**Internet Mail**](https://github.com/ptt/pttbbs/wiki/POSTFIX)
   + [**Tickets**](https://github.com/ptt/pttbbs/wiki/TICKETS)
   + [**note**](https://github.com/ptt/pttbbs/wiki/note)
   + **bindports.conf**
