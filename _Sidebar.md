@@ -13,7 +13,6 @@
   + [**Internet Mail**](POSTFIX)
   + [**Tickets**](TICKETS)
   + [**note**](note)
-  + **bindports.conf**
 
 ### Install additional daemon:
   + [**logind**](logind)
