@@ -14,13 +14,68 @@
 
 ## 建立(build) OpenResty 相關套件程式
 
+在任一目錄下執行:
+
+    -user- $ git clone https://github.com/robertabcd/openresty-debian
+    -user- $ cd openresty-debian
+    -user- $ git checkout ptt
+    -root- # ./build
+    -root- # dpkg -i artifacts/*.deb
+
 ## 下載 vstruct
+
+以下以 bbsadm 權限執行:
+
+    -bbsadm- $ cd ~bbs/pttbbs/daemon/wsproxy && mkdir lib && cd lib
+    -bbsadm- $ git clone https://github.com/toxicfrog/vstruct/
 
 ## 初步調整 nginx 相關設定
 
+```nginx
+lua_package_path ";;/home/bbs/pttbbs/daemon/wsproxy/lib/?.lua;/home/bbs/pttbbs/daemon/wsproxy/lib/?/init.lua";
+server {
+        listen 80 default_server;
+        location /bbs {
+                #set $bbs_secure 1;
+                content_by_lua_file /home/bbs/pttbbs/daemon/wsproxy/wsproxy.lua;
+        }
+}
+```
+
+- Configure wsproxy.lua (interesting variables listed)
+```lua
+local logind_addr = "unix:/home/bbs/run/logind.connfwd.sock"
+
+local origin_whitelist = {
+    ["http://www.ptt.cc"] = true,
+    ["https://www.ptt.cc"] = true,
+    ["https://robertabcd.github.io"] = true,
+    ["app://pcman"] = true,
+}
+```
+
 ## 確認權限相關
 
+確認 nginx 有執行 BBS 中 socket 的權限:
+
+    -root- # vim /etc/nginx/nginx.conf
+
+修改其開頭調整執行的使用者
+
+```nginx
+#user www-data
+user bbs
+```
+
 ## 初步測試未加密之 websocket 連線
+
+若在虛擬主機下測試且 host 為 Windows, 可由 Windows 底下可執行的 [PCMan 9.5.0 Beta ](https://github.com/pcman-bbs/pcman-windows/releases/tag/v9.5.0-beta) 連線至:
+
+    ws://{虛擬主機位置}:{設定的port}/bbs
+
+若在其他作業系統環境測試連線, 則可運用或自行開發其他 client 測試連線效果.
+
+若有顯示登入畫面且可正常登入, 即代表初步測試成功, 但若需達到安全連線之目的, 仍需有其他相關設定.
 
 ## 參考手冊
 
