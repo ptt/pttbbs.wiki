@@ -91,6 +91,6 @@ user bbs
 
 2. (client端) 離線後重連可能會使 PCMan 會發生錯誤而無回應關掉
 
-## 參考手冊
+## 參考文件
 
 * https://github.com/ptt/pttbbs/blob/master/daemon/wsproxy/README.md
