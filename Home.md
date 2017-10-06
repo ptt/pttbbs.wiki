@@ -1,5 +1,6 @@
-
 # Welcome to the pttbbs wiki!
+
+若認為內容中有任何覺得不正確的部分/細節, 可自行修改, 使這邊更加完善.
 
 ## Installation Guide (程式安裝手冊)
 
