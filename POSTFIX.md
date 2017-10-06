@@ -33,15 +33,11 @@ mydestination = $myhostname, ....
 
 我們先新增 /etc/postfix/virtual： **(請依自己的 domain name 來改變)**
 
-    /^bbs(reg)?@deer\.twbbs\.org(\.tw)?$/ bbs@mailpost.
     /^(.+)\.bbs@deer\.twbbs\.org(\.tw)?$/ $1@bbsmail.
-    /^(.+)\.brd@deer\.twbbs\.org(\.tw)?$/ $1@brdmail.
 
 然後再新增 /etc/postfix/transport：
 
     bbsmail bbsmail:
-    brdmail brdmail:
-    mailpost mailpost:
 
 新增完以後，跑下面的命令讓它產生相關的設定：
 
@@ -53,12 +49,6 @@ mydestination = $myhostname, ....
 
     # 請注意，這是沒有換行的，請自行接上：(用 tab)
     bbsmail	unix	-	n	n	-	-	pipe	flags=FR	user=bbs	argv=/home/bbs/bin/bbsmail	$mailbox
-
-    # 這也是沒有換行的，也是用 tab 接上：
-    brdmail	unix	-	n	n	-	-	pipe	flags=FR	user=bbs	argv=/home/bbs/bin/brdmail	$mailbox
-
-    # 這也是沒有換行的，也是用 tab 接上：
-    mailpost	unix	-	n	n	-	-	pipe	flags=FR	user=bbs	argv=/home/bbs/bin/mailpost
 
   設定改完以後，請輸入下列指令，讓 postfix 去重新讀入設定：
 
