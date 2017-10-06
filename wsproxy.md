@@ -31,6 +31,8 @@
 
 ## 初步調整 nginx 相關設定
 
+* 在 nginx 下加入參考設定內容，並自行調整: (建議 listen 的 port 可以設定 > 3000, 減少權限問題發生的可能)
+
 ```nginx
 lua_package_path ";;/home/bbs/pttbbs/daemon/wsproxy/lib/?.lua;/home/bbs/pttbbs/daemon/wsproxy/lib/?/init.lua";
 server {
@@ -42,7 +44,8 @@ server {
 }
 ```
 
-- Configure wsproxy.lua (interesting variables listed)
+* 調整 wsproxy.lua 相關白名單 (或在開發之 client 中自行調整):
+
 ```lua
 local logind_addr = "unix:/home/bbs/run/logind.connfwd.sock"
 
