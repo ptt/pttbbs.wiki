@@ -18,7 +18,7 @@
   + [**logind**](logind)
   + [**fromd**](fromd)
   + [**postd & commentd**](postd)
-  + **wsproxy**
+  + [**wsproxy**](wsproxy)
 
 ###  Other Feature:
   + [**bbsctl**](bbsctl)
