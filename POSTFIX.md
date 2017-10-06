@@ -65,6 +65,6 @@ mydestination = $myhostname, ....
     -root- # postfix reload
 
 # Reference 
-Thanks to
+Thanks to:
 * bamchisu.bbs＜ａｔ＞ptt.cc
 * [**MapleBBS Ver 3.10 postfix FAQ**](https://holishing.github.io/maplebbs-itoc/postfix.txt) by Gea-Suan Lin <gslin＜ａｔ＞ccca.nctu.edu.tw>
