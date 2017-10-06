@@ -19,7 +19,7 @@
   + [**logind**](logind): 高效能登入前導程式
   + [**fromd**](fromd): 背景伺服外部程式安裝 (故鄉)
   + [**postd & commentd**](postd): 背景伺服外部程式安裝 (文章、推文記錄)
-  + **wsproxy**: 開放 websocket 連線
+  + [**wsproxy**](wsproxy): 開放 websocket 連線
 
 ### Other Feature:
   + [**bbsctl**](bbsctl): BBS 程序執行管理程式
