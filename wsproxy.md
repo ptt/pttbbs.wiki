@@ -56,6 +56,10 @@ local origin_whitelist = {
     ["app://pcman"] = true,
 }
 ```
+* 調整 logind 設定 (至 `~bbs/etc/bindports.conf` 編輯)
+
+將以下行取消註解或自行加上:
+    logind unix run/logind.connfwd.sock
 
 ## 確認權限相關
 
