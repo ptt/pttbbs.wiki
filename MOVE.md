@@ -19,10 +19,9 @@
 #### 1. BBS 資料
 
 小站：
-```bash
-cd /home
-tar -zpcv -f bbs.tgz bbs        ## 若家目錄名稱有更改，請自行修正
-```
+
+    -root- # cd /home
+    -root- # tar -zpcv -f bbs.tgz bbs        ## 若家目錄名稱有更改，請自行修正
 
 大站： 請自行依照目錄規劃特性分批打包
 
@@ -38,9 +37,8 @@ tar -zpcv -f bbs.tgz bbs        ## 若家目錄名稱有更改，請自行修正
 
 2. `crontab` 匯出方式: (以`bbsadm`權限)
 
-```bash
-crontab -l >> ~/crontab.backup
-```
+    -bbsadm- $ crontab -l >> ~/crontab.backup
+
 (匯出檔名可自行調整)
 
 3. 自行從`/etc/rc.local`或`/etc/rc.d/rc.local`等地方找到你要的開機自動設定檔後，自行備份即可。 
@@ -126,7 +124,7 @@ bbs::9999:99:Test BBS,,,:/home/bbs/:/home/bbs/bin/bbsrf
 bbsadm::9999:99:Test BBS,,,:/home/bbs:/bin/bash
 ```
 
-![]( http://i.imgur.com/l9LpxYQ.png)
+![](http://i.imgur.com/l9LpxYQ.png)
 
 存檔離開 (用 `nano` 的話也是 Ctrl+X 後依照系統提示存檔)，之後系統就會提示你要 `vipw -s` 編輯另一個設定檔
 
@@ -154,10 +152,8 @@ bbs:x:99:
 
 自行將 `bbs.tgz` 用 `cp` 之類的指令移到 `/home` 底下後：
 
-```bash
-cd /home
-tar -zxv -f bbs.tgz
-```
+    -root- # cd /home
+    -root- # tar -zxv -f bbs.tgz
 
 此時利用 `ls` 等指令查閱 `/home/` ，應該可以找到 `bbs` 這個資料夾。
 
@@ -172,9 +168,7 @@ tar -zxv -f bbs.tgz
 
 之後如果遇到問題要重新設定全部資料夾的權限我會在 chown 後面再加 -R 參數
 
-```bash
-chown -R bbs:bbs /home/bbs
-```
+    -root- # chown -R bbs:bbs /home/bbs
 
 其他指令意義就參考相關教學資源.
 
@@ -216,7 +210,8 @@ libevent-dev
 ```
 
 進去 bbsadm 帳號, 確認自己在 `/home/bbs` 底下後，就可以執行：
-<br>`git clone http://github.com/ptt/pttbbs`
+
+    -bbsadm- $ git clone http://github.com/ptt/pttbbs
 
 執行過程如圖：
 
@@ -278,9 +273,7 @@ libevent-dev
 
 也就是編譯前先記得 
 
-```bash
-alias make='pmake'
-```
+    -bbsadm- $ alias make='pmake'
 
 或是將以下`make`指令都改成`pmake`
 
@@ -365,21 +358,19 @@ alias make='pmake'
 1. 把 `rc.local` 移到該放的位置，並`ls -l`確定權限為「可執行」(`x`)
 
 2. 以 `bbsadm`權限：
-```bash
-crontab ~/crontab.backup
-```
+
+    -bbsadm- $ crontab ~/crontab.backup
+
 (或你自行訂的其他檔名)
 
 不太確定要不要先記得開啟該服務:
-```bash
-sudo service rc.local start
-```
+
+    -root- # service rc.local start
 
 (近期較新的發行版採用systemd相關的啟動方式, 沒有預設會開啟)
-```bash
-sudo systemctl enable rc-local
-sudo systemctl start rc-local.service
-```
+
+    -root- # systemctl enable rc-local
+    -root- # systemctl start rc-local.service
 
 ```
 :  21.在某些情況下, pttbbs會須要一些其他的程式來輔助.
