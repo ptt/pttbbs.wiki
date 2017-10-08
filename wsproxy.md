@@ -122,4 +122,4 @@ server {
 
 ## 參考文件
 
-* https://github.com/ptt/pttbbs/blob/master/daemon/wsproxy/README.md
+* [daemon/wsproxy/README.md](https://github.com/ptt/pttbbs/blob/master/daemon/wsproxy/README.md)
