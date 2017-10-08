@@ -5,7 +5,7 @@
 * Perl程式
     * `LocalVars.pm` 設定及相關模組設定安裝 (for定期看板、水球記錄備份、相關信件寄送等)
 * BBS資料轉換
-從各家Telnet BBS系統(SOB, Maple3等)轉換資料格式至PttBBS格式，或是從早期的OpenPtt/1.0.2升級的相關程式介紹
+從各家Telnet BBS系統(SOB , Maple3 等)轉換資料格式至PttBBS格式，或是從早期的 OpenPtt / PttBBS 1.0.2 升級的相關程式介紹
 * 已知系統相關問題
     * 系統時間上限(Year 2038 Problem)
     * Big5-encoding base
