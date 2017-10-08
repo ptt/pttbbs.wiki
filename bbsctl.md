@@ -68,7 +68,7 @@ bbsctl是一個很特別的程式, 安裝有點複雜.
 
 透過 `/etc/group` 放進 bbsadm 的群組,
 
-讓她們在 login 後可以直接用 `bbsctl bbsadm` 來換成 bbsadm 的權限.
+讓他們在 login 後可以直接用 `bbsctl bbsadm` 來換成 bbsadm 的權限.
 
 ## Ref:
 * [docs/ADVANCE](https://github.com/ptt/pttbbs/blob/master/docs/ADVANCE)
