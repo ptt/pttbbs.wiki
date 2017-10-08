@@ -106,7 +106,7 @@ server {
 格式可參考nginx原本就有附的範例
 
 憑證申請可參考 https://letsencrypt.tw )
-```
+```nginx
         location /bbs {
                 set $bbs_secure 1;
                 content_by_lua_file /home/bbs/pttbbs/daemon/wsproxy/wsproxy.lua;
