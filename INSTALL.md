@@ -1,6 +1,6 @@
 # PttBBS 初步架站手冊
 
-以下內容僅參考( [6ad941c on 4 Nov 2014](https://github.com/ptt/pttbbs/commit/6ad941c731961c475192adc30795b512e5e14ad3) ) 版本的 doc/INSTALL 檔案
+以下內容僅參考( [`6ad941c`](https://github.com/ptt/pttbbs/commit/6ad941c731961c475192adc30795b512e5e14ad3) ) 版本的 doc/INSTALL 檔案
 
 以及近期在 ptt.cc 中 PttCurrent 看板的文章:
 
