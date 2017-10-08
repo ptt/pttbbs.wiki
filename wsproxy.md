@@ -90,6 +90,30 @@ user bbs
 
 但若需達到安全連線之目的, 仍需有其他相關設定.
 
+## 安全連線相關設定
+
+## 初步調整 nginx 相關設定
+
+* 在 nginx 下自行調整內容: (port 改成 443, `set $bbs_secure 1;`那行取消註解 , 加上SSL/TLS憑證檔路徑及相關設定)
+
+```nginx
+lua_package_path ";;/home/bbs/pttbbs/daemon/wsproxy/lib/?.lua;/home/bbs/pttbbs/daemon/wsproxy/lib/?/init.lua";
+server {
+        listen 443 default_server;
+```
+(中間自行加上 SSL/TLS 相關設定, 
+
+格式可參考nginx原本就有附的範例
+
+憑證申請可參考 https://letsencrypt.tw )
+```
+        location /bbs {
+                set $bbs_secure 1;
+                content_by_lua_file /home/bbs/pttbbs/daemon/wsproxy/wsproxy.lua;
+        }
+}
+```
+
 ## 相關可能發生 bug
 
 1. 從 `wsproxy` pass 到 `mbbsd` 的過程中可能會有權限問題
