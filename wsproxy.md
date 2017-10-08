@@ -116,7 +116,7 @@ server {
 
 ## 相關可能發生 bug
 
-1. 從 `wsproxy` pass 到 `mbbsd` 的過程中可能會有權限問題
+1. `wsproxy` 透過 `logind` 要 pass 到 `mbbsd` 的過程中可能會有權限相關問題 (如: `13: Permission denied`)
 
 2. (client端) 離線後重連可能會使 PCMan 會發生錯誤而無回應關掉
 
