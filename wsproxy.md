@@ -92,7 +92,12 @@ user bbs
 
 ## 安全連線相關設定
 
-## 初步調整 nginx 相關設定
+### 先申請 SSL/TLS 憑證
+
+首先需要有網域
+其他免費憑證申請可參考 https://letsencrypt.tw 
+
+### 初步調整 nginx 相關設定
 
 * 在 nginx 下自行調整內容: (port 改成 443, `set $bbs_secure 1;`那行取消註解 , 加上SSL/TLS憑證檔路徑及相關設定)
 
@@ -103,9 +108,8 @@ server {
 ```
 (中間自行加上 SSL/TLS 相關設定, 
 
-格式可參考nginx原本就有附的範例
+格式可參考nginx原本就有附的範例)
 
-憑證申請可參考 https://letsencrypt.tw )
 ```nginx
         location /bbs {
                 set $bbs_secure 1;
