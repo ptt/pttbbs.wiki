@@ -54,6 +54,14 @@ mydestination = $myhostname, ....
 
     -root- # postfix reload
 
+## 3. 郵件尚未加密
+
+雖然以上設定完成基本上就能寄信了,
+
+但因傳輸信件過程未經加密連線 (SSL/TLS)
+
+請有相關需求者, 自行找尋相關資料完成加密設定, 以確保信件傳輸之安全.
+
 # Reference 
 Thanks to:
 * bamchisu.bbs＜ａｔ＞ptt.cc
