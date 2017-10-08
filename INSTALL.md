@@ -119,9 +119,7 @@ bbs:x:99:
 
 之後如果遇到問題要重新設定全部資料夾的權限我會在 chown 後面再加 -R 參數
 
-```bash
-chown -R bbs:bbs /home/bbs
-```
+    - root- # chown -R bbs:bbs /home/bbs
 
 其他指令意義就參考相關教學.
 
@@ -143,7 +141,7 @@ p.s 原始官方文件並未採用上述指令, 可能是因為要將兩個帳�
 
 造成之後在嘗試在執行一些指令時會因為剛好沒安裝到，使得結果不如預期甚至卡住，
 
-以下是建議先安裝的套件清單，可以用 apt-get, pacman 等指令檢查自己有沒有安裝到：
+以下是建議先安裝的套件清單，可以用 `apt-get`, `pacman` 等指令檢查自己有沒有安裝到：
 
 ```
 git
@@ -172,9 +170,7 @@ libevent-dev
 
 進去 bbsadm 帳號, 確認自己在 `/home/bbs` 底下後，就可以執行：
 
-```bash
-git clone http://github.com/ptt/pttbbs
-```
+    - bbsadm- $ git clone http://github.com/ptt/pttbbs
 
 執行過程如圖：
 
@@ -246,9 +242,7 @@ git clone http://github.com/ptt/pttbbs
 
 也就是編譯前先記得 
 
-```bash
-$ alias make=pmake
-```
+    - bbsadm- $ alias make=pmake
 
 或是將以下 `make` 指令都改成 `pmake`
 
@@ -366,24 +360,20 @@ $ alias make=pmake
 如果使用 Linux，要讓開機後程式自動開啟，則也可以使用 `rc.local` 或類似系統服務
 
 不太確定要不要先記得開啟該服務:
-```bash
-sudo service rc.local start
-```
+
+    -root- # sudo service rc.local start
 
 (近期較新的發行版採用systemd相關的啟動方式, 沒有預設會開啟)
 
-```bash
-sudo systemctl enable rc-local
-sudo systemctl start rc-local.service
-```
+    -root- # systemctl enable rc-local
+    -root- # systemctl start rc-local.service
 
 然後自行建立 `/etc/rc.local` 檔案，寫進你要啟動 CurrentPtt 相關的腳本，最後一行記得加上 `exit 0`
 
 記得利用 `chmod` 等指令讓它可以被執行
 
-```bash
-sudo chmod u+x /etc/rc.local
-```
+    -root- # chmod u+x /etc/rc.local
+
 ```
 :  20. pttbbs 須要定時執行一些小 tool 來維持系統正常運作,
 :     reload cache, 備份, 節日點歌等系統資訊，或其它特殊外部程式等等.
@@ -392,9 +382,8 @@ sudo chmod u+x /etc/rc.local
 ```
 
 也就是：
-```bash
-crontab ~/pttbbs/sample/crontab
-```
+
+    -bbsadm- $ crontab ~/pttbbs/sample/crontab
 
 也可以複製一份出來自己修改後，再 `crontab` 該檔案, 或是就直接 `crontab -e` 複製貼上並編輯現行設定的檔案
 
