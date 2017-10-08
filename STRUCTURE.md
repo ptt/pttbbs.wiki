@@ -6,24 +6,23 @@
 
 * **bin/**: (放BBS主程式)
     + **account**: 上站人數統計, 節日, 動態看板... etc
-    + **backpasswd.sh**: 備份 `.PASSWD` 檔案 (`.PASSWD` 紀錄所有user資料)
-    + **bbsmail**: 從Internet寄信到BBS, `sendmail`會呼叫bbsmail處理
+    + **backpasswd.sh**: 備份 `.PASSWD` 檔案 ( `.PASSWD` 紀錄所有 user 資料)
+    + **bbsmail**: 從Internet寄信到BBS, `sendmail` 或 `postfix` 會呼叫 `bbsmail` 處理
     + **bbsrf**: 可以當作shell, 執行以後進入BBS
-    + **buildir**: 重建毀損或混亂的`.DIR`
-    + **deluserfile**: 清除user目錄下的垃圾 (看source會更清楚)
+    + **buildir**: 重建毀損或混亂的 `.DIR`
+    + **deluserfile**: 清除 user 目錄下的垃圾 (看 source 會更清楚)
     + **expire**: 文章過期清除程式, `etc/expire.conf` 也可以參考
     + **mandex**: 精華區索引程式
-    + **mbbsd**: BBS 主程式 (usage: `/home/bbs/bin/mbbsd [-d -D] [-p port]`)
+    + **mbbsd**: BBS 主程式 (basic usage: `/home/bbs/bin/mbbsd [-d -D] [-p port]`)
     + **openticket**: 彩券程式
     + **openticket.sh**: 彩券中獎 黑白棋對戰 統計資料
     + **outmail**: 寄信程式
     + **post**: 貼文章到看板 (usage: `/home/bbs/bin/post <board name> <title> <owner> <file>`)
     + **poststat**: 熱門話題統計
-    + **reaper**: 刪除過期使用者
+    + **reaper**: 刪除過期使用者 (**據說有問題, 建議不要定期執行?**)
+    + **shmctl**: share memory "暴力"調校程式 (?)
     + **topusr**: 使用者排行榜程式
     + **tunepasswd**: 在修改註冊人數上限後, 用他來調整 `.PASSWDS` (ptt2.cc PttSrc板精華區有說明)
-    + **uhash_loader**: load `.PASSWDS`
-    + **userlist**: 線上人數清單
     + **xchatd**: 開聊天室功能要enable需要執行他...
 
 * **boards/**: (所有看板資料)
@@ -32,7 +31,7 @@
 
 * **home/**: (所有使用者個人信箱、上站/交易/水球/被水桶記錄、暫存檔)
 
-* **log/**: (系統紀錄)
+* **log/**: (系統紀錄)(此目錄需要自己建立)
 
 * **man/**: (所有公佈欄+精華區資料)
 
