@@ -94,23 +94,28 @@ user bbs
 
 ### 先申請 SSL/TLS 憑證
 
-首先需要有網域
-其他免費憑證申請可參考 https://letsencrypt.tw 
+首先需先申請網域名稱，以做為憑證資訊之用
+
+一般 SSL/TLS 加密憑證購買資訊請洽相關銷售單位或詢問網域商是否提供此服務，
+
+其他免費 SSL/TLS 憑證申請與設定，可參考 https://letsencrypt.tw 
 
 ### 初步調整 nginx 相關設定
 
-* 在 nginx 下自行調整內容: (port 改成 443, `set $bbs_secure 1;`那行取消註解 , 加上SSL/TLS憑證檔路徑及相關設定)
+* 在 nginx 下自行調整內容: (port 改成 443, `set $bbs_secure 1;` 那行取消註解 , 加上SSL/TLS憑證檔路徑及相關設定)
 
 ```nginx
 lua_package_path ";;/home/bbs/pttbbs/daemon/wsproxy/lib/?.lua;/home/bbs/pttbbs/daemon/wsproxy/lib/?/init.lua";
 server {
         listen 443 default_server;
-```
-(中間自行加上 SSL/TLS 相關設定, 
 
-格式可參考nginx原本就有附的範例)
+        # (中間請自行加上 SSL/TLS 相關設定, 
+        # 其他格式可參考nginx原本就有附的範例)
 
-```nginx
+        # 憑證與金鑰的路徑
+        ssl_certificate /etc/nginx/ssl/nginx.crt;
+        ssl_certificate_key /etc/nginx/ssl/nginx.key;
+
         location /bbs {
                 set $bbs_secure 1;
                 content_by_lua_file /home/bbs/pttbbs/daemon/wsproxy/wsproxy.lua;
