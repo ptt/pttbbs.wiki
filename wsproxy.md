@@ -1,4 +1,4 @@
-# 開放 websocket 連線
+# 開啟 websocket 連線服務
 
 目前僅適用於 Debian GNU/Linux , 其他作業系統環境沒試過所以不確定 .
 
