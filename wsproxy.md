@@ -16,9 +16,9 @@
 
 在任一目錄下執行:
 
-    -user- $ git clone https://github.com/robertabcd/openresty-debian
-    -user- $ cd openresty-debian
-    -user- $ git checkout ptt
+    -anyuser- $ git clone https://github.com/robertabcd/openresty-debian
+    -anyuser- $ cd openresty-debian
+    -anyuser- $ git checkout ptt
     -root- # ./build
     -root- # dpkg -i artifacts/*.deb
 
