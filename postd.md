@@ -45,9 +45,11 @@ Google以上檔名或「Unicode補完計畫」可以找到相關資源,
 
 [https://moztw.org/docs/big5/table/uao250-b2u.txt](https://moztw.org/docs/big5/table/uao250-b2u.txt)
 
-[https://moztw.org/docs/big5/table/uao250-b2u.txt](https://moztw.org/docs/big5/table/uao250-b2u.txt)
+[https://moztw.org/docs/big5/table/uao250-b2u.txt](https://moztw.org/docs/big5/table/uao250-u2b.txt)
 
 將相關檔案下載下來並放置在 `~/pttbbs/common/sys/` 目錄裡
+
+並分別將檔名改成 `uao250-b2u.big5.txt` 、 `uao250-u2b.big5.txt`
 
 此時請先按照 `pyutil` 裡面有一個檔案 `big5_gen.py` 所附上的指示執行:
 
