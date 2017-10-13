@@ -11,7 +11,8 @@
 
 * BBS資料轉換
 
-    * 從各家Telnet BBS系統(SOB , Maple3 等)轉換資料格式至PttBBS格式，或是從早期的 OpenPtt / PttBBS 1.0.2 升級的相關程式介紹
+    * 從各家Telnet BBS系統(SOB , Maple3 等)轉換資料格式至PttBBS格式
+    * 從早期的 OpenPtt / PttBBS 1.0.2 升級的相關程式介紹
 
 * 已知系統相關問題
     * 程式碼排版混亂?
