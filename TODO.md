@@ -1,11 +1,18 @@
 # 待撰條目
+
 * 安裝 ~~海量登入~~ 、小天使、看板/精華區文章(for web)服務 daemon
+
 * ~~設定 Websocket 安全連線~~
+
 * ~~如何設定 Internet 寄信/站際信箱 (Postfix) (參考相關舊文件更新)~~
+
 * Perl程式
     * `LocalVars.pm` 設定及相關模組設定安裝 (for定期看板、水球記錄備份、相關信件寄送等)
+
 * BBS資料轉換
-從各家Telnet BBS系統(SOB , Maple3 等)轉換資料格式至PttBBS格式，或是從早期的 OpenPtt / PttBBS 1.0.2 升級的相關程式介紹
+
+    * 從各家Telnet BBS系統(SOB , Maple3 等)轉換資料格式至PttBBS格式，或是從早期的 OpenPtt / PttBBS 1.0.2 升級的相關程式介紹
+
 * 已知系統相關問題
     * 程式碼排版混亂?
     * 系統時間上限(Year 2038 Problem)
