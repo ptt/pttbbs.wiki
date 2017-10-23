@@ -26,7 +26,7 @@ bbsctl是一個很特別的程式, 安裝有點複雜.
 
 ## 權限相關須知
 
-**!!請注意,  bbsctl 是有 root setuid的, 這可能會有安全上的問題!!**
+**!!請注意,  bbsctl 是有 root set user id 的, 這可能會有安全上的問題!!** [1]
 
 其中 `bbsctl` 設計是只有該帳號有加入 bbsadm 這個 group 的人才能使用. (關於如何設定 group 請見 FAQ )
 
@@ -72,3 +72,4 @@ bbsctl是一個很特別的程式, 安裝有點複雜.
 
 ## Ref:
 * [docs/ADVANCE](https://github.com/ptt/pttbbs/blob/master/docs/ADVANCE)
+1. https://www.ptt.cc/bbs/NetSecurity/M.1507087951.A.E48.html
