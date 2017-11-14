@@ -37,22 +37,6 @@ cd ~/pttbbs/daemon/postd
 
 所以要讓相關的 python 程式順利執行, 裡面附上的相關編碼轉換套件就得先裝好:
 
-查看code裡面所需要用到的文件, 請先將兩個Big5與UTF-8互轉的編碼表下載下來:
-
-    uao250-b2u.big5.txt
-    uao250-u2b.big5.txt
-
-Google以上檔名或「Unicode補完計畫」可以找到相關資源,
-以下僅列舉看到的相關連結: 
-
-[https://moztw.org/docs/big5/table/uao250-b2u.txt](https://moztw.org/docs/big5/table/uao250-b2u.txt)
-
-[https://moztw.org/docs/big5/table/uao250-b2u.txt](https://moztw.org/docs/big5/table/uao250-u2b.txt)
-
-將相關檔案下載下來並放置在 `~/pttbbs/common/sys/` 目錄裡
-
-並分別將檔名改成 `uao250-b2u.big5.txt` 、 `uao250-u2b.big5.txt`
-
 此時請先按照 `pyutil` 裡面有一個檔案 `big5_gen.py` 所附上的指示執行:
 
 ```sh
