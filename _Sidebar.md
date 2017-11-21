@@ -25,5 +25,8 @@
   + [**SSH/UTF-8**](SSH)
   + [**BBSLua**](BBSLua)
 
+## User Interface Guide
+  + **PERMISSION**
+
 ### [**FAQ**](FAQ)
 ### [**To Do List**](TODO)
