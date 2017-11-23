@@ -274,6 +274,13 @@ menu title 顯示目前的 PID, 以方便用 `gdb` 來 `attach`.
 ```
 可手動修改上述兩項，以符合先前帳號之設定
 
+## ２２. 小天使功能
+```c
+#define PLAY_ANGEL
+#define ANGEL_CHANGE_TIMELIMIT_MINS 1
+```
+記得目前若要開啟此功能需兩行一起定義，否則無法通過編譯
+
 ***
 
 其他更多更詳盡還沒被發掘的功能
