@@ -281,6 +281,8 @@ menu title 顯示目前的 PID, 以方便用 `gdb` 來 `attach`.
 ```
 記得目前若要開啟此功能需兩行一起定義，否則無法通過編譯
 
+(by [#1PPuEF67 (PttCurrent) [ptt.cc]](https://www.ptt.cc/bbs/PttCurrent/M.1499956111.A.187.html) )
+
 ***
 
 其他更多更詳盡還沒被發掘的功能
