@@ -289,6 +289,12 @@ menu title 顯示目前的 PID, 以方便用 `gdb` 來 `attach`.
 ```
 存放點歌數量的上限是：動態看板上限數-100
 
+##　２４. 設定存放帳號審核紀錄的看板/檔案名稱
+```c
+#define BN_ID_RECORD
+#define FN_ID_RECORD
+```
+
 ***
 
 其他更多更詳盡還沒被發掘的功能
