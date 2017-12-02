@@ -13,11 +13,11 @@
     + **deluserfile**: 清除 user 目錄下的垃圾 (看 source 會更清楚)
     + **expire**: 文章過期清除程式, `etc/expire2.conf` 可以參考
     + **mandex**: 精華區索引程式
-    + **mbbsd**: BBS 主程式 (basic usage: `/home/bbs/bin/mbbsd [-d -D] [-p port]`)
+    + **mbbsd**: BBS 主程式 (basic usage: `bin/mbbsd [-d -D] [-p port]`)
     + **openticket**: 彩券程式
     + **openticket.sh**: 彩券中獎 黑白棋對戰 統計資料
     + **outmail**: 寄信程式
-    + **post**: 貼文章到看板 (usage: `/home/bbs/bin/post <board name> <title> <owner> <file>`)
+    + **post**: 貼文章到看板 (usage: `bin/post <board name> <title> <owner> <file>`)
     + **poststat**: 熱門話題統計
     + **reaper**: 刪除過期使用者 (**據說會讓** `.PASSWD` **檔壞掉, 建議不要執行**(?))
     + **shmctl**: share memory "暴力"調校程式 (?)
