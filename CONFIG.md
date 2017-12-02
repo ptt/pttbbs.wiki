@@ -283,6 +283,12 @@ menu title 顯示目前的 PID, 以方便用 `gdb` 來 `attach`.
 
 (by [#1PPuEF67 (PttCurrent) [ptt.cc]](https://www.ptt.cc/bbs/PttCurrent/M.1499956111.A.187.html) )
 
+## ２３. 調整 note 板動態看板上限
+```c
+#define MAX_ADBANNER (500)
+```
+存放點歌數量的上限是：動態看板上限數-100
+
 ***
 
 其他更多更詳盡還沒被發掘的功能
