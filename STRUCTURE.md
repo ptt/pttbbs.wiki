@@ -11,7 +11,7 @@
     + **bbsrf**: 可以當作shell, 執行以後進入BBS
     + **buildir**: 重建毀損或混亂的 `.DIR`
     + **deluserfile**: 清除 user 目錄下的垃圾 (看 source 會更清楚)
-    + **expire**: 文章過期清除程式, `etc/expire.conf` 也可以參考
+    + **expire**: 文章過期清除程式, `etc/expire2.conf` 可以參考
     + **mandex**: 精華區索引程式
     + **mbbsd**: BBS 主程式 (basic usage: `/home/bbs/bin/mbbsd [-d -D] [-p port]`)
     + **openticket**: 彩券程式
