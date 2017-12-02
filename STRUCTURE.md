@@ -22,7 +22,7 @@
     + **reaper**: 刪除過期使用者 (**據說會讓** `.PASSWD` **檔壞掉, 建議不要執行**(?))
     + **shmctl**: share memory "暴力"調校程式 (?)
     + **topusr**: 使用者排行榜程式
-    + **xchatd**: 開聊天室功能要enable需要執行他...
+    + **xchatd**: 聊天室daemon
 
 * **boards/**: (所有看板資料)
 
