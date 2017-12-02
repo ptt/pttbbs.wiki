@@ -19,7 +19,7 @@
     + **outmail**: 寄信程式
     + **post**: 貼文章到看板 (usage: `/home/bbs/bin/post <board name> <title> <owner> <file>`)
     + **poststat**: 熱門話題統計
-    + **reaper**: 刪除過期使用者 (**據說會讓** `.PASSWD` 檔壞掉, 建議不要執行**(?))
+    + **reaper**: 刪除過期使用者 (**據說會讓** `.PASSWD` **檔壞掉, 建議不要執行**(?))
     + **shmctl**: share memory "暴力"調校程式 (?)
     + **topusr**: 使用者排行榜程式
     + **xchatd**: 開聊天室功能要enable需要執行他...
