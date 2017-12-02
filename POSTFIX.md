@@ -43,7 +43,7 @@ mydestination = $myhostname, ....
 
     -root- # postmap hash:/etc/postfix/transport
 
-然後我們要告訴 postfix，bbsmail、brdmail 以及 mailpost 這三個 mailer 到底是那三隻程式負責。
+然後我們要告訴 postfix，bbsmail 這個 mailer 到底是那隻程式負責。
 
 修改 /etc/postfix/master.cf，加到最後面：
 
