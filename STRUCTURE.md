@@ -67,6 +67,7 @@
       + **commentd/**: 推文記錄服務 (experimental)
       + **fromd/**: 故鄉查詢
       + **logind/**: 海量登入前導程式
+      + **mand/**: 精華區文章服務 (for web)
       + **postd/**: 文章記錄服務 (experimental)
       + **regmaild/**: 註冊 email 相關服務
       + **utmpd/**: utmp cache server (experimental)
