@@ -289,7 +289,7 @@ menu title 顯示目前的 PID, 以方便用 `gdb` 來 `attach`.
 ```
 存放點歌數量的上限是：動態看板上限數-100
 
-##　２４. 設定存放帳號審核紀錄的看板/檔案名稱
+## ２４. 設定存放帳號審核紀錄的看板/檔案名稱
 ```c
 #define BN_ID_RECORD
 #define FN_ID_RECORD
@@ -305,5 +305,5 @@ menu title 顯示目前的 PID, 以方便用 `gdb` 來 `attach`.
 
 每次在 `pttbbs.conf` 調完設定要重新編譯前, 請先自己記得清掉之前編譯出的東西:
 ```bash
-$ cd ~/pttbbs; pmake BBSHOME=/home/bbs clean all install
+$ cd ~/pttbbs; pmake clean all install
 ```
