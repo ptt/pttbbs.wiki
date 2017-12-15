@@ -8,8 +8,8 @@
 
 * 非官方/官方不再維護功能之套用與測試
     1. 天氣預報
-    2. 定時發送全站水球
-    3. 轉信功能設定
+    2. 全站水球簡單腳本 ( [ref](https://github.com/clamtestbbs/timereminder) )
+    3. 轉信功能設定 ( [ref](https://github.com/clamtestbbs/pttbbs-inndtest) )
 
 * Perl程式
     * `LocalVars.pm` 設定及相關模組設定安裝 (for定期看板備份、水球整理、相關信件寄送等)
