@@ -123,12 +123,6 @@ server {
 }
 ```
 
-## 相關可能發生 bug
-
-1. `wsproxy` 透過 `logind` 要 pass 到 `mbbsd` 的過程中可能會有權限相關問題 (如: `13: Permission denied`)
-
-2. (client端) 離線後重連可能會使 PCMan 會發生錯誤而無回應關掉
-
 ## 參考文件
 
 * [daemon/wsproxy/README.md](https://github.com/ptt/pttbbs/blob/master/daemon/wsproxy/README.md)
