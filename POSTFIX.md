@@ -11,6 +11,20 @@ myhostname = <你申請的domain>
 ```
 mydestination = $myhostname, ....
 ```
+若相關單位沒有提供相關的服務，請將 relay host 設定成自己的主機、區網中其他相關主機或是設定為空白：
+像是
+```
+relayhost = 127.0.0.1
+```
+或
+```
+relayhost = 192.168.1.1
+```
+或
+```
+relayhost = 
+```
+
 接著重開postfix: 
 
     -root- # service postfix restart
