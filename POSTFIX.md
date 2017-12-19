@@ -11,7 +11,7 @@ myhostname = <你申請的domain>
 ```
 mydestination = $myhostname, ....
 ```
-若相關單位沒有提供相關的服務，請將 relay host 設定成自己的主機、區網中其他相關主機或是設定為空白：
+若相關單位沒有提供相關的 mail relay server 服務，請將 relay host 設定成自己的主機、區網中其他相關主機或是設定為空白：
 像是
 ```
 relayhost = 127.0.0.1
