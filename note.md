@@ -21,3 +21,5 @@
      5. ◆ <廣告> 動態看板                             SYSOP        [12/14/17]
      6. ◆ <新聞> 動態看板                             SYSOP        [12/14/17]
 ```
+
+ref: https://github.com/ptt/pttbbs/blob/6461cb/mbbsd/ordersong.c#L217
