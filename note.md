@@ -22,4 +22,4 @@
      6. ◆ <新聞> 動態看板                             SYSOP        [12/14/17]
 ```
 
-ref: https://github.com/ptt/pttbbs/blob/6461cb/mbbsd/ordersong.c#L217
+ref: https://github.com/ptt/pttbbs/blob/master/mbbsd/ordersong.c#L216
