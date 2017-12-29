@@ -6,7 +6,7 @@
 
 如果是在 64bit 的作業系統編譯安裝 PttBBS, 請記得開啟以下兩個定義：
 ```c
-#define SHMALIGNEDSIZE (1048576*4)
+#define SHMALIGNEDSIZE (1048576*4)     // FreeBSD 使用者可以不加此定義
 #define TIMET64
 ```
 不然會出現 `undefined reference to ....` 之類的錯誤編譯訊息
@@ -295,6 +295,18 @@ menu title 顯示目前的 PID, 以方便用 `gdb` 來 `attach`.
 #define FN_ID_RECORD
 ```
 
+## ２５. 使用者條款
+```c
+#define HAVE_USERAGREEMENT "etc/UserAgreement"
+//#define HAVE_USERAGREEMENT_VERSION "etc/UserAgreementVersion"
+//#define HAVE_USERAGREEMENT_ACCEPTABLE "etc/UserAgreementAcceptable"
+```
+啟用使用者條款時，若沒有要讓舊使用者再度同意才能進站的需要
+
+只要定義 `HAVE_USERAGREEMENT` 為 `"etc/UserAgreement"` 即可
+
+記得自行至相關目錄下加指定檔案
+
 ***
 
 其他更多更詳盡還沒被發掘的功能
@@ -305,5 +317,5 @@ menu title 顯示目前的 PID, 以方便用 `gdb` 來 `attach`.
 
 每次在 `pttbbs.conf` 調完設定要重新編譯前, 請先自己記得清掉之前編譯出的東西:
 ```bash
-$ cd ~/pttbbs; pmake clean all install
+$ cd ~/pttbbs; make clean all install
 ```
