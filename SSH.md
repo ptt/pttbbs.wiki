@@ -62,7 +62,7 @@ bbsu::9999:99:Test BBS,,,:/home/bbs/:/home/bbs/bin/utf8
 
 ## 如何讓 SSH 無密碼直接登入 BBS 介面
 
-以下以 Debian 9 為例:
+以下以 Debian Stretch 為例:
 
 1. /etc/ssh/sshd_config
 ```sh
