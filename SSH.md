@@ -38,12 +38,12 @@ ln -s /home/bbs/bin/bbsrf /home/bbs/bin/utf8
 ```
 # vipw
 ```
-***
+
 ```sh
 # ADD A USER FOR UTF8
 bbsu::9999:99:Test BBS,,,:/home/bbs/:/home/bbs/bin/utf8
 ```
-***
+
 ```
 # passwd bbsu
 ```
@@ -78,7 +78,7 @@ auth   [success=1 default=ignore]      pam_unix.so try_first_pass nullok
 ```
 (習慣是把原本的先複製下來後註解掉, 加上自己新的設定)
 
-3. `bbs` 帳號不須要password 或 password 為空~~~
+3. `bbs` 帳號不須要password 或 password 為空
 
 如果原本有設定密碼:
 ```
