@@ -10,6 +10,7 @@
 ### Configuring
   + [**pttbbs.conf**](CONFIG)
   + [**Cron Tasks**](CRON)
+  + [**rc.local**](rc.local)
   + [**Internet Mail**](POSTFIX)
   + [**Tickets**](TICKETS)
   + [**note**](note)
