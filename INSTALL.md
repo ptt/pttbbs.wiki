@@ -223,11 +223,11 @@ make clean all install
 
 若確定自己是要架新站：
 
-請執行 cd sample; make install
+請執行 `cd sample; make install`
 
 ![](http://i.imgur.com/ZhvxxzS.png)
 
-然後執行 cd /home/bbs; bin/initbbs -DoIt
+然後執行 `cd /home/bbs; bin/initbbs -DoIt`
 
 *如果參數沒打對的話會出現一些訊息：
 
@@ -239,7 +239,7 @@ make clean all install
 
 若一切都很順利的話, 這樣子大概就安裝完了, 接下來是啟動 bbs 的部份.
 
-執行 bin/shmctl init (*註1, *註2)
+執行 `bin/shmctl init` (*註1, *註2)
 
 順利的話畫面大概會如下：
 
@@ -268,8 +268,6 @@ telnet localhost 23
 
 ![](http://i.imgur.com/FgIgPtW.png)
 
-***
-
 ## ８. 取得站長權限
 
 new 一個帳號叫SYSOP, 然後 logout再 login, 這樣子就會擁有站長權限囉~
@@ -280,3 +278,27 @@ new 一個帳號叫SYSOP, 然後 logout再 login, 這樣子就會擁有站長權
 
 
 ***其他部分或此條目未詳盡之處，將再另開條目補充，這裡只敘述快速架設的方法。***
+
+註:
+
+1. 這個程式是在 initial shared memory 用的, 只有開機後第一次執行, 或是你手動清除 shm 後才需要執行
+
+2. 如果您跑了 `shmctl init` 或 `uhash_loader` 並沒有看到
+```
+      total XXXXX names loaded.
+```
+   而是看到其他的錯誤訊息，例如 
+```
+[shmget error] key = 4cc, errno = 22: Invalid argument)
+```
+可能是您作業系統 shared-memory 上限不足, 請參考 docs/FAQ 中加大 shared-memory 部份的說明.
+
+3. `bin/mbbsd -p 23` 是指定要 bind 23 port, 依照 UNIX 規定, 
+
+1024 以下的 port 須要有 root 權限, 所以如果要 bind 23 port 的話就要用 root 去執行, 
+
+3000 port 則不需要. 可以參考 `docs/ADVANCE` 安裝好 [bbsctl](bbsctl) , 
+
+之後您就可以透過 `bbsctl` 直接在其他權限下 (如 `bbsadm` ) 來啟動可以 bind port 23 的 `mbbsd`. 
+
+對於 ptt/ptt2 規模的超級大站，還有另一個選擇是使用 `daemon/logind` 。
