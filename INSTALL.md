@@ -289,7 +289,7 @@ new 一個帳號叫SYSOP, 然後 logout再 login, 這樣子就會擁有站長權
 ```
    而是看到其他的錯誤訊息，例如 
 ```
-[shmget error] key = 4cc, errno = 22: Invalid argument)
+[shmget error] key = 4cc, errno = 22: Invalid argument
 ```
 可能是您作業系統 shared-memory 上限不足, 請參考 docs/FAQ 中加大 shared-memory 部份的說明.
 
