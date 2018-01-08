@@ -11,6 +11,7 @@
 
 ### Configuring
   + [**pttbbs.conf**](CONFIG): 調整編譯設定檔 / 重新編譯程式
+  + [**rc.local**](rc.local): 開機自動啟動 BBS
   + [**Cron Tasks**](CRON): 建立與調整 BBS 所在作業系統的定期工作
   + [**Internet Mail**](POSTFIX): 如何設定 Internet 寄信/站際信箱
   + [**Tickets**](TICKETS): 全站彩券功能開啟設定
