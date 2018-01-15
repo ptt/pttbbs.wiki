@@ -2,14 +2,12 @@
 
 若認為內容中有任何覺得不正確的部分/細節, 可自行修改, 使這邊更加完善.
 
-## Installation Guide (程式安裝手冊)
-
-### Install and Backup
+## Install and Backup
   + [**How to Install**](INSTALL): PttBBS 初步架站手冊
   + [**How To Move Your Site**](MOVE): BBS資料搬家步驟
   + [**Directory Structure**](STRUCTURE): BBS 目錄與程式規劃
 
-### Configuring
+## Configuring
   + [**pttbbs.conf**](CONFIG): 調整編譯設定檔 / 重新編譯程式
   + [**rc.local**](rc.local): 開機自動啟動 BBS
   + [**Cron Tasks**](CRON): 建立與調整 BBS 所在作業系統的定期工作
@@ -17,17 +15,17 @@
   + [**Tickets**](TICKETS): 全站彩券功能開啟設定
   + [**note**](note): note 板精華區目錄 - 建議排序
 
-### Install additional daemon:
+## Install additional daemon:
   + [**logind**](logind): 高效能登入前導程式
   + [**fromd**](fromd): 背景伺服外部程式安裝 (故鄉)
   + [**postd & commentd**](postd): 背景伺服外部程式安裝 (文章、推文記錄)
   + [**wsproxy**](wsproxy): 開啟 websocket 連線服務
 
-### Other Feature:
+## Other Feature:
   + [**bbsctl**](bbsctl): BBS 程序執行管理程式
   + [**SSH/UTF-8**](SSH): 開放 SSH 連線 / 連入預設顯示 UTF-8 編碼
   + [**BBSLua**](BBSLua): 嘗鮮體驗 BBSLua ！
 
-### [**FAQ**](FAQ): 安裝常見問題
+## [**FAQ**](FAQ): 安裝常見問題
 
-### [**To Do List**](TODO): 待撰條目
+## [**To Do List**](TODO): 待撰條目
