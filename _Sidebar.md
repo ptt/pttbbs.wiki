@@ -1,7 +1,5 @@
 ### [**Home**](https://github.com/ptt/pttbbs/wiki)
 
-## Installation Guide:
-
 ### Install and Backup
   + [**How to Install**](INSTALL)
   + [**How To Move Your Site**](MOVE)
@@ -26,8 +24,6 @@
   + [**SSH/UTF-8**](SSH)
   + [**BBSLua**](BBSLua)
 
-## User Interface Guide
-  + **PERMISSION**
-
 ### [**FAQ**](FAQ)
+
 ### [**To Do List**](TODO)
