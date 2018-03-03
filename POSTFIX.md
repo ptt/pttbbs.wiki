@@ -33,7 +33,7 @@ relayhost =
 
 ## 2. 從站外收信
 
-若為 Debian Linux , 請確認有安裝 `postfix-pcre` 套件, 並確認相關指令 (如: `postmap` ) 可被執行
+若為 Debian GNU/Linux , 請確認有安裝 `postfix-pcre` 套件, 並確認相關指令 (如: `postmap` ) 可被執行
 
 以下是以 deer.twbbs.org 為例，請自己改成你的 hostname。
 
