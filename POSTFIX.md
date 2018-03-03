@@ -62,7 +62,7 @@ relayhost =
 修改 /etc/postfix/master.cf，加到最後面：
 
     # 請注意，這是沒有換行的，請自行接上：(用 tab)
-    bbsmail	unix	-	n	n	-	-	pipe	flags=FR	user=bbs	argv=/home/bbs/bin/bbsmail	$mailbox
+    bbsmail	unix	-	n	n	-	-	pipe	flags=FR	user=bbs	argv=/home/bbs/bin/bbsmail $mailbox
 
   設定改完以後，請輸入下列指令，讓 postfix 去重新讀入設定：
 
