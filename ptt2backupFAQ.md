@@ -62,4 +62,4 @@ https://sourceforge.net/projects/chika/
 
 沒有測試過很多次，不保證穩定
 
-### d. [編譯安裝一個 PttBBS](INSTALL) 自己看
+### d. [編譯安裝一個 PttBBS](INSTALL) [自己看](ptt2backupExport)
