@@ -70,8 +70,9 @@
 可先 [點此](Dependency) 檢查，需要預先安裝的套件清單：
 
 例如在 Ubuntu 環境下，就可以用 `apt-get` 執行以下指令：
+
 ```
-sudo apt-get install -y git python bmake clang ccache libevent-dev
+    - root - # apt-get install -y git python bmake clang ccache libevent-dev
 ```
 
 ## ３. 取得 PttBBS 原始碼
@@ -88,7 +89,7 @@ sudo apt-get install -y git python bmake clang ccache libevent-dev
 
 進去 bbsadm 帳號, 確認自己在 `/home/bbs` 底下後，就可以執行：
 ```
-    git clone http://github.com/ptt/pttbbs
+    - bbsadm - $ git clone http://github.com/ptt/pttbbs
 ```
 執行過程如圖：
 
@@ -96,11 +97,11 @@ sudo apt-get install -y git python bmake clang ccache libevent-dev
 
 * 您可以在該目錄下直接透過 git pull 更新至 pttbbs 較新的修改. 如:
 ```
-    cd /home/bbs/pttbbs; git pull; git rebase
+    - bbsadm - $ cd /home/bbs/pttbbs; git pull; git rebase
 ```
 * 如果您的 pttbbs.conf並不存在, 可以拷一份預設的來用:
 ```
-    cd /home/bbs/pttbbs; cp sample/pttbbs.conf pttbbs.conf
+    - bbsadm - $ cd /home/bbs/pttbbs; cp sample/pttbbs.conf pttbbs.conf
 ```
 
 ## ４. 修改 pttbbs.conf 
@@ -112,7 +113,7 @@ sudo apt-get install -y git python bmake clang ccache libevent-dev
 (像是 `gedit` , `vim` 或其它介面等)，如用以下指令：
 
 ```
-gedit --encoding=big5 pttbbs.conf 
+    - bbsadm - $ gedit --encoding=big5 pttbbs.conf 
 ```
 即可順利開啟
 
@@ -166,7 +167,7 @@ gedit --encoding=big5 pttbbs.conf
 
 編譯前先記得 
 ```
-alias make=pmake
+    - bbsadm - $ alias make=pmake
 ```
 或是將以下 `make` 指令都改成 `pmake` 或 `bmake`
 
@@ -179,7 +180,7 @@ alias make=pmake
 即可在 `/home/bbs/pttbbs` 下執行 
 
 ```
-make all install clean 
+    - bbsadm - $ make all install clean 
 ```
 
 開始編譯：
@@ -215,12 +216,16 @@ make all install clean
 
 若確定自己是要架新站：
 
-請執行 `cd sample; make install`
-
+請執行
+```
+    - bbsadm - $ cd ~/pttbbs/sample; make install
+```
 ![](http://i.imgur.com/ZhvxxzS.png)
 
-然後執行 `cd /home/bbs; bin/initbbs -DoIt`
-
+然後執行 
+```
+    - bbsadm - $ cd /home/bbs; bin/initbbs -DoIt
+```
 *如果參數沒打對的話會出現一些訊息：
 
 ![](http://i.imgur.com/mlZum4f.png)
@@ -231,21 +236,27 @@ make all install clean
 
 若一切都很順利的話, 這樣子大概就安裝完了, 接下來是啟動 bbs 的部份.
 
-執行 `bin/shmctl init` (*註1, *註2)
+執行 
+```
+    - bbsadm - $ ~/bin/shmctl init
+```
+ (*註1, *註2)
 
 順利的話畫面大概會如下：
 
 ![](http://i.imgur.com/156rX4D.png)
 
-用 root 執行 bin/mbbsd -p 23 -d (*註3)
-
+用 root 執行 
+```
+    - root - # /home/bbs/bin/mbbsd -p 23 -d` (*註3)
+```
 其中 -d 是指定 daemon mode. 若連線有問題需要方便測試時可以先不加 -d，
 
 用別窗直接進行連線以方便找出問題。
 
 測試整個系統是否完成:
 ```
-telnet localhost 23 
+    - anyuser - $ telnet localhost 23 
 ```
 看看 (或其他設定的Port)
 
