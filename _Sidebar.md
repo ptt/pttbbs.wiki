@@ -17,7 +17,7 @@
   + [**rc.local**](rc.local)
   + [**Internet Mail**](POSTFIX)
   + [**Tickets**](TICKETS)
-  + [**note**](note)
+  + [**Note**](Note)
 
 ### Install additional daemon:
   + [**logind**](logind)
