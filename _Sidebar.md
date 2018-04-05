@@ -3,9 +3,11 @@
 ### Install and Backup
   + [**Dependency**](Dependency)
   + [**How to Install**](INSTALL)
+  + [**Directory Structure**](STRUCTURE)
+
+### Backup
   + [**How To Move Your Site**](MOVE)
   + [**Personal Board Backup**](ptt2backup)
-  + [**Directory Structure**](STRUCTURE)
 
 ### Configuring
   + [**pttbbs.conf**](CONFIG)
