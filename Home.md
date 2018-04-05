@@ -10,6 +10,8 @@
 ## Backup
   + [**How To Move Your Site**](MOVE): BBS資料搬家步驟
   + [**Personal Board Backup**](ptt2backup): 如何備份個人看板
+  + [**Personal Backup FAQ**](ptt2backupFAQ): 個板備份常見問題
+  + [**Personal Backup Export**](ptt2backupExport): 匯出備份個板至其他 Current Ptt
 
 ## Configuring
   + [**pttbbs.conf**](CONFIG): 調整編譯設定檔 / 重新編譯程式
