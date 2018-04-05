@@ -1,5 +1,13 @@
 # bbsctl - BBS 程序執行管理程式
 
+## 權限相關須知
+
+**!!請注意,  bbsctl 是有 root set user id 的, 這可能會有安全上的問題!!** [1]
+
+其中 `bbsctl` 設計是只有該帳號有加入 bbsadm 這個 group 的人才能使用. (關於如何設定 group 請見 FAQ )
+
+您應該至少要將 bbs 和 bbsadm 這兩個帳號加入 bbsadm 這個 group
+
 ## 安裝
 
 bbsctl是一個很特別的程式, 安裝有點複雜.
@@ -23,14 +31,6 @@ bbsctl是一個很特別的程式, 安裝有點複雜.
  (其中 `$(BBSHOME)` 請用您所設的 bbs 路徑代替, 如 `/home/bbs` )
 
 如此您將可以在任何一個目錄下使用 `bbsctl`
-
-## 權限相關須知
-
-**!!請注意,  bbsctl 是有 root set user id 的, 這可能會有安全上的問題!!** [1]
-
-其中 `bbsctl` 設計是只有該帳號有加入 bbsadm 這個 group 的人才能使用. (關於如何設定 group 請見 FAQ )
-
-您應該至少要將 bbs 和 bbsadm 這兩個帳號加入 bbsadm 這個 group
 
 ## 指令簡介
 
