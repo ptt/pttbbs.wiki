@@ -1,6 +1,6 @@
 ### [**Home**](https://github.com/ptt/pttbbs/wiki)
 
-### Install and Backup
+### Install
   + [**Dependency**](Dependency)
   + [**How to Install**](INSTALL)
   + [**Directory Structure**](STRUCTURE)
