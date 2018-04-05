@@ -18,7 +18,7 @@ pttbbs 的 maintainers 會視情況 (通常是考慮**效能因素**與**安全�
 ```
 Makefile:20: *** missing separator.  Stop.
 ```
-請安裝 `pmake`, 並將 `make` alias 成 `pmake`.
+請安裝 `bmake`, 並將 `make` alias 成 `bmake` 或 `pmake`.
 如:
 
 	- root -   # apt-get install pmake
@@ -64,7 +64,3 @@ in Linux:
 ## 5. 五子棋盤沒有出現
 
 請將 `sample/etc/@five` 拷貝到 `~bbs/etc/` 即可.
-
-## 6. 如何讓用 ssh方式進 bbs不用密碼
-
-請參考[此文](https://github.com/ptt/pttbbs/wiki/SSH#%E5%A6%82%E4%BD%95%E8%AE%93-ssh-%E7%84%A1%E5%AF%86%E7%A2%BC%E7%9B%B4%E6%8E%A5%E7%99%BB%E5%85%A5-bbs-%E4%BB%8B%E9%9D%A2)
