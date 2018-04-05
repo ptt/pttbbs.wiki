@@ -18,10 +18,11 @@ python/stable,now 2.7.13-2 amd64
 
 以下為 pttbbs 在 CentOS Linux 7 的相關相依套件列表，大致亦適用於其他版本或 Fedora：
 ```
-ccache.x86_64                                3.3.4-1.el7                                      @epel    
-clang.x86_64                                 3.4.2-8.el7                                      @epel    
-git.x86_64                                   1.8.3.1-12.el7_4                                 @updates 
-python.x86_64                                2.7.5-58.el7                                     @anaconda
+ccache.x86_64               3.3.4-1.el7            epel    
+clang.x86_64                3.4.2-8.el7            epel    
+git.x86_64                  1.8.3.1-12.el7_4       updates 
+libevent-devel.x86_64       2.0.21-4.el7           base
+python.x86_64               2.7.5-58.el7           anaconda
 ```
 
 * CentOS 沒有提供 `bmake` 套件，請自行至 http://crufty.net/ftp/pub/sjg/ 下載相關版本，並自行用 root 權限 ./boot-strap --install 安裝。
@@ -39,5 +40,6 @@ python.x86_64                                2.7.5-58.el7                       
 ```
 ccache-3.3.5                   Tool to minimize the compile time of C/C++ programs
 git-2.16.3                     Distributed source code management tool
+libevent-2.1.8_1               API for executing callback functions on events or timeouts
 python-2.7_3,2                 "meta-port" for the default version of Python interpreter
 ```
