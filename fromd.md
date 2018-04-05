@@ -49,13 +49,12 @@ cd ~/pttbbs/daemon/fromd/
 ```
 檢查裡面的 `Makefile` 檔案, 確認要 `make` (`pmake *`)的指令後, 執行:
 ```sh
-make clean ## 第一次安裝不需做此步驟
-make fromd
+make fromd clean
 ```
 重新編譯整個CurrentPtt程式:
 ```sh
 cd ~/pttbbs
-make BBSHOME=/home/bbs clean all install
+make clean && make all install clean
 ```
 將相關程式 kill 掉後重新啟動: (或直接reboot, 讓作業系統重新開機)
 
