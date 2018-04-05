@@ -4,7 +4,7 @@
 
 ## ０. 安裝作業系統
 
-可以編譯原始碼安裝該此程式的平台：Linux、FreeBSD
+可以編譯原始碼安裝該此程式的平台：Linux 各發行版、FreeBSD
 
 在這裡的記錄用的 Linux 發行版：*Ubuntu 16.04.2 Desktop 64bit*
 
