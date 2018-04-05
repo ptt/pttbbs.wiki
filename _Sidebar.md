@@ -8,6 +8,8 @@
 ### Backup
   + [**How To Move Your Site**](MOVE)
   + [**Personal Board Backup**](ptt2backup)
+  + [**Personal Backup FAQ**](ptt2backupFAQ)
+  + [**Personal Backup Export**](ptt2backupExport)
 
 ### Configuring
   + [**pttbbs.conf**](CONFIG)
