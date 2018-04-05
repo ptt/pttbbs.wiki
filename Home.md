@@ -19,7 +19,7 @@
   + [**Cron Tasks**](CRON): 建立與調整 BBS 所在作業系統的定期工作
   + [**Internet Mail**](POSTFIX): 如何設定 Internet 寄信/站際信箱
   + [**Tickets**](TICKETS): 全站彩券功能開啟設定
-  + [**note**](note): note 板精華區目錄 - 建議排序
+  + [**Note**](Note): note 板精華區目錄 - 建議排序
 
 ## Install additional daemon:
   + [**logind**](logind): 高效能登入前導程式
