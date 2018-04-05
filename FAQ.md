@@ -6,7 +6,7 @@
 
 當你作了某些偉大的修改想與人分享時 (不管是寫了個新遊戲，或是改善了什麼界面)，
 
-可以用 git 作出 diff 並貼在 PttCurrent 上，或上傳到 github 甚至 pull request
+可以用 `git format-patch` 作出 diff 並貼在 PttCurrent 上，或上傳到 github 甚至 pull request
 
 pttbbs 的 maintainers 會視情況 (通常是考慮**效能因素**與**安全問題**) 決定要不要把這些修改整合進官方版本中。
 
