@@ -23,6 +23,8 @@
 
 ( Ubuntu 在工具列展開後顯示的搜尋列輸入 terminal 即可找到該程式 )
 
+或直接 ssh 連線至工作站操作亦可
+
 ![](https://i.imgur.com/Rqn3VwH.png)
 
 輸入 `sudo su -` 再打自己密碼後，即可獲得該權限。
@@ -51,7 +53,7 @@
 5. 執行 `chown -R bbs:bbs /home/bbs`
 6. 執行 `chmod 700 /home/bbs`
 
-以上步驟也可以使用 `addgroup`、`adduser` 等指令完成 (`man addgroup` 或 `man adduser` 照說明以及前面提到各帳號的重要資訊弄即可)
+以上步驟也可以使用 `groupadd`、`useradd` 等指令完成 (`man groupadd` 或 `man useradd` 照說明以及前面提到各帳號的重要資訊弄即可)
 
 * ps 原始官方文件並未採用上述指令, 可能是因為要將兩個帳號名稱實際對應到同一隻帳號較不方便
 
@@ -69,17 +71,23 @@
 
 ```
 git
-pmake (或是 bmake)
+python
+bmake
 clang
 ccache
 libevent-dev
 ```
 
+註：
+* `python` 請確定輸入該指令預設採用的版本是 Python 2.X ，若否請自行 alias 或 symbolic link
+* `bmake` 建議用 20160220 等版本，部份 Linux 發行版若採用之較新釋出的版本可能會有一些編譯上的 [問題](https://github.com/ptt/pttbbs/issues/30) )
+* 若部份發行版(如：CentOS)沒有提供 bmake 套件，請自行至 http://crufty.net/ftp/pub/sjg/ 下載相關版本，並自行用 root 權限 `./boot-strap --install` 安裝。
+
 可以用 `apt-get`...等套件管理指令檢查自己有沒有安裝相關，
 
 如在 Ubuntu 環境下，可以用 `apt-get` 執行以下指令：
 ```
-sudo apt-get install -y git pmake clang ccache libevent-dev
+sudo apt-get install -y git python pmake clang ccache libevent-dev
 ```
 
 ## ３. 取得 PttBBS 原始碼
