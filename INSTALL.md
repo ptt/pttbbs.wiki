@@ -185,7 +185,7 @@ alias make=pmake
 
 這樣每次登入 bbsadm 時就自動幫你做完此步驟了
 
-此外也請確認自己執行 `python -V` 時出現的訊息是 `Python 2.X`
+此外也請再確認自己執行 `python -V` 時出現的訊息是 `Python 2.X`
 
 即可在 `/home/bbs/pttbbs` 下執行 
 
@@ -254,8 +254,6 @@ make all install clean
 
 用別窗直接進行連線以方便找出問題。
 
-其實也可以用其他port設定，需要的權限就可以小一些
-
 測試整個系統是否完成:
 ```
 telnet localhost 23 
@@ -286,7 +284,7 @@ new 一個帳號叫SYSOP, 然後 logout再 login, 這樣子就會擁有站長權
 1. 
   * `python` 請確定輸入該指令預設採用的版本是 Python 2.X ，若否請自行 alias 或 symbolic link
   * `bmake` 建議用 20160220 等版本，部份 Linux 發行版若採用之較新釋出的版本可能會有一些編譯上的 [問題](https://github.com/ptt/pttbbs/issues/30) )
-  * 若部份發行版(如：CentOS)沒有提供 bmake 套件，請自行至 http://crufty.net/ftp/pub/sjg/ 下載相關版本，並自行用 root 權限 `./boot-strap --install` 安裝。
+  * 若部份發行版(如：CentOS)沒有提供 `bmake` 套件，請自行至 http://crufty.net/ftp/pub/sjg/ 下載相關版本，並自行用 root 權限 `./boot-strap --install` 安裝。
 
 2. 這個程式是在 initial shared memory 用的, 只有開機後第一次執行, 或是你手動清除 shm 後才需要執行
 
