@@ -66,14 +66,7 @@ local origin_whitelist = {
 
 確認 nginx 有執行 BBS 中 socket 的權限:
 
-    -root- # vim /etc/nginx/nginx.conf
-
-修改其開頭調整執行的使用者
-
-```nginx
-#user www-data
-user bbs
-```
+即 `www-data` 使用者有可進入 BBS 家目錄 (如：`/home/bbs` ) 的權限
 
 ## 初步測試未加密之 websocket 連線
 
