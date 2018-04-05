@@ -2,10 +2,14 @@
 
 若認為內容中有任何覺得不正確的部分/細節, 可自行修改, 使這邊更加完善.
 
-## Install and Backup
+## Install
+  + [**Dependency**](Dependency): 需要先安裝的套件
   + [**How to Install**](INSTALL): PttBBS 初步架站手冊
-  + [**How To Move Your Site**](MOVE): BBS資料搬家步驟
   + [**Directory Structure**](STRUCTURE): BBS 目錄與程式規劃
+
+## Backup
+  + [**How To Move Your Site**](MOVE): BBS資料搬家步驟
+  + [**Personal Board Backup**](ptt2backup): 如何備份個人看板
 
 ## Configuring
   + [**pttbbs.conf**](CONFIG): 調整編譯設定檔 / 重新編譯程式
