@@ -34,8 +34,8 @@ python.x86_64                                2.7.5-58.el7                       
 
 ## FreeBSD
 
-使用 `pkg` 指令安裝相關套件即可 ( `make` , `clang` 已經是預設採用套件 )
-
+使用 `pkg` 指令安裝相關套件即可 ( `make` , `clang` 已隨系統[ FreeBSD 11.1 ]預先安裝 )
+以下為 pttbbs 在 FreeBSD 11.1 的相關相依套件列表
 ```
 ccache-3.3.5                   Tool to minimize the compile time of C/C++ programs
 git-2.16.3                     Distributed source code management tool
