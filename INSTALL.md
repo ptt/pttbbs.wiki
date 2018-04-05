@@ -67,7 +67,7 @@
 
 造成之後在嘗試在執行一些指令時會因為剛好沒安裝到，使得結果不如預期甚至卡住，
 
-以下是建議先安裝的套件清單：
+以下是建議先安裝的套件清單：(*註1)
 
 ```
 git
@@ -78,16 +78,11 @@ ccache
 libevent-dev
 ```
 
-註：
-* `python` 請確定輸入該指令預設採用的版本是 Python 2.X ，若否請自行 alias 或 symbolic link
-* `bmake` 建議用 20160220 等版本，部份 Linux 發行版若採用之較新釋出的版本可能會有一些編譯上的 [問題](https://github.com/ptt/pttbbs/issues/30) )
-* 若部份發行版(如：CentOS)沒有提供 bmake 套件，請自行至 http://crufty.net/ftp/pub/sjg/ 下載相關版本，並自行用 root 權限 `./boot-strap --install` 安裝。
-
 可以用 `apt-get`...等套件管理指令檢查自己有沒有安裝相關，
 
 如在 Ubuntu 環境下，可以用 `apt-get` 執行以下指令：
 ```
-sudo apt-get install -y git python pmake clang ccache libevent-dev
+sudo apt-get install -y git python bmake clang ccache libevent-dev
 ```
 
 ## ３. 取得 PttBBS 原始碼
@@ -184,7 +179,7 @@ gedit --encoding=big5 pttbbs.conf
 ```
 alias make=pmake
 ```
-或是將以下 `make` 指令都改成 `pmake`
+或是將以下 `make` 指令都改成 `pmake` 或 `bmake`
 
 也可以將 `alias` 的指令放在 bbsadm 家目錄(`/home/bbs`)底下的 `.bashrc` 檔案末端，
 
@@ -195,7 +190,7 @@ alias make=pmake
 即可在 `/home/bbs/pttbbs` 下執行 
 
 ```
-make clean all install
+make all install clean 
 ```
 
 開始編譯：
@@ -247,14 +242,13 @@ make clean all install
 
 若一切都很順利的話, 這樣子大概就安裝完了, 接下來是啟動 bbs 的部份.
 
-執行 `bin/shmctl init` (*註1, *註2)
+執行 `bin/shmctl init` (*註2, *註3)
 
 順利的話畫面大概會如下：
 
 ![](http://i.imgur.com/156rX4D.png)
 
-
-用 root 執行 bin/mbbsd -p 23 -d (*註3)
+用 root 執行 bin/mbbsd -p 23 -d (*註4)
 
 其中 -d 是指定 daemon mode. 若連線有問題需要方便測試時可以先不加 -d，
 
@@ -289,9 +283,14 @@ new 一個帳號叫SYSOP, 然後 logout再 login, 這樣子就會擁有站長權
 
 註:
 
-1. 這個程式是在 initial shared memory 用的, 只有開機後第一次執行, 或是你手動清除 shm 後才需要執行
+1. 
+  * `python` 請確定輸入該指令預設採用的版本是 Python 2.X ，若否請自行 alias 或 symbolic link
+  * `bmake` 建議用 20160220 等版本，部份 Linux 發行版若採用之較新釋出的版本可能會有一些編譯上的 [問題](https://github.com/ptt/pttbbs/issues/30) )
+  * 若部份發行版(如：CentOS)沒有提供 bmake 套件，請自行至 http://crufty.net/ftp/pub/sjg/ 下載相關版本，並自行用 root 權限 `./boot-strap --install` 安裝。
 
-2. 如果您跑了 `shmctl init` 或 `uhash_loader` 並沒有看到
+2. 這個程式是在 initial shared memory 用的, 只有開機後第一次執行, 或是你手動清除 shm 後才需要執行
+
+3. 如果您跑了 `shmctl init` 或 `uhash_loader` 並沒有看到
 ```
       total XXXXX names loaded.
 ```
@@ -301,12 +300,5 @@ new 一個帳號叫SYSOP, 然後 logout再 login, 這樣子就會擁有站長權
 ```
 可能是您作業系統 shared-memory 上限不足, 請參考 docs/FAQ 中加大 shared-memory 部份的說明.
 
-3. `bin/mbbsd -p 23` 是指定要 bind 23 port, 依照 UNIX 規定, 
+4. `bin/mbbsd -p 23` 是指定要 bind 23 port, 依照 UNIX 規定, 1024 以下的 port 須要有 root 權限, 所以如果要 bind 23 port 的話就要用 root 去執行, 3000 port 則不需要. 可以參考 `docs/ADVANCE` 安裝好 [bbsctl](bbsctl) , 之後您就可以透過 `bbsctl` 直接在其他權限下 (如 `bbsadm` ) 來啟動可以 bind port 23 的 `mbbsd`. 對於 ptt/ptt2 規模的超級大站，還有另一個選擇是使用 `daemon/logind` 。
 
-1024 以下的 port 須要有 root 權限, 所以如果要 bind 23 port 的話就要用 root 去執行, 
-
-3000 port 則不需要. 可以參考 `docs/ADVANCE` 安裝好 [bbsctl](bbsctl) , 
-
-之後您就可以透過 `bbsctl` 直接在其他權限下 (如 `bbsadm` ) 來啟動可以 bind port 23 的 `mbbsd`. 
-
-對於 ptt/ptt2 規模的超級大站，還有另一個選擇是使用 `daemon/logind` 。
