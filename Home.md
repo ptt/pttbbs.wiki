@@ -32,6 +32,7 @@
   + [**SSH/UTF-8**](SSH): 開放 SSH 連線 / 連入預設顯示 UTF-8 編碼
   + [**BBSLua**](BBSLua): 嘗鮮體驗 BBSLua ！
 
-### [**FAQ**](FAQ): 其他常見問題
+***
 
-### [**To Do List**](TODO): 待撰條目
+* [**FAQ**](FAQ): 其他常見問題
+* [**To Do List**](TODO): 待撰條目
