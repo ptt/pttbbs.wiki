@@ -1,6 +1,6 @@
 # 開放 SSH 連線 / 連入預設顯示 UTF-8 編碼
 
-**相關適用用戶端環境:** GNU/Linux作業系統, Mac OS X, 等. 跨平台的 PuTTY telnet/ssh連線軟體
+**相關適用用戶端環境:** Unix-like 作業系統(如：Linux/FreeBSD)、跨平台的 PuTTY telnet/ssh連線軟體
 
 ## 開放 SSH 連線
 
