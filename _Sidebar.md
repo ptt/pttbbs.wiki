@@ -4,6 +4,7 @@
   + [**Dependency**](Dependency)
   + [**How to Install**](INSTALL)
   + [**How To Move Your Site**](MOVE)
+  + [**Personal Board Backup**](ptt2backup)
   + [**Directory Structure**](STRUCTURE)
 
 ### Configuring
