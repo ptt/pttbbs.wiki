@@ -14,6 +14,8 @@ libevent-dev/stable 2.0.21-stable-3 amd64
 python/stable,now 2.7.13-2 amd64
 ```
 
+用 `apt-get` 等指令安裝即可
+
 ## CentOS/Fedora
 
 以下為 pttbbs 在 CentOS Linux 7 的相關相依套件列表，大致亦適用於其他版本或 Fedora：
@@ -25,17 +27,31 @@ libevent-devel.x86_64       2.0.21-4.el7           base
 python.x86_64               2.7.5-58.el7           anaconda
 ```
 
+用 `yum`/`dnf` 等指令安裝即可
+
 * CentOS 沒有提供 `bmake` 套件，請自行至 http://crufty.net/ftp/pub/sjg/ 下載相關版本，並自行用 root 權限 ./boot-strap --install 安裝。
 
 * Fedora 中的 `bmake` 套件，若採用之較新釋出的版本可能會有一些 [編譯](https://github.com/ptt/pttbbs/issues/30) 上的問題，若可行建議下載 20160220 附近的版本編譯。
 
 ## Arch Linux
 
-* Arch Linux 中的 `bmake` 套件，若採用之較新釋出的版本可能會有一些 [編譯](https://github.com/ptt/pttbbs/issues/30) 上的問題，若可行建議下載 20160220 附近的版本編譯。
+以下為 pttbbs 在 Arch Linux (2018-04-01) 的相關相依套件列表
+
+```
+bmake 20180222-1
+clang 6.0.0-1
+ccache 3.4.1-1
+git 2.17.0-1
+libevent 2.1.8-1
+python2 2.7.14-2
+```
+
+用 `pacman` 等指令安裝即可
+
+* Arch Linux 中的 `bmake` 套件，若採用之較新釋出的版本可能會有一些尚未確認的 [編譯](https://github.com/ptt/pttbbs/issues/30) 相關問題，若可行建議下載 20160220 附近的版本安裝。
 
 ## FreeBSD
 
-使用 `pkg` 指令安裝相關套件即可 ( `make` , `clang` 已隨 FreeBSD 11.1 預先安裝 )
 以下為 pttbbs 在 FreeBSD 11.1 的相關相依套件列表
 ```
 ccache-3.3.5                   Tool to minimize the compile time of C/C++ programs
@@ -43,3 +59,6 @@ git-2.16.3                     Distributed source code management tool
 libevent-2.1.8_1               API for executing callback functions on events or timeouts
 python-2.7_3,2                 "meta-port" for the default version of Python interpreter
 ```
+
+使用 `pkg` 指令安裝相關套件即可 ( `make` , `clang` 已隨 FreeBSD 11.1 預先安裝 )
+
