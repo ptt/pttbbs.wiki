@@ -58,6 +58,7 @@ ccache-3.3.5                   Tool to minimize the compile time of C/C++ progra
 git-2.16.3                     Distributed source code management tool
 libevent-2.1.8_1               API for executing callback functions on events or timeouts
 python-2.7_3,2                 "meta-port" for the default version of Python interpreter
+libiconv-1.14_11               Character set conversion library
 ```
 
 使用 `pkg` 指令安裝相關套件即可 ( `make` , `clang` 已隨 FreeBSD 11.1 預先安裝 )
