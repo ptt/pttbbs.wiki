@@ -31,7 +31,7 @@ python.x86_64               2.7.5-58.el7           anaconda
 
 * CentOS 沒有提供 `bmake` 套件，請自行至 http://crufty.net/ftp/pub/sjg/ 下載相關版本，並自行用 root 權限 ./boot-strap --install 安裝。
 
-* Fedora 中的 `bmake` 套件，若採用之較新釋出的版本可能會有一些 [編譯](https://github.com/ptt/pttbbs/issues/30) 上的問題，若可行建議下載 20160220 附近的版本編譯。
+* Fedora 中的 `bmake` 套件，若採用之較新釋出的版本可能會有一些 [編譯](https://github.com/ptt/pttbbs/issues/30) 上的問題，若可行建議自行手動到 source 目錄下的 `common` 執行 `bmake all`、`mbbsd` 和 `util` 下執行 `bmake all install`，成功後再回到主目錄 `bmake clean`，或是自行下載 20160220 附近的版本的 `bmake` 來編譯。
 
 ## Arch Linux
 
@@ -48,7 +48,8 @@ python2 2.7.14-2
 
 用 `pacman` 等指令安裝即可
 
-* Arch Linux 中的 `bmake` 套件，若採用之較新釋出的版本可能會有一些尚未確認的 [編譯](https://github.com/ptt/pttbbs/issues/30) 相關問題，若可行建議下載 20160220 附近的版本安裝。
+* Arch Linux 中的 `bmake` 套件，若採用之較新釋出的版本可能會有一些尚未確認的 [編譯](https://github.com/ptt/pttbbs/issues/30) 相關問題，若可行建議自行手動到 source 目錄下的 `common` 執行 `bmake all`、`mbbsd` 和 `util` 下執行 `bmake all install`，成功後再回到主目錄 `bmake clean`，或是自行下載 20160220 附近的版本的 `bmake` 來編譯。
+
 
 ## FreeBSD
 
