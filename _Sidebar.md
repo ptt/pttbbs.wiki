@@ -2,7 +2,7 @@
 
 ### Install
   + [**Dependency**](Dependency)
-  + [**How to Install**](INSTALL)
+  + [**How to Install**](INSTALL) ( [EN](INSTALL-en) )
   + [**Directory Structure**](STRUCTURE)
 
 ### Backup
