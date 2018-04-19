@@ -20,9 +20,9 @@ bbsctl是一個很特別的程式, 安裝有點複雜.
 
 ## 程式路徑設定
 
-我們會建議您將 `bbsctl` 所在目錄加進您的 PATH 裡面,
+我們會建議您將 `bbsctl` 所在目錄加進您的 `$PATH` 裡面,
 
-或是建立 symbolic link 把 `bbsctl` 放到一個有設 PATH 的目錄
+或是建立 symbolic link 把 `bbsctl` 放到一個有設 `$PATH` 的目錄
 
  (像是 `/usr/local/bin` 將是一個符合 FreeBSD / Linux 程式置放路徑的目錄)
 
