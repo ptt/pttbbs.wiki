@@ -26,7 +26,7 @@
   + [**fromd**](fromd): 背景伺服外部程式安裝 (故鄉)
   + [**postd & commentd**](postd): 背景伺服外部程式安裝 (文章、推文記錄)
   + [**wsproxy**](wsproxy): 開啟 websocket 連線服務
-  + [**InterNetNews For BBS**](INNBBS): (非官方)如何設定看板轉信
+  + [**InterNetNews For BBS**](INNBBS): (**非官方**)如何設定看板轉信
 
 ## Other Feature:
   + [**bbsctl**](bbsctl): BBS 程序執行管理程式
