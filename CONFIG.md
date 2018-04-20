@@ -309,6 +309,15 @@ menu title 顯示目前的 PID, 以方便用 `gdb` 來 `attach`.
 
 ***
 
+## ２６. 聊天室訊息記錄功能
+
+```c
+#define CHAT_MSG_LOGFILE "log/<你要的檔名>.log"
+```
+即可記錄站台內聊天室中 `[main]` 包廂的對話紀錄
+
+***
+
 其他更多更詳盡還沒被發掘的功能
 
 也可以去查閱裡面的[程式碼](http://github.com/ptt/pttbbs)來推測可以測試開啟哪些定義
