@@ -4,7 +4,7 @@
 
 ## Install
   + [**Dependency**](Dependency): 需要先安裝的套件
-  + [**How to Install**](INSTALL): PttBBS 初步架站手冊 ( [EN](INSTALL-en) )
+  + [**How to Install**](INSTALL): PttBBS 初步架站手冊 ( [English Version](INSTALL-en) )
   + [**Directory Structure**](STRUCTURE): BBS 目錄與程式規劃
 
 ## Backup
