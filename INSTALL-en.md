@@ -1,7 +1,7 @@
 Quick Installation
 ==========
 
-Install System dpkgs:
+Install System dpkgs by root:
 -----
 ```
 apt-get -y git bmake clang ccache libevent-dev
