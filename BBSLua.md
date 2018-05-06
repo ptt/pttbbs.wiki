@@ -18,6 +18,7 @@
 這時就需要再配合開啟以下的定義並重新編譯來解決:
 
 ```c
+#define USE_PMORE
 #define USE_PFTERM
 ```
 
