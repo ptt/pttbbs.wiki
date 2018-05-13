@@ -1,6 +1,6 @@
 # 背景伺服外部程式安裝 (文章、推文記錄)
 
-文章、推文記錄 daemon 主要分別是由 `postd.py` `commentd.py` 為主的 python 程式負責執行
+文章、推文記錄 daemon 主要分別是由 `postd.py` `commentd.py` 為主的 Python 2.x 程式負責執行
 
 對於大家而言最直接的功用, 在於板主可以透過系統記錄下來的推文記錄
 
