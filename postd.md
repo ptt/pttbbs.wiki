@@ -49,8 +49,8 @@ cd pyutil
 _(如果有更好的方法歡迎補充, 如果家目錄下沒有 log 目錄, 請自行建立)_
 
 ```sh
-python ~/pttbbs/daemon/postd/postd.py &>> ~/log/postd.log &
-python ~/pttbbs/daemon/commentd/commentd.py &>> ~/log/commentd.log &
+python2 ~/pttbbs/daemon/postd/postd.py &>> ~/log/postd.log &
+python2 ~/pttbbs/daemon/commentd/commentd.py &>> ~/log/commentd.log &
 ```
 
 即可讓程式開始執行
