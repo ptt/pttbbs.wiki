@@ -1,0 +1,23 @@
+# 簡易體驗：安裝 Docker image (非官方)
+
+* Docker image 非官方來源：https://github.com/holishing/imagebbs
+
+
+
+## 步驟
+
+* 請先自行參考 [Docker 文件](https://docs.docker.com) 安裝 Docker
+
+* (sudo) `docker run -d -p 8888:8888 holishing/imageptt` 後，直接 `telnet localhost 8888` 即可開始測試。
+
+## 取得站長權限
+
+new 一個帳號叫SYSOP, 然後 logout再 login, 這樣子就會擁有站長權限囉~
+
+![](https://i.imgur.com/IGpjoDE.png)
+
+## 注意
+
+* 當 Docker container 停止運作或是電腦重新啟動，重新執行 docker run 該 image 的指令時，即會開啟新的 container，新 container 裡資料亦會從初始狀態開始，若要查詢先前執行過的容器並進行管理，請參考 [Docker 文件](https://docs.docker.com)。
+
+* 僅提供個人測試使用，請勿將重要資訊留在 docker container 裡面，若要建置公開站臺提供服務，請先參考 [架站手冊](INSTALL)
