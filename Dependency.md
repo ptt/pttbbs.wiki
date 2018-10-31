@@ -11,6 +11,7 @@ ccache/stable 3.3.4-1 amd64
 clang/stable 1:3.8-36 amd64
 git/stable,stable 1:2.11.0-3+deb9u2 amd64
 libevent-dev/stable 2.0.21-stable-3 amd64
+pkg-config/stable,now 0.29-4+b1 amd64
 python/stable,now 2.7.13-2 amd64
 ```
 
