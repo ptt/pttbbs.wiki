@@ -1,6 +1,6 @@
 # 簡易體驗：安裝 Docker image (非官方)
 
-* Docker image 非官方來源：https://github.com/holishing/imagebbs
+* Docker image 非官方來源：https://github.com/bbsdocker/imagebbs
 
 
 
