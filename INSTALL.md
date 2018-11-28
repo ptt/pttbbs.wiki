@@ -117,6 +117,10 @@ Windows 10 使用者請自行設定安裝 [Windows Subsystem for Linux (WSL)](ht
 ```
     - bbsadm - $ gedit --encoding=big5 pttbbs.conf 
 ```
+或是
+```
+    - bbsadm - $ vim -c 'set fenc=big5 enc=big5 tenc=utf8' -c 'e!' pttbbs.conf
+```
 即可順利開啟
 
 ![](http://i.imgur.com/T4hzjSd.png)
