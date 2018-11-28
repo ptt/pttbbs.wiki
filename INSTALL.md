@@ -29,7 +29,7 @@ Windows 10 使用者請自行設定安裝 [Windows Subsystem for Linux (WSL)](ht
 
 ![](https://i.imgur.com/Rqn3VwH.png)
 
-輸入 `sudo su -` 再打自己密碼後，即可獲得該權限。
+輸入 `sudo -i` 再打自己密碼後，即可獲得該權限。
 
 ![](https://i.imgur.com/aYAuuic.png)
 
