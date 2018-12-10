@@ -31,7 +31,7 @@
 * chicken.c: 小雞遊戲
 * comments.c: 推文
 * convert.c: Big5 - UTF8 轉換
-* edit.c: 編輯器(`ve_edit()`)主程式
+* edit.c: 編輯器(`vedit2()`)主程式
 * emaildb.c: 認證信箱用
 * fav.c: 我的最愛
 * friend.c: 好友壞人名單相關
