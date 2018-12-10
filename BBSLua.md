@@ -1,4 +1,4 @@
-# 嘗鮮體驗 BBSLua ！
+# 體驗 BBSLua ！
 
 首先記錄如何在 PttBBS 安裝 BBSLua 功能
 
