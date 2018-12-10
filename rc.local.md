@@ -1,7 +1,5 @@
 ## 開機自動啟動 BBS
 
-**to do: 記錄如何在 Linux 下改用 systemd unix 啟動相關服務**
-
 為了讓開機的時候會自己把 bbs (以及所須要的程式) 跑起來,
 
 如果使用 Linux，要讓開機後程式自動開啟，則也可以使用 `rc.local` 或類似系統服務
@@ -20,3 +18,5 @@
 記得利用 `chmod` 等指令讓它可以被執行
 
     -root- # chmod u+x /etc/rc.local
+
+*to do: 記錄如何在 Linux 下直接改用 systemd unit 啟動相關服務*
