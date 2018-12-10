@@ -1,6 +1,7 @@
 # Notes about source code
 
 ## Makefile (NetBSD make) 架構
+* pttbbs.mk: 共用編譯參數
 
 ## mbbsd: BBS 文字模式 (terminal) 主程式
 * acl.c: 新版水桶
