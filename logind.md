@@ -10,11 +10,11 @@
 
 先重新編譯一次程式 (以確保相關編譯後的檔案, 能被利用為 `logind` 編譯時, 所需的檔案)
 
-    - bbs - $ cd ~/pttbbs; pmake clean all install
+    - bbs - $ cd ~/pttbbs; bmake all install clean
 
 再去 source 資料夾中的 `daemon/logind/` 編譯 `logind` 程式:
 
-    - bbs - $ cd ~/pttbbs/daemon/logind/; pmake clean all install
+    - bbs - $ cd ~/pttbbs/daemon/logind/; bmake all install clean
 
 相關程式即編譯完成, 但還需要將所需的設定檔, 建立並編輯好才能使用
 
