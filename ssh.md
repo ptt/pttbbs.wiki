@@ -16,11 +16,11 @@
 ```sh
 vim /etc/ssh/sshd_config
 ```
-之後將 ssh server 開啟:
+之後將 ssh server 啟動或重開:
 
 ### 以root權限
 ```sh
-service sshd start
+service sshd restart
 ```
 ## 開放預設UTF-8編碼顯示的SSH連線
 
