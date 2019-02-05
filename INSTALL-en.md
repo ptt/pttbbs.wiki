@@ -57,20 +57,20 @@ In /home/bbs:
 9. `cp sample/pttbbs.conf pttbbs.conf`
 
 10. Change pttbbs.conf based on your need.
-    Uncomment the following two lines if you are in 64-bit OS:
+    Uncomment the following two lines if you are in 64-bit Linux OS:
 
-    ```    
-    #define SHMALIGNEDSIZE (1048576*4)
-    #define TIMET64
+    ```c    
+    #define SHMALIGNEDSIZE (1048576*4) //for 64-bit Linux OS
+    #define TIMET64                    //for 64-bit OS
     ```
 
 11. (If you are in linux: `alias make=pmake`)
 
     ```
-    make BBSHOME=/home/bbs all install
+    make all install clean
     ```
 
-12. If you are setting up a new site:
+12. If you are setting up **a new site**:
 
     ```
     cd sample; make install
