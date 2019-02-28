@@ -39,7 +39,7 @@ Windows 10 使用者請自行設定安裝 [Windows Subsystem for Linux (WSL)](ht
 
 ```
     bbs:x:9999:99:PttBBS,,,:/home/bbs:/home/bbs/bin/bbsrf
-    bbsadm::9999:99:PttBBS,,,:/home/bbs:/bin/bash
+    bbsadm:x:9999:99:PttBBS,,,:/home/bbs:/bin/bash
 ```
 
 ![](https://i.imgur.com/a5uS5j7.png)
