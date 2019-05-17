@@ -2,10 +2,6 @@
 
 若認為內容中有任何覺得不正確的部分/細節, 可自行修改, 使這邊更加完善.
 
-## Advanced Testing 
-*請求對於相關開發有經驗的人協助補充*
-  + [**Notes about source code**](SOURCENOTE): 記錄 pttbbs 以及 MapleBBS 家族相關程式碼相關功能函式的技術筆記
-
 ## Install
 *想初步嘗試體驗的新手可從此處參考*
   + [**Docker Image Experience**](Docker): 簡易體驗：安裝 Docker image (非官方)
