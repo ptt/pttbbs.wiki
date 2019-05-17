@@ -1,3 +1,5 @@
+* Note: 此處文件待更新，參考 commit: [`920b5b2`](https://github.com/ptt/pttbbs/commit/920b5b2fb3cdeb47ca4f988952d2f58e7e2c7468)
+
 # 背景伺服外部程式安裝 (故鄉)
 
 剛架完自己的 CurrentPtt 後,
