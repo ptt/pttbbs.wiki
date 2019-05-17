@@ -54,7 +54,7 @@ python2 2.7.14-2
 
 ## FreeBSD
 
-以下為 pttbbs 在 FreeBSD 11.1 的相關相依套件列表
+以下為 pttbbs 在 FreeBSD 11.x 的相關相依套件列表
 ```
 ccache-3.3.5                   Tool to minimize the compile time of C/C++ programs
 git-2.16.3                     Distributed source code management tool
@@ -63,5 +63,5 @@ python-2.7_3,2                 "meta-port" for the default version of Python int
 libiconv-1.14_11               Character set conversion library
 ```
 
-使用 `pkg` 指令安裝相關套件即可 ( `make` , `clang` 已隨 FreeBSD 11.1 預先安裝 )
+使用 `pkg` 指令安裝相關套件即可 ( `make` , `clang` 已包在 FreeBSD 11.x 的 `base` 底下了 )
 
