@@ -1,5 +1,7 @@
 # 待撰條目
 
+* Linux systemd unit file 設置, FreeBSD service shell script 設置 (取代 rc.local)
+
 * 安裝小天使、看板/精華區文章(for web)服務 daemon
 
 * 非官方/官方不再維護功能之套用與測試
