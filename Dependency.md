@@ -63,5 +63,5 @@ python-2.7_3,2                 "meta-port" for the default version of Python int
 libiconv-1.14_11               Character set conversion library
 ```
 
-使用 `pkg` 指令安裝相關套件即可 ( `make` , `clang` 已包在 FreeBSD 11.x 的 `base` 底下了 )
+使用 `pkg` 指令安裝相關套件即可 ( `make` , `clang` 已包在 FreeBSD 的 `base` 底下了 )
 
