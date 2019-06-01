@@ -1,10 +1,9 @@
 # 背景伺服外部程式安裝 (故鄉)
 
+因為故鄉查詢系統最近開始使用 GeoIP 2.x 的 API，因此
 請先另行將您的作業系統安裝以下套件再繼續進行安裝步驟，
 以下套件安裝名稱以 Debian Buster 為例:
 
-    libgeoip-dev
-    geoip-bin
     geoipupdate
     libmaxminddb0
     libmaxminddb-dev
@@ -74,5 +73,4 @@ make clean
 
 
 ref: 
-* https://github.com/maxmind/geoip-api-c
 * https://github.com/maxmind/libmaxminddb
