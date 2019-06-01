@@ -25,8 +25,8 @@
 
 ## Install additional daemon:
   + [**logind**](logind): 高效能登入前導程式
-  + [**fromd**](fromd): 背景伺服外部程式安裝 (故鄉)
-  + [**postd & commentd**](postd): 背景伺服外部程式安裝 (文章、推文記錄)
+  + [**fromd**](fromd): 故鄉查詢常駐程式
+  + [**postd & commentd**](postd): 文章、推文記錄常駐程式
   + [**wsproxy**](wsproxy): 開啟 websocket 連線服務
   + [**InterNetNews For BBS**](INNBBS): (**非官方**)舊有轉信功能安裝說明
 
