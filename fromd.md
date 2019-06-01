@@ -23,7 +23,7 @@ geoipupdate
 
 (或直接在 `bbsadm` 的 shell 裡:
 ```sh
-nano ~/etc/domain_name_query.cidr
+nano $(BBSHOME)/etc/domain_name_query.cidr
 ```
 )
 
@@ -31,7 +31,7 @@ nano ~/etc/domain_name_query.cidr
 
 但要讓它能夠派上用場需要編譯安裝以下資料夾裡的程式:
 
-`~/pttbbs/daemon/fromd`           (故鄉)
+`$(BBSHOME)/pttbbs/daemon/fromd`           (故鄉)
 
 以下記錄相關安裝步驟:
 
@@ -44,14 +44,14 @@ nano ~/etc/domain_name_query.cidr
 
 先編譯共用函式庫 `common/`
 ```sh
-cd ~/pttbbs/common
+cd $(BBSHOME)/pttbbs/common
 make clean all
 cd -
 ```
 
 編譯fromd外部程式:
 ```sh
-cd ~/pttbbs/daemon/fromd/
+cd $(BBSHOME)/pttbbs/daemon/fromd/
 ```
 檢查裡面的 `Makefile` 檔案, 確認要 `make` (`bmake`)的指令後, 執行:
 ```sh
@@ -59,14 +59,16 @@ make clean all
 ```
 重新編譯整個CurrentPtt程式:
 ```sh
-cd ~/pttbbs
+cd $(BBSHOME)/pttbbs
 make clean all install
 make clean
 ```
 將相關程式 kill 掉後重新啟動:
 
-    ~/pttbbs/daemon/fromd/fromd
-    ~/bin/mbbsd -d -p [你要開的port]
+```sh
+    $(BBSHOME)/pttbbs/daemon/fromd/fromd
+    $(BBSHOME)/bin/mbbsd -d -p [你要開的port]
+```
 
 之後也可以加在 `/etc/rc.local`、`/etc/rc.d/rc.local` 或是其他 shell script 裡當作
 開機後自動執行的腳本, (當然也可以直接自己寫 systemd unit) 這樣以後一上自己的BBS就可以在使用者名單查看上站故鄉了
