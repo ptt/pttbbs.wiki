@@ -12,8 +12,9 @@
 
 順利安裝完以上套件的話，請先利用 `geoipupdate` 更新 ip 對應地區資料庫：
 ```sh
-sudo geoipupdate
+geoipupdate
 ```
+(以 root 權限執行以上指令)
 
 並且自行記得將這個指令加入 crontab 腳本
 
