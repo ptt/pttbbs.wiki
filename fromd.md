@@ -4,6 +4,8 @@
 請先另行將您的作業系統安裝以下套件再繼續進行安裝步驟，
 以下套件安裝名稱以 Debian Buster 為例:
 
+    geoip-bin
+    libgeoip-dev
     geoipupdate
     libmaxminddb0
     libmaxminddb-dev
