@@ -74,7 +74,7 @@ Windows 10 使用者請自行設定安裝 [Windows Subsystem for Linux (WSL)](ht
 例如在 Ubuntu 環境下，就可以用 `apt-get` 執行以下指令：
 
 ```
-    - root - # apt-get install -y git python bmake clang ccache libevent-dev
+    - root - # apt-get install -y git python bmake clang ccache libevent-dev pkg-config
 ```
 
 ## ３. 取得 PttBBS 原始碼
