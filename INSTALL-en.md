@@ -4,7 +4,7 @@ Quick Installation
 Install System dpkgs by root:
 -----
 ```
-apt-get -y git bmake clang ccache libevent-dev
+apt-get -y git bmake clang ccache libevent-dev pkg-config
 ```
 
 Use root
