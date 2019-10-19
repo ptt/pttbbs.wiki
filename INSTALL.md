@@ -91,7 +91,7 @@ Windows 10 使用者請自行設定安裝 [Windows Subsystem for Linux (WSL)](ht
 
 進去 bbsadm 帳號, 確認自己在 `/home/bbs` 底下後，就可以執行：
 ```
-    - bbsadm - $ git clone http://github.com/ptt/pttbbs
+    - bbsadm - $ git clone http://github.com/ptt/pttbbs.git
 ```
 執行過程如圖：
 
