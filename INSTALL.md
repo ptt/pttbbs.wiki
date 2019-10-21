@@ -51,11 +51,19 @@ Windows 10 使用者請自行設定安裝 [Windows Subsystem for Linux (WSL)](ht
     bbs:x:99:
 ```
 
-4. 執行 `mkdir /home/bbs`
+4. 執行 `mkdir -p /home/bbs`
 5. 執行 `chown -R bbs:bbs /home/bbs`
 6. 執行 `chmod 700 /home/bbs`
 
 以上步驟也可以使用 `groupadd`、`useradd` 等指令完成 (`man groupadd` 或 `man useradd` 照說明以及前面提到各帳號的重要資訊弄即可)
+
+以下是相關指令範例：
+```
+groupadd --gid 99 bbs \
+    && useradd -g bbs -s /bin/bash --uid 9999 bbs \
+    && mkdir -p /home/bbs \
+    && chown -R bbs:bbs /home/bbs
+```
 
 * ps 原始官方文件並未採用上述指令, 可能是因為要將兩個帳號名稱實際對應到同一隻帳號較不方便
 
