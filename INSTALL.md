@@ -79,10 +79,10 @@ groupadd --gid 99 bbs \
 
 可先 [點此](Dependency) 檢查，需要預先安裝的套件清單：
 
-例如在 Ubuntu 環境下，就可以用 `apt-get` 執行以下指令：
+例如在 Ubuntu 環境下，就可以用 `apt` 執行以下指令：
 
 ```
-    - root - # apt-get install -y git python bmake clang ccache libevent-dev pkg-config
+    - root - # apt install -y git python bmake gcc clang ccache libevent-dev pkg-config
 ```
 
 ## ３. 取得 PttBBS 原始碼
