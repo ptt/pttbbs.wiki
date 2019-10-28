@@ -1,5 +1,7 @@
 # 待撰條目
 
+* 與 [ptt/pttweb](https://github.com/ptt/pttweb) 網頁、RSS 資料串接（gRPC）與相關驗證設定
+
 * Linux systemd unit file 設置, FreeBSD service shell script 設置 (取代 rc.local)
 
 * 安裝小天使、看板/精華區文章(for web)服務 daemon
