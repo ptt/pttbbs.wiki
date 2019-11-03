@@ -6,21 +6,14 @@
 
 除了確認已完整安裝您的 PttBBS 以外, 亦請確認已經安裝以下套件:
 * PttBBS 的 [logind](logind) -- 高效能登入前導程式 (可參考連結內指示編譯安裝)
-* [Docker](https://www.docker.com/) -- 建議按照官網指示的步驟下載安裝
 
 下列套件後續會有安裝步驟指示:
-* [robertabcd/openresty-debian](https://github.com/robertabcd/openresty-debian) -- 站長自行 Forked 並修改過的 [OpenResty](https://openresty.org) 套件. (安裝完此套件即不須再手動安裝 `nginx`、`lua`、`openssl` 等)
+* [OpenResty](https://openresty.org) 套件. (安裝完此套件即不須再手動安裝 `nginx`、`lua`、`openssl` 等)
 * [vstruct](https://github.com/toxicfrog/vstruct/) -- Lua 相關所需要用到的程式庫.
 
-## 建立(build) OpenResty 相關套件程式
+## 安裝(install) OpenResty 相關套件程式
 
-在任一目錄下執行:
-
-    -anyuser- $ git clone https://github.com/robertabcd/openresty-debian
-    -anyuser- $ cd openresty-debian
-    -anyuser- $ git checkout ptt
-    -root- # ./build
-    -root- # dpkg -i artifacts/*.deb
+請參考 OpenResty 官方網站上的 [安裝說明](https://openresty.org/en/installation.html)
 
 ## 下載 vstruct
 
@@ -31,31 +24,29 @@
 
 ## 初步調整 nginx 相關設定
 
-* 在 nginx 下加入參考設定內容，並自行調整: (建議 listen 的 port 可以設定 > 3000, 減少權限問題發生的可能)
-
+* 在 nginx 下加入參考設定內容，並自行調整相關參數與白名單:
+  (建議 listen 的 port 可以設定 > 3000, 減少權限問題發生的可能)
 ```nginx
 lua_package_path ";;/home/bbs/pttbbs/daemon/wsproxy/lib/?.lua;/home/bbs/pttbbs/daemon/wsproxy/lib/?/init.lua";
+
+map $http_origin $bbs_origin_checked {
+    "http://www.ptt.cc" 1;
+    "https://www.ptt.cc" 1;
+    "~^app://" 1;
+    "~^https?://127\." 1;
+    default 0;
+}
+
 server {
-        listen 80 default_server;
-        location /bbs {
-                #set $bbs_secure 1;
-                content_by_lua_file /home/bbs/pttbbs/daemon/wsproxy/wsproxy.lua;
-        }
+    location /bbs {
+        # set $bbs_secure 1;
+        set $bbs_logind_addr "unix:/home/bbs/run/logind.connfwd.sock";
+        content_by_lua_file /home/bbs/wsproxy/wsproxy.lua;
+    }
 }
 ```
+  (也可在開發之 client 中自行調整相關白名單)
 
-* 調整 wsproxy.lua 相關白名單 (或在開發之 client 中自行調整):
-
-```lua
-local logind_addr = "unix:/home/bbs/run/logind.connfwd.sock"
-
-local origin_whitelist = {
-    ["http://www.ptt.cc"] = true,
-    ["https://www.ptt.cc"] = true,
-    ["https://robertabcd.github.io"] = true,
-    ["app://pcman"] = true,
-}
-```
 * 調整 logind 設定 (至 `~bbs/etc/bindports.conf` 編輯)
 
 將以下行取消註解或自行加上:
@@ -99,20 +90,30 @@ local origin_whitelist = {
 
 ```nginx
 lua_package_path ";;/home/bbs/pttbbs/daemon/wsproxy/lib/?.lua;/home/bbs/pttbbs/daemon/wsproxy/lib/?/init.lua";
+
+map $http_origin $bbs_origin_checked {
+    "http://www.ptt.cc" 1;
+    "https://www.ptt.cc" 1;
+    "~^app://" 1;
+    "~^https?://127\." 1;
+    default 0;
+}
+
 server {
-        listen 443 default_server;
+    listen 443 default_server;
 
-        # (中間請自行加上 SSL/TLS 相關設定, 
-        # 其他格式可參考nginx原本就有附的範例)
+    # (中間請自行加上 SSL/TLS 相關設定, 
+    # 其他格式可參考nginx原本就有附的範例)
 
-        # 憑證與金鑰的路徑
-        ssl_certificate /etc/nginx/ssl/nginx.crt;
-        ssl_certificate_key /etc/nginx/ssl/nginx.key;
+    # 憑證與金鑰的路徑
+    ssl_certificate /etc/nginx/ssl/nginx.crt;
+    ssl_certificate_key /etc/nginx/ssl/nginx.key;
 
-        location /bbs {
-                set $bbs_secure 1;
-                content_by_lua_file /home/bbs/pttbbs/daemon/wsproxy/wsproxy.lua;
-        }
+    location /bbs {
+        set $bbs_secure 1;
+        set $bbs_logind_addr "unix:/home/bbs/run/logind.connfwd.sock";
+        content_by_lua_file /home/bbs/wsproxy/wsproxy.lua;
+    }
 }
 ```
 
