@@ -60,7 +60,7 @@ local origin_whitelist = {
 
 將以下行取消註解或自行加上:
 
-    logind unix run/logind.connfwd.sock
+    logind unix 0666 run/logind.connfwd.sock
 
 ## 確認權限相關
 
