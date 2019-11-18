@@ -15,6 +15,8 @@
 
 請參考 OpenResty 官方網站上的 [安裝說明](https://openresty.org/en/installation.html)
 
+使用 Linux 主流發行版者，可以[用套件管理員安裝](https://openresty.org/en/linux-packages.html)
+
 ## 下載 vstruct
 
 以下以 bbsadm 權限執行:
@@ -104,12 +106,12 @@ map $http_origin $bbs_origin_checked {
 server {
     listen 443 default_server;
 
-    # (中間請自行加上 SSL/TLS 相關設定, 
-    # 其他格式可參考nginx原本就有附的範例)
+    # (中間請自行加上 TLS 相關設定, 
+    # 其他格式請參考 https://ssl-config.mozilla.org 或 nginx 內建設定)
 
     # 憑證與金鑰的路徑
-    ssl_certificate /etc/nginx/ssl/nginx.crt;
-    ssl_certificate_key /etc/nginx/ssl/nginx.key;
+    ssl_certificate /path/to/your/nginx.crt;
+    ssl_certificate_key /path/to/your/nginx.key;
 
     location /bbs {
         set $bbs_secure 1;
