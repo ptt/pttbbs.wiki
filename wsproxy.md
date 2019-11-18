@@ -11,7 +11,7 @@
 * [OpenResty](https://openresty.org) 套件. (安裝完此套件即不須再手動安裝 `nginx`、`lua`、`openssl` 等)
 * [vstruct](https://github.com/toxicfrog/vstruct/) -- Lua 相關所需要用到的程式庫.
 
-## 安裝(install) OpenResty 相關套件程式
+## 安裝 OpenResty 相關套件程式
 
 請參考 OpenResty 官方網站上的 [安裝說明](https://openresty.org/en/installation.html)
 
