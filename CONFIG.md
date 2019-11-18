@@ -6,7 +6,7 @@
 
 如果是在 64bit 的作業系統編譯安裝 PttBBS, 請記得開啟以下兩個定義：
 ```c
-#define SHMALIGNEDSIZE (1048576*4)     // FreeBSD 使用者可以不加此定義
+#define SHMALIGNEDSIZE (1048576*4)     // FreeBSD, Ubuntu 使用者可以不加此定義
 #define TIMET64
 ```
 不然會出現 `undefined reference to ....` 之類的錯誤編譯訊息
