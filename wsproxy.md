@@ -93,7 +93,7 @@ TLS 在網頁伺服器的安全性配置設定，可善用 https://ssl-config.mo
 * 在 nginx 下自行調整內容: (port 改成 443, `set $bbs_secure 1;` 那行取消註解 , 加上SSL/TLS憑證檔路徑及相關設定)
 
 ```nginx
-lua_package_path ";;/home/bbs/pttbbs/daemon/wsproxy/lib/?.lua;/home/bbs/pttbbs/daemon/wsproxy/lib/?/init.lua";
+lua_package_path ";;/home/bbs/wsproxy/lib/?.lua;/home/bbs/wsproxy/lib/?/init.lua";
 
 map $http_origin $bbs_origin_checked {
     "http://www.ptt.cc" 1;
