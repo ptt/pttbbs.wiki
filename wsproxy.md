@@ -21,7 +21,7 @@
 
 以下以 bbsadm 權限執行:
 
-    -bbsadm- $ cd ~bbs/pttbbs/daemon/wsproxy && mkdir lib && cd lib
+    -bbsadm- $ cp ~bbs/pttbbs/daemon/wsproxy ~/wsproxy && cd wsproxy && mkdir lib && cd lib
     -bbsadm- $ git clone https://github.com/toxicfrog/vstruct/
 
 ## 初步調整 nginx 相關設定
@@ -29,7 +29,7 @@
 * 在 nginx 下加入參考設定內容，並自行調整相關參數與白名單:
   (建議 listen 的 port 可以設定 > 3000, 減少權限問題發生的可能)
 ```nginx
-lua_package_path ";;/home/bbs/pttbbs/daemon/wsproxy/lib/?.lua;/home/bbs/pttbbs/daemon/wsproxy/lib/?/init.lua";
+lua_package_path ";;/home/bbs/wsproxy/lib/?.lua;/home/bbs/wsproxy/lib/?/init.lua";
 
 map $http_origin $bbs_origin_checked {
     "http://www.ptt.cc" 1;
@@ -90,7 +90,7 @@ TLS 在網頁伺服器的安全性配置設定，可善用 https://ssl-config.mo
 
 ### 初步調整 nginx 相關設定
 
-* 在 nginx 下自行調整內容: (port 改成 443, `set $bbs_secure 1;` 那行取消註解 , 加上SSL/TLS憑證檔路徑及相關設定)
+* 在 nginx 下自行調整內容: (port 改成 443, `set $bbs_secure 1;` 那行取消註解 , 加上 TLS 憑證檔路徑及相關設定)
 
 ```nginx
 lua_package_path ";;/home/bbs/wsproxy/lib/?.lua;/home/bbs/wsproxy/lib/?/init.lua";
