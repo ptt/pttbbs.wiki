@@ -1,6 +1,6 @@
 # 開啟 websocket 連線服務
 
-目前僅適用於 Debian GNU/Linux , 其他作業系統環境沒試過所以不確定 .
+適用於 Debian GNU/Linux 10 或衍生發行版, CentOS/RHEL 8 或衍生發行版，較舊環境尚未測試
 
 ## 前置作業
 
