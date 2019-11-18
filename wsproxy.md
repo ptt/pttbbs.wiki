@@ -76,13 +76,15 @@ server {
 
 ## 安全連線相關設定
 
-### 先申請 SSL/TLS 憑證
+### 申請 TLS 憑證
 
 首先需先申請網域名稱，以做為憑證資訊之用
 
-一般 SSL/TLS 加密憑證購買資訊請洽相關銷售單位或詢問網域商是否提供此服務，
+一般 TLS 加密憑證購買資訊請洽相關銷售單位或詢問網域商是否提供此服務，
 
-其他免費 SSL/TLS 憑證申請與設定，可參考 https://letsencrypt.tw 
+其他免費 TLS 憑證申請，可參考 https://letsencrypt.tw 
+
+TLS 在網頁伺服器的安全性配置設定，可善用 https://ssl-config.mozilla.org
 
 ### 初步調整 nginx 相關設定
 
