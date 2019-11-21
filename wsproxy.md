@@ -1,6 +1,6 @@
 # 開啟 websocket 連線服務
 
-適用於 Debian GNU/Linux 10 或衍生發行版, CentOS/RHEL 8 或衍生發行版，FreeBSD 或其他較舊環境尚未測試
+適用於 Debian GNU/Linux 10 或衍生發行版, CentOS/RHEL 8 或衍生發行版; FreeBSD 或其他較舊環境尚未測試
 
 ## 前置作業
 
@@ -9,7 +9,7 @@
 
 下列套件後續會有安裝步驟指示:
 * [OpenResty](https://openresty.org) 套件. (安裝完此套件即不須再手動安裝 `nginx`、`lua`、`openssl` 等)
-* [vstruct](https://github.com/toxicfrog/vstruct/) -- Lua 相關所需要用到的程式庫.
+* [vstruct](https://github.com/toxicfrog/vstruct/) -- 需要用到的 Lua 程式庫.
 
 ## 安裝 OpenResty 相關套件程式
 
