@@ -41,13 +41,19 @@ map $http_origin $bbs_origin_checked {
 
 server {
     location /bbs {
+        # Override the lport sent to logind (optional)
+        # set $bbs_lport 443;
+
+        # Mark the connection as secure (optional)
         # set $bbs_secure 1;
+
         set $bbs_logind_addr "unix:/home/bbs/run/logind.connfwd.sock";
+
         content_by_lua_file /home/bbs/wsproxy/wsproxy.lua;
     }
 }
 ```
-  (也可在開發之 client 中自行調整相關白名單)
+  (在開發之 client 中請自行調整白名單)
 
 * 調整 logind 設定 (至 `~bbs/etc/bindports.conf` 編輯)
 
@@ -114,8 +120,14 @@ server {
     ssl_certificate_key /path/to/your/nginx.key;
 
     location /bbs {
+        # Override the lport sent to logind (optional)
+        set $bbs_lport 443;
+
+        # Mark the connection as secure (optional)
         set $bbs_secure 1;
+
         set $bbs_logind_addr "unix:/home/bbs/run/logind.connfwd.sock";
+
         content_by_lua_file /home/bbs/wsproxy/wsproxy.lua;
     }
 }
