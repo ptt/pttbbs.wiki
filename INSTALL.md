@@ -33,9 +33,7 @@ Windows 10 使用者請自行設定安裝 [Windows Subsystem for Linux (WSL)](ht
 
 ![](https://i.imgur.com/aYAuuic.png)
 
-**先取得 root 權限**
-
-1. 打 `vipw`, Ubuntu 下加入底下兩行，其他作業系統請自行參考相關說明格式
+1.以 `root` 權限輸入執行 `vipw`, Ubuntu 下加入底下兩行，其他作業系統請自行參考相關說明格式
 
 ```
     bbs:x:9999:99:PttBBS,,,:/home/bbs:/home/bbs/bin/bbsrf
@@ -260,9 +258,26 @@ groupadd --gid 99 bbs \
 
 ![](http://i.imgur.com/156rX4D.png)
 
-用 root 執行 
+以下分兩個階段來測試 PttBBS 程式是否能正常執行
+
+### non-daemon mode
+
+以 `bbsadm` 使用者執行：
 ```
-    - root - # /home/bbs/bin/mbbsd -p 23 -d` (*註3)
+    - bbsadm - ~/bin/mbbsd -e utf8 -D   ##### 假設你的終端機預設顯示 UTF-8 字元
+```
+
+即可進入 BBS 登入畫面，若初次使用沒建立任何帳號，請直接跳到 *`８. 取得站長權限`* 建立站長帳號。
+
+離開 BBS 程式後可能會出現終端機換行亂掉的情形，此時可先輸入 `reset` 後(若之前先按到其他鍵，可先持續壓倒退鍵幾秒鐘後再輸入)，按下 Enter，即可恢復正常終端機排版樣式。
+
+### daemon mode
+
+若使用 non-daemon mode 確認 mbbsd 可以正常執行後，即可嘗試開啟 bbs 服務。
+
+用 `root` 執行
+```
+    - root - # /home/bbs/bin/mbbsd -p 23 -d`   ###(*註3)
 ```
 其中 -d 是指定 daemon mode. 若連線有問題需要方便測試時可以先不加 -d，
 
