@@ -12,7 +12,7 @@ patch 純文字連結: https://raw.githubusercontent.com/clamtestbbs/innptt/mast
 
 載下來到 pttbbs 的 source code 目錄下，
 
-執行 `git apply 0001-Revert-Remove-innbbsd.patch` 應該就可以改了
+執行 `git apply 0001-Revert-Remove-innbbsd.patch` 甚至直接 `git am 0001-Revert-Remove-innbbsd.patch` 應該就可以改了
 (可能會跳出一些警告，所以若有需要也可以自行再用 `git diff` 檢查修改了哪些)
 
 `build` 這個檔案只是實驗用的腳本，請自行斟酌使用。
