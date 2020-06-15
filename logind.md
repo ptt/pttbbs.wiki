@@ -6,11 +6,17 @@
 
 才有需要用到此程式。
 
+## 套件相依性
+
+在 Debian/Ubuntu 等 Linux 發行版, 你需要確認已經安裝 `libevent-dev` 套件
+
 ## 編譯
 
 先重新編譯一次程式 (以確保相關編譯後的檔案, 能被利用為 `logind` 編譯時, 所需的檔案)
 
-    - bbs - $ cd ~/pttbbs; bmake all install clean
+    - bbs - $ cd ~/pttbbs; bmake all install
+
+為了讓 `daemon/logind/` 裡面的程式碼可以被順利編譯, 請先不要執行 `bmake clean` 等動作
 
 再去 source 資料夾中的 `daemon/logind/` 編譯 `logind` 程式:
 
