@@ -2,6 +2,8 @@
 
 若認為內容中有任何覺得不正確的部分/細節, 可自行修改, 使這邊更加完善.
 
+待補充部分:安裝 email verifydb 相依套件: 在 Debian 上安裝 `flatbuffers-compiler` 套件建議步驟
+
 ## Install
 *想初步嘗試體驗的新手可從此處參考*
   + [**Docker Image Experience**](Docker): 簡易體驗：安裝 Docker image (非官方)
