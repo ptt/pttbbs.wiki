@@ -12,6 +12,8 @@
 
 * (sudo) `docker run -d -p 8888:8888 -p 48763:48763 bbsdocker/imageptt` ，開啟 https://bbsdocker.github.io/PttChrome-static/ 後即可開始測試。
 
+* 若要使用 telnet 連線，請先將終端機環境設定成 Big5 編碼，或直接用 PCMan / PCManX 的 telnet 協定連線到 127.0.0.1 (port 是 8888) 即可連線。
+
 ## 取得站長權限
 
 new 一個帳號叫SYSOP, 然後 logout再 login, 這樣子就會擁有站長權限囉~
