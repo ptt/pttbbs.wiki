@@ -8,6 +8,8 @@
 
 * 請先自行參考 [Docker 文件](https://docs.docker.com) 安裝 Docker
 
+* 建議每次都先用 `docker pull bbsdocker/imageptt` 更新 Docker 映像
+
 * (sudo) `docker run -d -p 8888:8888 -p 48763:48763 bbsdocker/imageptt` ，開啟 https://bbsdocker.github.io/PttChrome-static/ 後即可開始測試。
 
 ## 取得站長權限
