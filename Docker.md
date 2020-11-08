@@ -16,9 +16,13 @@
 
 ## 取得站長權限
 
-new 一個帳號叫SYSOP, 然後 logout再 login, 這樣子就會擁有站長權限囉~
+new 一個帳號叫 SYSOP, 然後 logout 再 login, 這樣子就會擁有站長權限囉~
 
 ![](https://i.imgur.com/IGpjoDE.png)
+
+## 做一個 guest 帳號
+
+隨便 new 一個帳號, 然後利用帳號總管功能把它改名成 guest, 這樣子就會有熱騰騰的 guest 帳號囉~
 
 ## 注意
 
