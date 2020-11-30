@@ -277,7 +277,7 @@ groupadd --gid 99 bbs \
 
 用 `root` 執行
 ```
-    - root - # /home/bbs/bin/mbbsd -p 23 -d`   ###(*註3)
+    - root - # /home/bbs/bin/mbbsd -p 23 -d   ###(*註3)
 ```
 其中 -d 是指定 daemon mode. 若連線有問題需要方便測試時可以先不加 -d，
 
