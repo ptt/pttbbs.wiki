@@ -7,6 +7,7 @@
 ## Install
 *想初步嘗試體驗的新手可從此處參考*
   + [**Docker Image Experience**](Docker): 簡易體驗：安裝 Docker image (非官方)
+  + [**WSL2 Experience**]: 簡易體驗：直接在 WSL2 上執行現成的 PttBBS 映像檔
   + [**Dependency**](Dependency): 需要先安裝的套件
   + [**How to Install**](INSTALL): PttBBS 初步架站手冊 ( [English Version](INSTALL-en) )
   + [**Directory Structure**](STRUCTURE): BBS 目錄與程式規劃
