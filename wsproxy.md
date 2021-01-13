@@ -9,7 +9,6 @@
 
 下列套件後續會有安裝步驟指示:
 * [OpenResty](https://openresty.org) 套件. (安裝完此套件即不須再手動安裝 `nginx`、`lua`、`openssl` 等)
-* [vstruct](https://github.com/toxicfrog/vstruct/) -- 需要用到的 Lua 程式庫.
 
 ## 安裝 OpenResty 相關套件程式
 
@@ -17,20 +16,11 @@
 
 使用 Linux 主流發行版者，可以[用套件管理員安裝](https://openresty.org/en/linux-packages.html)
 
-## 下載 vstruct
-
-以下以 bbsadm 權限執行:
-
-    -bbsadm- $ cp ~bbs/pttbbs/daemon/wsproxy ~/wsproxy && cd wsproxy && mkdir lib && cd lib
-    -bbsadm- $ git clone https://github.com/toxicfrog/vstruct/
-
 ## 初步調整 nginx 相關設定
 
 * 在 nginx 下加入參考設定內容，並自行調整相關參數與白名單:
   (建議 listen 的 port 可以設定 > 3000, 減少權限問題發生的可能)
 ```nginx
-lua_package_path ";;/home/bbs/wsproxy/lib/?.lua;/home/bbs/wsproxy/lib/?/init.lua";
-
 map $http_origin $bbs_origin_checked {
     "http://www.ptt.cc" 1;
     "https://www.ptt.cc" 1;
@@ -99,8 +89,6 @@ TLS 在網頁伺服器的安全性配置設定，可善用 https://ssl-config.mo
 * 在 nginx 下自行調整內容: (port 改成 443, `set $bbs_secure 1;` 那行取消註解 , 加上 TLS 憑證檔路徑及相關設定)
 
 ```nginx
-lua_package_path ";;/home/bbs/wsproxy/lib/?.lua;/home/bbs/wsproxy/lib/?/init.lua";
-
 map $http_origin $bbs_origin_checked {
     "http://www.ptt.cc" 1;
     "https://www.ptt.cc" 1;
