@@ -55,7 +55,7 @@ cd -
 ```sh
 cd $(BBSHOME)/pttbbs/daemon/fromd/
 ```
-檢查裡面的 `Makefile` 檔案, 確認要 `make` (`bmake`)的指令後, 執行:
+檢查裡面的 `Makefile` 檔案, 確認要 `make` (`pmake`)的指令後, 執行:
 ```sh
 make clean all
 ```
