@@ -15,7 +15,7 @@ pkg-config/stable,now 0.29-4+b1 amd64
 python/stable,now 2.7.13-2 amd64
 ```
 
-* [Debian Bug #823185](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=823185) 指出新版 `bmake` 指令預設不再提供 `bsd.*.mk` 規則供使用者利用, 若有需求(編譯本專案程式碼者), 請使用傳統 `pmake` 指令 (套件維護者已協助將指令導向至 `bmake -m /usr/share/bmake/mk-netbsd`
+* [Debian Bug #823185](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=823185) 指出新版 `bmake` 指令預設不再提供 `bsd.*.mk` 規則供使用者利用, 若有需求(編譯本專案程式碼者), 請使用傳統 `pmake` 指令 (套件維護者已協助將指令導向至 `bmake -m /usr/share/bmake/mk-netbsd`)
 
 用 `apt` 等指令安裝即可
 
