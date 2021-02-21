@@ -4,7 +4,7 @@
 
 ## Debian / Ubuntu
 
-以下為 pttbbs 在 Debian Stretch 的相關相依套件列表，大致亦適用於其他版本或 Ubuntu：
+以下為 pttbbs 在 Debian Stretch 的相關相依套件列表，大致亦適用於其他版本(Debian Buster/Bullseye)或 Ubuntu：
 ```
 bmake/stable 20160220-2+b1 amd64
 ccache/stable 3.3.4-1 amd64
@@ -15,7 +15,7 @@ pkg-config/stable,now 0.29-4+b1 amd64
 python/stable,now 2.7.13-2 amd64
 ```
 
-用 `apt-get` 等指令安裝即可
+用 `apt` 等指令安裝即可
 
 ## CentOS/Fedora
 
@@ -30,9 +30,9 @@ python.x86_64               2.7.5-58.el7           anaconda
 
 用 `yum`/`dnf` 等指令安裝即可
 
-* CentOS 沒有提供 `bmake` 套件，請自行至 http://crufty.net/ftp/pub/sjg/ 下載相關版本，並自行用 root 權限 ./boot-strap --install 安裝。
+* CentOS 沒有提供 `bmake` 套件，請自行從 https://src.fedoraproject.org/rpms/bmake 去 backport 新版 rpm 套件到現有系統.
 
-* Fedora 中的 `bmake` 套件，若採用之較新釋出的版本可能會有一些 [編譯](https://github.com/ptt/pttbbs/issues/30) 上的問題，若可行建議自行手動到 source 目錄下的 `common` 執行 `bmake all`、`mbbsd` 和 `util` 下執行 `bmake all install`，成功後再回到主目錄 `bmake clean`，或是自行下載 20160220 附近的版本的 `bmake` 來編譯。
+* Fedora 中的 `bmake` 套件，採用之較新釋出的版本, 並且沒有保留原本的 `bsd.*.mk` 規則, 可能會有一些尚未確認的編譯問題，若可行建議自行手動到 source 目錄下的 `common` 執行 `bmake all`、`mbbsd` 和 `util` 下執行 `bmake all install`，成功後再回到主目錄 `bmake clean`，或是自行下載舊版的 bsd.*.mk , 利用 `bmake -m /path/to/legacy/bsd/mk` 來編譯。
 
 ## Arch Linux
 
@@ -49,8 +49,7 @@ python2 2.7.14-2
 
 用 `pacman` 等指令安裝即可
 
-* Arch Linux 中的 `bmake` 套件，若採用之較新釋出的版本可能會有一些尚未確認的 [編譯](https://github.com/ptt/pttbbs/issues/30) 相關問題，若可行建議自行手動到 source 目錄下的 `common` 執行 `bmake all`、`mbbsd` 和 `util` 下執行 `bmake all install`，成功後再回到主目錄 `bmake clean`，或是自行下載 20160220 附近的版本的 `bmake` 來編譯。
-
+* Arch Linux 中的 `bmake` 套件，採用之較新釋出的版本, 並且沒有保留原本的 `bsd.*.mk` 規則, 可能會有一些尚未確認的編譯問題，若可行建議自行手動到 source 目錄下的 `common` 執行 `bmake all`、`mbbsd` 和 `util` 下執行 `bmake all install`，成功後再回到主目錄 `bmake clean`，或是自行下載舊版的 bsd.*.mk , 利用 `bmake -m /path/to/legacy/bsd/mk` 來編譯。
 
 ## FreeBSD
 
