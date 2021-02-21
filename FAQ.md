@@ -20,7 +20,7 @@ pttbbs 的 maintainers 會視情況 (通常是考慮**效能因素**與**安全�
 ```
 Makefile:20: *** missing separator.  Stop.
 ```
-請安裝 `bmake`, 並將 `make` alias 成 `bmake` 或 `pmake`.
+請安裝 `bmake`, 並將 `make` alias 成 `pmake`.
 如:
 
 	- root -   # apt-get install pmake
