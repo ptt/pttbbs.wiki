@@ -32,7 +32,7 @@ python.x86_64               2.7.5-58.el7           anaconda
 
 * CentOS 沒有提供 `bmake` 套件，請自行從 https://src.fedoraproject.org/rpms/bmake 去 backport 新版 rpm 套件到現有系統.
 
-* Fedora 中的 `bmake` 套件，採用之較新釋出的版本, 並且沒有保留原本的 `bsd.*.mk` 規則, 可能會有一些尚未確認的編譯問題，若可行建議自行手動到 source 目錄下的 `common` 執行 `bmake all`、`mbbsd` 和 `util` 下執行 `bmake all install`，成功後再回到主目錄 `bmake clean`，或是自行下載舊版的 bsd.*.mk , 利用 `bmake -m /path/to/legacy/bsd/mk` 來編譯。
+* Fedora 中的 `bmake` 套件，採用之較新釋出的版本, 並且沒有保留原本的 `bsd.*.mk` 規則, 可能會有一些尚未確認的編譯問題，若可行建議自行手動到 source 目錄下的 `common` 執行 `bmake all`、`mbbsd` 和 `util` 下執行 `bmake all install`，成功後再回到主目錄 `bmake clean`，或是自行下載舊版的 `bsd.*.mk` , 利用 `bmake -m /path/to/legacy/bsd/mk` 來編譯。
 
 ## Arch Linux
 
@@ -49,7 +49,7 @@ python2 2.7.14-2
 
 用 `pacman` 等指令安裝即可
 
-* Arch Linux 中的 `bmake` 套件，採用之較新釋出的版本, 並且沒有保留原本的 `bsd.*.mk` 規則, 可能會有一些尚未確認的編譯問題，若可行建議自行手動到 source 目錄下的 `common` 執行 `bmake all`、`mbbsd` 和 `util` 下執行 `bmake all install`，成功後再回到主目錄 `bmake clean`，或是自行下載舊版的 bsd.*.mk , 利用 `bmake -m /path/to/legacy/bsd/mk` 來編譯。
+* Arch Linux 中的 `bmake` 套件，採用之較新釋出的版本, 並且沒有保留原本的 `bsd.*.mk` 規則, 可能會有一些尚未確認的編譯問題，若可行建議自行手動到 source 目錄下的 `common` 執行 `bmake all`、`mbbsd` 和 `util` 下執行 `bmake all install`，成功後再回到主目錄 `bmake clean`，或是自行下載舊版的 `bsd.*.mk` , 利用 `bmake -m /path/to/legacy/bsd/mk` 來編譯。
 
 ## FreeBSD
 
