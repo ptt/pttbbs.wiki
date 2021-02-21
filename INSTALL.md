@@ -181,7 +181,7 @@ groupadd --gid 99 bbs \
 ```
     - bbsadm - $ alias make=pmake
 ```
-或是將以下 `make` 指令都改成 `pmake` 或 `bmake`
+或是將以下 `make` 指令都改成 `pmake`
 
 也可以將 `alias` 的指令放在 bbsadm 家目錄(`/home/bbs`)底下的 `.bashrc` 檔案末端，
 
