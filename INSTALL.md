@@ -58,9 +58,7 @@ Windows 10 使用者請自行設定安裝 [Windows Subsystem for Linux (WSL)](ht
 以下是相關指令範例：
 ```
 groupadd --gid 99 bbs \
-    && useradd -g bbs -s /bin/bash --uid 9999 bbs \
-    && mkdir -p /home/bbs \
-    && chown -R bbs:bbs /home/bbs
+    && useradd -m -g bbs -s /bin/bash --uid 9999 bbs \
 ```
 
 * 註：原始官方文件並未採用上述指令, 可能是因為要將兩個帳號名稱實際對應到同一隻帳號較不方便
