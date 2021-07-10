@@ -325,5 +325,6 @@ menu title 顯示目前的 PID, 以方便用 `gdb` 來 `attach`.
 每次在 `pttbbs.conf` 調完設定要重新編譯前, 請先自己記得清掉之前編譯出的東西:
 
 ```bash
-$ cd ~/pttbbs && make clean && make all install clean
+$ cd ~/pttbbs && pmake clean && pmake all install clean
 ```
+* 小提醒，請使用 `bbs` user 或是 `bbsadm` user 而不是 `root`, 這樣 install 好的東西才會在 `/home/bbs` 目錄喔
