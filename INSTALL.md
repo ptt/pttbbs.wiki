@@ -33,7 +33,7 @@ Windows 10 使用者請自行設定安裝 [Windows Subsystem for Linux (WSL)](ht
 
 ![](https://i.imgur.com/aYAuuic.png)
 
-1.以 `root` 權限輸入執行 `vipw`, Ubuntu 下加入底下兩行，其他作業系統請自行參考相關說明格式
+1.以 `root` 權限輸入執行 `vipw`, Linux 下加入底下兩行，其他作業系統請自行參考相關說明格式
 
 ```
     bbs:x:9999:99:PttBBS,,,:/home/bbs:/home/bbs/bin/bbsrf
@@ -44,7 +44,7 @@ Windows 10 使用者請自行設定安裝 [Windows Subsystem for Linux (WSL)](ht
 
 2. 執行 `passwd bbsadm` 設定 `bbsadm` 的密碼
 
-3. 執行 `nano /etc/group`，Ubuntu 下加入底下一行，其他作業系統請自行參考相關說明格式
+3. 執行 `vigr`，Linux 下加入底下一行，其他作業系統請自行參考相關說明格式
 ```
     bbs:x:99:
 ```
