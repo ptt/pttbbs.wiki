@@ -4,15 +4,17 @@
 
 ## Debian / Ubuntu
 
-以下為 pttbbs 在 Debian Stretch 的相關相依套件列表，大致亦適用於其他版本(Debian Buster/Bullseye)或 Ubuntu：
+以下為 pttbbs 在 Debian 的相關相依套件列表，大致亦適用於其他版本(Ubuntu)：
 ```
-bmake/stable 20160220-2+b1 amd64
-ccache/stable 3.3.4-1 amd64
-clang/stable 1:3.8-36 amd64
-git/stable,stable 1:2.11.0-3+deb9u2 amd64
-libevent-dev/stable 2.0.21-stable-3 amd64
-pkg-config/stable,now 0.29-4+b1 amd64
-python/stable,now 2.7.13-2 amd64
+bmake
+ccache
+clang
+git
+libevent-dev
+pkg-config
+python
+libaio-all-perl       #perl
+libemail-sender-perl  #perl
 ```
 
 * [Debian Bug #823185](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=823185) 指出新版 `bmake` 指令預設不再提供 `bsd.*.mk` 規則供使用者利用, 若有需求(編譯本專案程式碼者), 請使用傳統 `pmake` 指令 (套件維護者已協助將指令導向至 `bmake -m /usr/share/bmake/mk-netbsd`)
