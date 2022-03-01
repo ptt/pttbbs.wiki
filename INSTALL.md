@@ -78,7 +78,7 @@ groupadd --gid 99 bbs \
 例如在 Ubuntu 環境下，就可以用 `apt` 執行以下指令：
 
 ```
-    - root - # apt install -y git python bmake gcc clang ccache libevent-dev pkg-config
+    - root - # apt install -y git python bmake gcc clang ccache libevent-dev pkg-config libio-all-perl libemail-sender-perl
 ```
 
 ## ３. 取得 PttBBS 原始碼
