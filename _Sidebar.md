@@ -2,7 +2,7 @@
 
 ### Install
   + [**Docker Image Experience**](Docker)
-  + [**Dependency**](Dependency)
+  + [**Dependencies**](Dependencies)
   + [**How to Install**](INSTALL) ( [EN](INSTALL-en) )
   + [**Directory Structure**](STRUCTURE)
 
