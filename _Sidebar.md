@@ -25,6 +25,7 @@
   + [**fromd**](fromd)
   + [**postd & commentd**](postd)
   + [**wsproxy**](wsproxy)
+  + **boardd & mand**
   + [**InterNetNews For BBS**](INNBBS)
 
 ###  Other Feature:
