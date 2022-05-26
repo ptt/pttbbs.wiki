@@ -31,7 +31,7 @@
   + [**fromd**](fromd): 故鄉查詢常駐程式
   + [**postd & commentd**](postd): 文章、推文記錄常駐程式
   + [**wsproxy**](wsproxy): 開啟 websocket 連線服務
-  + **boardd & mand**: gPRC 介接界面 (可串接 [pttweb](https://github.com/ptt/pttweb) )
+  + **boardd & mand**: gPRC 介接界面 (可串接 [pttweb](https://github.com/ptt/pttweb/wiki) )
   + [**InterNetNews For BBS**](INNBBS): (**非官方**)舊有轉信功能安裝說明
 
 ## Other Feature:
