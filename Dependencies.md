@@ -13,7 +13,7 @@ git
 libevent-dev
 pkg-config
 python
-libaio-all-perl       #perl
+libio-all-perl       #perl
 libemail-sender-perl  #perl
 ```
 
