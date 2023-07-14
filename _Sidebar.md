@@ -1,9 +1,9 @@
 ### [**Home**](https://github.com/ptt/pttbbs/wiki)
 
 ### Install
+  + [**How to Install**](INSTALL) ( [EN](INSTALL-en) )
   + [**Docker Image Experience**](Docker)
   + [**Dependencies**](Dependencies)
-  + [**How to Install**](INSTALL) ( [EN](INSTALL-en) )
   + [**Directory Structure**](STRUCTURE)
 
 ### Backup
