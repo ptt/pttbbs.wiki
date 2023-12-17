@@ -6,7 +6,7 @@
 
 可以編譯原始碼安裝該此程式的平台：Linux 主流發行版、FreeBSD 11.x/12.x
 
-Windows 10 使用者請自行設定安裝 [Windows Subsystem for Linux (WSL)](https://blogs.msdn.microsoft.com/microsoft_student_partners_in_taiwan/2017/10/03/wsltune/)，再使用各 Linux 發行版的建議安裝步驟與相依套件進行安裝 (其他 Windows 版本無法安裝)
+Windows 10/11 使用者請自行設定安裝 [Windows Subsystem for Linux (WSL)](https://blogs.msdn.microsoft.com/microsoft_student_partners_in_taiwan/2017/10/03/wsltune/)，再使用各 Linux 發行版的建議安裝步驟與相依套件進行安裝 (其他 Windows 版本無法安裝)
 
 在這裡的記錄用的 Linux 發行版：*Ubuntu 16.04.2 Desktop 64bit*
 
