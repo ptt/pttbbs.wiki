@@ -209,12 +209,6 @@ groupadd --gid 99 bbs \
 
 在ptt的話，[PttCurrent看板](https://www.ptt.cc/bbs/PttCurrent)就有不少文可以爬看看了
 
-其他相關專案也可以查詢看看類似使用者回報問題是否有解答，像是 ptt2 的 PttSrc 板
-
-(該板雖然主要討論的 [OpenPtt Project](https://github.com/clamtestbbs/openptt/wiki) 與本專案發展方向有所不同
-
- 但一些在基本編譯設定上相關的問題, 仍有不少可以參考的建議、解答)
-
 常會遇到的情況是因為少裝不少套件所以常常編譯到一半就弄不下去，
 
 其實可以稍微記一下那些情況中缺少的套件，即可這些常要用的整理起來
