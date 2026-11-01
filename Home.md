@@ -34,12 +34,12 @@
   + [**postd & commentd**](postd): 文章、推文記錄常駐程式
   + [**wsproxy**](wsproxy): 開啟 websocket 連線服務
   + **boardd & mand**: gPRC 介接界面 (可串接 [pttweb](https://github.com/ptt/pttweb/wiki) )
-  + [**InterNetNews For BBS**](INNBBS): ~~(**非官方**)舊有轉信功能安裝說明~~ (文件已停止維護)
 
 ## Other Feature:
   + [**bbsctl**](bbsctl): BBS 程序執行管理程式
   + [**SSH/UTF-8**](SSH): 開放 SSH 連線 / 連入預設顯示 UTF-8 編碼
   + [**BBSLua**](BBSLua): 體驗 BBSLua 介面！
+  + [**InterNetNews For BBS**](INNBBS): ~~(**非官方**)舊有轉信功能安裝說明~~ (文件已停止維護)
 
 ### [**FAQ**](FAQ): 其他常見問題
 ### [**To Do List**](TODO): 待撰條目
