@@ -6,7 +6,6 @@
 
 以下為 pttbbs 在 Debian 的相關相依套件列表，大致亦適用於其他版本(Ubuntu)：
 ```
-bmake
 ccache
 clang
 git
@@ -17,7 +16,7 @@ libio-all-perl       #perl
 libemail-sender-perl  #perl
 ```
 
-* [Debian Bug #823185](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=823185) 指出新版 `bmake` 指令預設不再提供 `bsd.*.mk` 規則供使用者利用, 若有需求(編譯本專案程式碼者), 請使用傳統 `pmake` 指令 (套件維護者已協助將指令導向至 `bmake -m /usr/share/bmake/mk-netbsd`)
+* ***新版程式*** 已不採用 NetBSD make 安排編譯工作, 詳見官方 repo 附帶之文件進行參考.
 
 用 `apt` 等指令安裝即可
 
@@ -34,16 +33,17 @@ python.x86_64               2.7.5-58.el7           anaconda
 
 用 `yum`/`dnf` 等指令安裝即可
 
-* CentOS 沒有提供 `bmake` 套件，請自行從 https://src.fedoraproject.org/rpms/bmake 去 backport 新版 rpm 套件到現有系統.
+* ***新版程式*** 已不採用 NetBSD make 安排編譯工作, 詳見官方 repo 附帶之文件進行參考. (Fedora 相關系統現在直接安裝 `make` 套件即可)
 
-* Fedora 中的 `bmake` 套件，採用之較新釋出的版本, 並且沒有保留原本的 `bsd.*.mk` 規則, 可能會有一些尚未確認的編譯問題，若可行建議自行手動到 source 目錄下的 `common` 執行 `bmake all`、`mbbsd` 和 `util` 下執行 `bmake all install`，成功後再回到主目錄 `bmake clean`，或是自行下載舊版的 `bsd.*.mk` , 利用 `bmake -m /path/to/legacy/bsd/mk` 來編譯。
+* ~~CentOS 沒有提供 `bmake` 套件，請自行從 https://src.fedoraproject.org/rpms/bmake 去 backport 新版 rpm 套件到現有系統.~~
+
+* ~~Fedora 中的 `bmake` 套件，採用之較新釋出的版本, 並且沒有保留原本的 `bsd.*.mk` 規則, 可能會有一些尚未確認的編譯問題，若可行建議自行手動到 source 目錄下的 `common` 執行 `bmake all`、`mbbsd` 和 `util` 下執行 `bmake all install`，成功後再回到主目錄 `bmake clean`，或是自行下載舊版的 `bsd.*.mk` , 利用 `bmake -m /path/to/legacy/bsd/mk` 來編譯。~~
 
 ## Arch Linux
 
 以下為 pttbbs 在 Arch Linux (2018-04-01) 的相關相依套件列表
 
 ```
-bmake 20180222-1
 clang 6.0.0-1
 ccache 3.4.1-1
 git 2.17.0-1
@@ -53,7 +53,9 @@ python2 2.7.14-2
 
 用 `pacman` 等指令安裝即可
 
-* Arch Linux 中的 `bmake` 套件，採用之較新釋出的版本, 並且沒有保留原本的 `bsd.*.mk` 規則, 可能會有一些尚未確認的編譯問題，若可行建議自行手動到 source 目錄下的 `common` 執行 `bmake all`、`mbbsd` 和 `util` 下執行 `bmake all install`，成功後再回到主目錄 `bmake clean`，或是自行下載舊版的 `bsd.*.mk` , 利用 `bmake -m /path/to/legacy/bsd/mk` 來編譯。
+* ***新版程式*** 已不採用 NetBSD make 安排編譯工作, 詳見官方 repo 附帶之文件進行參考.
+
+* ~~Arch Linux 中的 `bmake` 套件，採用之較新釋出的版本, 並且沒有保留原本的 `bsd.*.mk` 規則, 可能會有一些尚未確認的編譯問題，若可行建議自行手動到 source 目錄下的 `common` 執行 `bmake all`、`mbbsd` 和 `util` 下執行 `bmake all install`，成功後再回到主目錄 `bmake clean`，或是自行下載舊版的 `bsd.*.mk` , 利用 `bmake -m /path/to/legacy/bsd/mk` 來編譯。~~
 
 ## FreeBSD
 
@@ -66,5 +68,6 @@ python-2.7_3,2                 "meta-port" for the default version of Python int
 libiconv-1.14_11               Character set conversion library
 ```
 
-使用 `pkg` 指令安裝相關套件即可 ( `make` , `clang` 已包在 FreeBSD 的 `base` 底下了 )
+使用 `pkg` 指令安裝相關套件即可 ( ~~`make`~~ , `clang` 已包在 FreeBSD 的 `base` 底下了 )
 
+* ***新版程式*** 已不採用 NetBSD make 安排編譯工作, 建議另外安裝 `gmake` 套件, 詳見官方 repo 附帶之文件進行參考.
